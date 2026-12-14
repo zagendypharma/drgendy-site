@@ -1,0 +1,104 @@
+name: add-profile-image
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  add-image:
+    if: contains(github.event.head_commit.message, 'WORKFLOW-ADD-IMAGE')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write profile.jpg
+        env:
+          B64: >-
+            /9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFlMTAxMDAwMDYz
+            MDQwMDAwYTcwNzAwMDBiMzA3MDAwMGJmMDcwMDAwNWMwYTAwMDBjNjBmMDAwMDUzMTAwMDAwNWYxMDAwMDA2YjEwMDAwMDNlMTcw
+            MDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEF
+            BQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEi
+            AAIRAQMRAf/EAKwAAAICAwEBAAAAAAAAAAAAAAAHBQYCAwQBCAEBAAAAAAAAAAAAAAAAAAAAABAAAQMDAgYCAwEAAAAAAAAAAgAB
+            AwQREgUgEBMhIjEzIzIUMHAVEQABAgMFBwIFAwUAAAAAAAABAAIQESEgMUFRwRIiYXKBkbEwcQNAUqHwE4LRIzJCYuESAAEDAgQG
+            AwEBAAAAAAAAAAEAESExQVFhcYEQIJGhsfDB0eEw8f/aAAwDAQACEAMQAAABTAAN5Qt4vnuIbMcQjufo5jHt4u4PTI99PTLPDMMM
+            /Tno9+owowAc6Yc4mAAbyhbxegxMuCvUsu2dH6i+yFJuJvyxyPffPT3LzIPfPTyjXmjCiABzphziYABvKFojFi+uBIe1atx09enY
+            babba8TeWHht0aFQXjGn7S4WNUdI2aNNwYpAAc6Yc4mAAZ6wYpfYiQyNENJ85v8ANneVzvy2kpjxaSG4eG4EpIc/QFHv2kVc1Xpg
+            WAAOdMOcTAAXekWktnbWO0ufDoiidy5IMkJOldxO6tO4ivJrMgLThZxYT3b3lY65OKFAADnTDnEwAFjrl6NEjosJhlMcpviNsecM
+            /wAtoIWbheg7eWVXRYOuq9ZL2RXypcoG0VcTwAOdMOcTAAMRd3Isu/j3EqxlWzykUxupgbPNXZwNle0luWNqrJZY+pYlyqvL1jBi
+            argU0AHOmHOJgALlTbcWsx8Oi1VCfLTV7nSzrmVe2ygx9mppLUmyUozlYTkO7k09pJcGzmIkAHOmHOJgALZU7UWrPXkExFywxqTe
+            6WJx4I1olpVjgU5CwfXynmvZiY+mQad/GcIAOdMOcTAAWir2gtWGATW3g3jC4uCbPny5VrMfC6Y1UFb0R/pxeW6vkfn5gHP0c5xA
+            A50w5xMABaKvZya6uP06ujg2FkvSuaYma9d6SPfRBzooIaVijnsEJ4XWvQ8uRGu414gQAc6Yc4mAAsFfmSa9x2Hd57rPXGmGqVtY
+            OVMF1vSkb4o4S1VY1++AYmJ5tx5jkABzphziYHOCYkWsFI33AK3hZwqrAiQuaAZgLJ1wIQNQZoK7BqAqvGsCt5W4CYHOCYc4H//a
+            AAgBAQABBQLjovq2Hwbz+i3DWPVu0X1bD4N5/VrPq3aN6uMk4girgTVAum/XrPq3aN6uFVWWT3TJrumzgQFk36dZ9W7RvSqmTAKa
+            C6EVgKBgZSsxILwycTkEFLqVn/0XdBqCjmGThrPq3aS/xi91X+GayZMKx4VnGaTATlclGzumpidY4IKhxVLU81az6t2lPaNjVa/b
+            n2tzlGZI5TFc+VH3tkidahJ8dLTIBZMywAlV0OKppMD1j1btMKwMTKXuFh6PTqOGz1MGTjQNcxZM6crqse7x+GJkxWXMZH48Fqou
+            0e6hfszsuamdSVFk03LR1zIKl7PJcWe7C6qG+RxZRNZ6oSZsRZQPi9UHy603xbqUsQE7oXV+1gfISJ2NsVHd1HJis2dC4omuvxk0
+            eKlHNvx8lFR4qVm5ms+ndA3YPRAhvaN+pCSKOR1I2CCAogjkA0IMphxaSfBhqRyKuaNBVXfnXUVpH1r1bqKleWIad3cI2FU3sqad
+            435rp5CVLDzJICe01N1pZMlOOQEPPUdLdFQOyOF3TSYBTBiGterdps2EZSO6F1EWJkN1VULsrqhp8GqRwl8JmFOi+CaQsU1Rmqg8
+            RgZ5So57jrXq3UX0shdP1UR5jUzYNIzudGZRtUVHMDO6I7KI3JVj5l+WbMFTiiMpkMrRMJKsnco91D9WToVRm7gMbCtVHs0xxMJo
+            GJThyzl6tC9mkO5QnYyZkc6Hqm6Kd+m6i+rJ0yon7rXWq/ShqOVK/nUB7Xftz6Xuia6LJ0wq9kym8bqP6gnTKn6SC2K1du13VNJz
+            AnDMGWdg3S+N1J9QToWQPi5eNR7o3WkHcFUDgcj7RT9FJvpfqPhRp1GeYVIZMtIktJbrqI9WMROelcNx+N1J9XdMoyROqE7hJ4nH
+            GSmk5ciro8hnbrDUnA/LhqVLAcWw/G6k+t+DEidUB2M/rqI2mVOeYSNdVLJ1ZQ6iYJ4I6lpKSSNOpN9L9WROm4UxYyl9dXGxrSpL
+            xSKqfrxtZRV8saCsGUqmmOLfTP0umTcL2TPcdXH41pEljl6rULDvmqDkbdTcGTJ06pCyi1EMoFSHhKarY7luPfA/VNwfhphXjnHI
+            FeyE8hrX3ns//9oACAEDEAE/Af5T/9oACAECEAE/Af5T/9oACAEBAQY/Aou59B8k3n0Nt3PoPkm8+htnnPgWKlYq/wBRvPobbufQ
+            R2WX5qqugCatKn6TefQ23c+ggStoxuCktk3OsVMluiYzz9lRo6uW8B0VDBvPobZ5tBBozKEL4s5hFzsgq1zUpK5bzVRHMJvPobZ5
+            tBD2KpWQW1tAKskZSU9oH2TOYGIGZ8Lad2hcqhbTE3iZFN59DbPNoIUQzWfVTyQNLpKZAl2VOEWhCz1TZ/VobZz2tLGy28qRH7ls
+            tG0T2UiphVpBim9xmptcXBDit9xW6ZgocZJvPobZ97FPuq7I91MS6CaqjDihwKnmhD/imb+CBvIbRM5h4Ns+9mkJYqeztzvGIVKL
+            Aw4lSn1Wa2rp4QLsim8+htuLb9q7oFI0lACV7SFwwMWg1xPREG9pki9t6kb04cE2uakRXKd6ndxmqXC8oZyQTefQ2zzaCLDx8qV6
+            mztipKeJ/JIHB4+6vUxjCX+M6dVtSmpbKKAwxWyTvD7pvPobZ97DTmFIVd9uq/qf3XqYxwUiJEVBFgjLFSOEZC+AacHaW+tjZFNk
+            yMGnEP0Vwm2f3WVMFLC8Rd7og4rBbsetvrYeMxPsqJo/30XB1P4g13SE41jXt6HWw3t3QX7hBjkRwMD29brYByMH8IEfS7yu6I/K
+            rr63Wy08EeIgW/UPEAei3xtNW23e+Gbj/Pq9bLhkUE8ZOPlMdxg45L3CpVuIwW4f03/Sbj7LeEvHp9bJb9Q8Qfxke4gx2bQpKl20
+            YUUnbzcip/CIa7FhVW0zFfR62Wdu8GOzb4hL6T5qj7Ij8pYor5jI1Qafgtm6nU9FvCk77Z97IOREGOyd5g5uY8QaBx82qKTiSBbN
+            pqdwr2MGHj5geA1+UlkU8ZtPiE8kCjxkNdPT/9oACAEBAgE/IePeOACnRVSKoIco4MihC7BzncOdUEP4su0fzPdPwcKnoiKDp/Uf
+            aGoZG5CHAfw7RzndeMczlD9E+anTsWrKKzuUTZcIIAof5do5wX1SAjiq0G68RQzYJioCMqDkmIIsmA1oa2PweQI4kA0IVz6mD5Qg
+            ar08qUshiT9axmhDvcO0c4xORPgIvYwEwZgECEUZigGkSqjvXwlBOyzEDvbuj83O+Yn6sgsl7e3QIy6J5EEpcHyhbOyNWwqm4EM2
+            7UL3y0XYOcG7N6BvqnhOA+QMIsE0UwoSxYFG4zCQWEynkw1ycVM7LI9wZOwFUA4OaA9hKCwqGiBCiAhAISwIIEkDyEQtzoEGJRvo
+            OcE7xIrYTS3OOjyixQyRYrHd2ryUzwZkaQOgTQ1OOzE23RLFyF3ZMgCLAljA+6pypQHgFZbP3KBnC0JpZBR2pAQOTSGKZs4D5UVG
+            bzghnHRikDFAj9KuTdRAAxCKKAWRcbnMWVEcYkqODGmX0nOoG7KcJyA+9U+e09pVOZVYs2gAJYJhdHsjuNLISQ5aCWfCAUcT9UCX
+            H2CmwAfc7JrS8+4vcBEdjwi4GwQFEkzJtnVaejAfMo9EuHmNrATigCSdkEH0LQgKzQnRhkC+2Abufhk0k3VPLhDIM8APCCEYBxqi
+            VE5MI/FQo9KoaC6AaOHLsiJerNzz5sPiEYSTn10AyrVsv9V5WyqDAJrZPYEi/rrVVVDABBFOBBrsqEBCzfBX5BBOdPI7i/VACARQ
+            D+UKBgXF9Sj4AIIp8eHXOBRKlBpdG6LtnPFKgYzMRNENzJU2X7aJhIcGr3ROKp/4HNBvFWBIVLB9iTboKtYhlZP1HJxJRCoBVaxC
+            NQHR4WR1VQyIYxDbcpUzOzsjhIMCoWjIpsEv6eExXMgEjWdV2znjAgy5F1TwlbGdoIIkgANQaFOk4va0xHdOd1cDB7oIoEbkguAM
+            BHdZGo+vZRvcciyCLQdCQQKnaLNkw6NDIAcmEPHEMsYobME1WTJot0ELsHPd58DgDjtRQOLSNVlKH3dOjLMA0G34T8AuLib6ZIBO
+            xeTUDtoEI0NSAfSvlA1PfCLO8BWkDNBlSASg6bCNbo5MBXR4fB6nVdmUbBwAh8i++err8DgsRWTthJLsS8YRdHiwnEyZQjhgDkSu
+            gCphSxOPkImBQKIXQDBBAaB/XQs6juohObOrAPOyHkhLXV9ISSIB8p4fVOcp6/ARqpGmcKhqSe04JRe5QkUAe/3q6o3A5H4WmnLQ
+            07o5IewmuBzHiqkJxWiKKodO1QoCAoenVSHXnq+6Dkbixdy2LdFBOBOoIUz3qs1hOq2ztQxHhFBGKDabhmtEODoB07Uqh3ROGAPP
+            V1+AqEU8HK4KYmtNPQg8HvsARr6ssCncaSVrN55CUF+iLca/SoGvPX90CgjumEPfhzWB9RHlMvL8jhsc6m/h1LQX7LQg7f8AVXqO
+            CLyBIzCAOVgbDw5CWQXk56nugTA4WiRim1nbd5Vdp5WSJ7lYBh6GD2KBlALXOFDw8EKcHKslqPlCQ9a1m+uiOMfNUt6IBFGioc9T
+            3QIuKBTJfBOrPJO6eNemLHyiv9UCeuoSEKLABpLeOA6SBxUqsa16uvWZBvsRop4+wdkTqgc9b3QcNtBCdPjEnoLwLRD6/oop6vMN
+            oEbOvRqYQwDSG1OeyNOLpkrj0l9jqi4JJDQBu7oE7cEgQTlzxWrrwT4D5QfxB0KYjiE/kro+xwwMf3/CeBaIWJTO3+TKw5ZBeoSE
+            Glg4fHnOdI5TIahO3JbB9J8cNsB0hwAMMD4Q+UQ0cooVRvztawn4RxPuLCyFPBIMR+izoCa9qSSHgeJhUb8n/9oADAMBAAIQAxIA
+            ABDzxBhBDhDAhDyjzgQjzQziiyjyjzgjSxSzzCzzyjyzDhxiCBARTyjziSxTDSARQTyjyhhCCjTRxgjyjzxwAgCzwTzTyjyyRBSA
+            ASSzzyjzjxSjwTjhDzyjzyDQRTCTAijyjygiCjhBjRSDyjzgCSBxxQjiTyjDBADCCBBCDDCD/9oACAEDEAE/EP5T/9oACAECEAE/
+            EP5T/9oACAEBAgE/EOc+DRS0ReF2XAyAQQ4Ai7hNoP4jznTolVbFH44AEyA4BBDiUBv4X0AU6dAoBb4XyjcitiN4Rte7qIZAIIOE
+            8QJk3AIfy3mqRITsjAA7EcPsniqq/wAoBD0cRC0DLU2wRwjYLfSJC4HQKHAIJv57ysOFoA4nwMX2ThpyZA+USnoBf5gnkAa/MIdB
+            MCMyN1jmCzzChdBA8GR6KmZpFUaXYI6AoMasEU2IBAkUhYtpCCAw7YTfXUJ/4LztcJraVJa5DKpIlQIuk+JHqSgkS9zQZci49xTL
+            sFIAfAHAXNVNgDQ/Q3YEWAxpFh6wKQkEUUX/AEipSQYMQYGzFQAf4IFbFMJSGhoAHqsxR858chXBgNiYu6LAF2jsmsOAC4tlZOdo
+            26JAERMUBZ1CbRBrhgLV8Ibydj+IjeQAAO19ABisQgtmEI/RL6BNjeXCFnQYwdEdUCMAFOHLgHB/KK+EjdhUwAG6gDVun8EOKG2k
+            FNYsoNwuNwLhlLjjMI7A5oGY1d4HhBklCZnBhAB5gAhmQRQtZBXRY3VXshSZsSUW4wMFGgJa48Ik6zjZgHwhMCBNTElLlmRuizUz
+            AzDTZE7jGOKmrKeP8MsFojkKlMxsQ3oJDon5CKDcUPWRGIa0tlHglhD7ZXRICZ9BUgUsQGZk6MRHiBsYqDAS6iqfgwD7ICOARmua
+            kJxiTVC6OswkyAVcJsgiTvdgMIQ79f8ADBSiTkwt5O1GqebFkU+qB8KCx1RqYBIcqBq00djgi7tsemYLCcplkBqU/n2bkJhIxYql
+            Won/AAZ60AQd1WyEEsMxuMskJF8BAyAUT/6RMBUc19yMDrkb9Jp/yJiBwRzrn1F/nw4O63SKpsg5DGwMo2Ynu2O+BQNZkUiC4uGy
+            hRhC3lGd4pi2SAG5MAnRWrW9lnwzMdxVxAjk+k3qJjBu05qGpBkMgDEsgFutiixwU6QmenlYyRdFP91QF15ZOcwwN8Z6XalHZ592
+            qMZwfdEBEVbiGadqt3oxzQeGWc+EZJ9x+AcOmQLY891TuNS6H3A38AhBeQDtRziQipcF6HdMONON1BDnpieF4XCgINAXDLmClOAX
+            1T6EcTlUOSQ7KQ1Gdb7ISpGjQaVMVD/CaR0CNT8EbJNR1J1RAOlPnQASEAKw3Q14/wC6ekDuK6O0jZjbow2QHWiAM1fCZCMptv1T
+            DDYaQD1dQiCohBpVEHWHtMnRQ9qHGs0QhKoit0HjVdazzB7WQBO4QqO0Yn+A+imwgWBqlLpfUIzknQSEAD8w0+SCOHlvkbbqOiNI
+            2rI42HBZPzvo3lSUhiQc0AbyjISa/KYw8WhDBfKVKweqGF7yhYMHtT9dMpr6gUfsNGFFPQth0R3DFnD1qsSPoBjXDnEm2MmBkE10
+            UOZS5tUxQexZXPZkO8KIMBheTouaAhg0U+ozsKe5CgF2C6ByEpsCOEGR8Tyyktk+Rg9EFvhA3I4foiLQ1IC+e9u6ikmpNhqUGMZu
+            Xn6XrTynnYTbw4Uy/wB8kOxTnKEPnJJ31jDB8DzKLiQEfCEmRu9jusLQfy+ExIllIVGwUgqT9UOYgUCQAjFYEy2AX+0FVNvTsiJB
+            9secur4YfclUjoMWjY8qCsHdMhep26IGzAs1H6rmFvQCvCfZq6SiwjqspmekBDCKJouRN8i6AwKpGPkQXPOfBO2CISnhuWjz2RsH
+            Agj3QqNP0k9nUk8uTulQ1Bbb9DmeWXTg7iqNwA4Gr+X4gAwmt9dUUXqvP3pZ9BSoMCQVQsrT1DsQM0fT5ERlPynKMPeoqQXHkOxG
+            DcAOM3uCfVFoSUB9SFm9I3LDdZ6aGEJRTOVThA8my9O/PRZkx91EJxaBGoW+T6GW+jB8qWEPgWFe3wdlYYKdVQzHBVBAbH4UF9vm
+            /Uy2wIvyNZ3ooRpAHLdO0D+slcROVaXe8/ckbEgAJgG50+WF2yB+ED6QWFB5/wDJDhsp+d8djHur/OQyJlOS7k7fBwMly+HA2jTt
+            iudPyqeW1/o0bsnSoMGHbnPrkNJJQQGGTwgjpH0sAymhR5QzCapc5paKu48J+fXRuUZtc2DOjuqKwrLS34MDVOobU/Ci3sFU9pWM
+            9jQ7ADKOmxMBjYbthz6aDofiLHnFASco4CKW9GyaevSQnsmETqxdD/Cidg6cWyav2QvilNSgYl+0J1SZ9q8HTp0+YoEEEfKY2pG2
+            EVYElsX52QY9g/qZVqA4JWZ1WOMSmncBdZ3FaYVUvw32F1MIj8gDgvADC4BLHJHgSiUMmKOHOhrEUlZwSTsCN1/tgL9eYk3dA0dA
+            xVQBqT/CA7UfH0yG1dpt4oiRKLjE3KP/2Q==
+        run: |
+          printf '%s' "$B64" | tr -d ' \n' | base64 -d > profile.jpg
+          ls -l profile.jpg
+          file profile.jpg
+          git config user.name "zagendypharma"
+          git config user.email "zagendypharma@gmail.com"
+          git add profile.jpg
+          git commit -m "Add profile photo [skip ci]" || echo "nothing to commit"
+          git push
