@@ -1,0 +1,1664 @@
+[
+ {
+  "id": "SDG-SKILL-0001",
+  "type": "skill",
+  "name": "أول فيديو في سلسلة Claude Tips & Tricks: إزاي تعمل مهارة",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: أول فيديو في سلسلة Claude Tips & Tricks: إزاي تعمل مهارة (Skill) تخلي Claude يشتغل بطريقتك انت.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skill ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skill"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0070",
+   "SDG-FLOW-0081",
+   "SDG-SKILL-0005",
+   "SDG-SKILL-0008",
+   "SDG-SKILL-0009",
+   "SDG-SKILL-0012",
+   "SDG-SKILL-0014",
+   "SDG-SKILL-0015"
+  ],
+  "tags": [
+   "Claude",
+   "Skill",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02Z8g1jk1PhZ41KgnaazD5y1rywrAAfgcxGJPYUWxucHUVbpEtSa15XASE2YULNCkTl/",
+    "date": "2026-11-06",
+    "author": "Eslam Mohsen"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0002",
+  "type": "skill",
+  "name": "بيشرح إزاي تبني مهارات (Skills) لـ Claude وCodex من شغلك",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: بيشرح إزاي تبني مهارات (Skills) لـ Claude وCodex من شغلك وخبرتك نفسها وتعيد استخدامها بدل ما تبدأ من الصفر كل مرة.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Codex ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Codex",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0007",
+   "SDG-FLOW-0028",
+   "SDG-FLOW-0077",
+   "SDG-FLOW-0107",
+   "SDG-PLUGIN-0004",
+   "SDG-SKILL-0003",
+   "SDG-SKILL-0004",
+   "SDG-SKILL-0006"
+  ],
+  "tags": [
+   "Claude",
+   "Codex",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0jbSqWDrUzf6WGGUNgZLwUW7LhtnHW6EzBuknHZAiAetJkCPvVEfLyvxMDuJ2Gf33l/",
+    "date": "2026-11-21",
+    "author": "Ahmed Nagdy"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0003",
+  "type": "skill",
+  "name": "تقدر تنسخ أي تطبيق بـ Claude وتوفّر اشتراكات شهرية ممكن",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: تقدر تنسخ أي تطبيق بـ Claude وتوفّر اشتراكات شهرية ممكن توصل لآلاف؛ الأداة اسمها Replica — 11 مهارة مجانية بتشتغل كفريق كامل.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Replica ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Replica",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0028",
+   "SDG-SKILL-0002",
+   "SDG-SKILL-0004",
+   "SDG-SKILL-0006",
+   "SDG-SKILL-0010",
+   "SDG-SKILL-0011"
+  ],
+  "tags": [
+   "Claude",
+   "Replica",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02kCq2dRrCWgDHCQA6Rg99paWKVzh7nzW8YhUtMR2bsLEJPTdhhtPXEnDMYWh98UUZl/",
+    "date": "2026-11-23",
+    "author": "Mustafa AI"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0004",
+  "type": "skill",
+  "name": "ريل بعنوان «10,000 مهارة في Claude» — عن مكتبة مهارات",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ريل بعنوان «10,000 مهارة في Claude» — عن مكتبة مهارات ضخمة لـ Claude.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0028",
+   "SDG-SKILL-0002",
+   "SDG-SKILL-0003",
+   "SDG-SKILL-0006",
+   "SDG-SKILL-0010",
+   "SDG-SKILL-0011"
+  ],
+  "tags": [
+   "Claude",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0AjqbWdqv2nJrk2E2MPgaTsZMKmtoi6xCE7gBpa4upg1FUZoZaLPzUp6Ah4gRCNbwl/",
+    "date": "2026-11-05",
+    "author": "Ahmed Adel"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0005",
+  "type": "skill",
+  "name": "ريل بعنوان «The Arena Skill» بيتناول مشكلة إجابات Claude",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ريل بعنوان «The Arena Skill» بيتناول مشكلة إجابات Claude الضعيفة وإزاي المهارة دي بتعالجها.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skill ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skill"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0070",
+   "SDG-FLOW-0081",
+   "SDG-SKILL-0001",
+   "SDG-SKILL-0008",
+   "SDG-SKILL-0009",
+   "SDG-SKILL-0012",
+   "SDG-SKILL-0014",
+   "SDG-SKILL-0015"
+  ],
+  "tags": [
+   "Claude",
+   "Skill",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0uyxX175zyBmxdUQv8XdMZmWvzC8oqSVQKj8gMe3BqpUY6r9p35JmxmRhTEHEp8wol/",
+    "date": "2026-11-07",
+    "author": "Abdallah"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0006",
+  "type": "skill",
+  "name": "ريل: «أفضل 25 مهارة مجانية لـ Muse» بيخلوه فريق كامل —",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ريل: «أفضل 25 مهارة مجانية لـ Muse» بيخلوه فريق كامل — تصميم وبرمجة وتسويق — من لينك GitHub بس؛ إطار الفيديو بيبدأ بقسم «التصميم والفيديو» والواجهات.",
+  "capabilities": [
+   "استخدام Muse ضمن هذا سير العمل",
+   "استخدام GitHub ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Muse",
+   "GitHub",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0009",
+   "SDG-CONN-0003",
+   "SDG-CONN-0004",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0028",
+   "SDG-FLOW-0085",
+   "SDG-FLOW-0107",
+   "SDG-SKILL-0002"
+  ],
+  "tags": [
+   "GitHub",
+   "Muse",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/reel/963764713272035/",
+    "date": "2026-11-26",
+    "author": "Gamal Farag Abdelnaser"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0007",
+  "type": "skill",
+  "name": "مشروع GitHub مفتوح المصدر اسمه book-to-skill: بيحوّل",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: مشروع GitHub مفتوح المصدر اسمه book-to-skill: بيحوّل كتابًا تقنيًا أو مجلد مستندات (PDF وEPUB وDOCX وغيرها) إلى مهارة وكيل واحدة جاهزة، فيدرسها الوكيل ويرجع لها أثناء الشغل من غير ما يعيد قراءة الكتاب كله، وباستهلاك توكنز أقل بكتير.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام Codex ضمن هذا سير العمل",
+   "استخدام GitHub Copilot CLI ضمن هذا سير العمل",
+   "استخدام Amp ضمن هذا سير العمل",
+   "استخدام Hermes Agent ضمن هذا سير العمل",
+   "استخدام OpenCode ضمن هذا سير العمل",
+   "استخدام MCP ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تحويل الكتب والمستندات إلى مهارة للوكيل"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "Codex",
+   "GitHub Copilot CLI",
+   "Amp",
+   "Hermes Agent",
+   "OpenCode",
+   "MCP"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0007",
+   "SDG-CONN-0002",
+   "SDG-CONN-0003",
+   "SDG-CONN-0004",
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016"
+  ],
+  "tags": [
+   "Amp",
+   "Claude Code",
+   "Codex",
+   "GitHub Copilot CLI",
+   "Hermes Agent",
+   "MCP",
+   "OpenCode",
+   "book"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "15_KNOWLEDGE_MANAGEMENT"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02zLtS7G9seDtiSUJy8qXL3n5D9yRWQESPojpktdsA5Qza7yn2DZ9U48SVXCWBY5YBl/",
+    "date": "2026-11-26",
+    "author": "Hicham Taleb"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0008",
+  "type": "skill",
+  "name": "مهارة (Skill) لعمل عروض تقديمية HTML بسهولة وسرعة.",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: مهارة (Skill) لعمل عروض تقديمية HTML بسهولة وسرعة.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skill ضمن هذا سير العمل",
+   "استخدام HTML presentations ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skill",
+   "HTML presentations"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0070",
+   "SDG-FLOW-0081",
+   "SDG-SKILL-0001",
+   "SDG-SKILL-0005",
+   "SDG-SKILL-0009",
+   "SDG-SKILL-0012",
+   "SDG-SKILL-0014",
+   "SDG-SKILL-0015"
+  ],
+  "tags": [
+   "Claude",
+   "HTML presentations",
+   "Skill",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02w2gGNZpXiA4LHdeNf8wbJYRHMhCZwVy4MuGwVGyYPW2gp6ZUPmh9Hx7rXNkDEb7ml/",
+    "date": "2026-11-16",
+    "author": "Sharief Abdelmonem"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0009",
+  "type": "skill",
+  "name": "مهارة Claude للتفكيك والتحليل ثلاثي الأبعاد (3D",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: مهارة Claude للتفكيك والتحليل ثلاثي الأبعاد (3D Teardown) — تفكيك أي تصميم/منتج لعناصره بشكل ثلاثي الأبعاد.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skill ضمن هذا سير العمل",
+   "استخدام 3D ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skill",
+   "3D"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0070",
+   "SDG-FLOW-0081",
+   "SDG-SKILL-0001",
+   "SDG-SKILL-0005",
+   "SDG-SKILL-0008",
+   "SDG-SKILL-0012",
+   "SDG-SKILL-0014",
+   "SDG-SKILL-0015"
+  ],
+  "tags": [
+   "3D",
+   "Claude",
+   "Skill",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid026aheovVNm5mP3SjgcsmkVBxTDfmDLHShbFWRDyiNAQXRoBa9g8zH2M2YwhDMjTmYl/",
+    "date": "2026-11-20",
+    "author": "Digitalegyptienne"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0010",
+  "type": "skill",
+  "name": "نسخ أي تطبيق باستخدام Claude Code: أداة Replica المكوّنة",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: نسخ أي تطبيق باستخدام Claude Code: أداة Replica المكوّنة من 11 مهارة مجانية.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام Replica ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "Replica",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0028",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044"
+  ],
+  "tags": [
+   "Claude Code",
+   "Replica",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0p8RXs1cgfnGTXRw1GoZNniFjZgPc7JpWJ5tFun3xBGK9d8JNNKoSuwdCNobqLDTSl/",
+    "date": "2026-11-06",
+    "author": "Diyaa Albouzan Tech"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0011",
+  "type": "skill",
+  "name": "نفس ريل Ahmed Adel اللي قبله («10,000 مهارة في Claude»)",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: نفس ريل Ahmed Adel اللي قبله («10,000 مهارة في Claude») متشارك مرة تانية.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Skills ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "توسيع قدرات الوكيل بمهارة جاهزة قابلة لإعادة الاستخدام"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Skills"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0028",
+   "SDG-SKILL-0002",
+   "SDG-SKILL-0003",
+   "SDG-SKILL-0004",
+   "SDG-SKILL-0006",
+   "SDG-SKILL-0010"
+  ],
+  "tags": [
+   "Claude",
+   "Skills",
+   "skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0wcXwwrKvmz3NqpxasuZuiiGZiU7qrvvRuFmzS7RQ9sfLxM4JLnTCe7qTQrztiAiSl/",
+    "date": "2026-11-05",
+    "author": "Ahmed Adel"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0012",
+  "type": "skill",
+  "name": "منشور تحديث 2026-11-27 — Claude، Anthropic، Claude Code",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Claude، Anthropic، Claude Code. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: Claude، Anthropic، Claude Code، Skill، Agent، Plugin"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Anthropic",
+   "Claude Code",
+   "Skill",
+   "Agent",
+   "Plugin"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0007",
+   "SDG-AGENT-0011",
+   "SDG-CONN-0003",
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0013",
+   "SDG-FLOW-0016"
+  ],
+  "tags": [
+   "Agent",
+   "Anthropic",
+   "Claude",
+   "Claude Code",
+   "Plugin",
+   "Skill"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid027FA1B5hxtwe3yEmM3xvAWmtkFWciYF4zfyP7y5SK6Wj4pzYJqX7Joh4nk1EeXQ1Ml/",
+    "date": "2026-11-27",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0013",
+  "type": "skill",
+  "name": "منشور تحديث 2026-11-28 — مهارة، كابشن",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول مهارة، كابشن. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: كلود، مهارة، كابشن"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "مهارة",
+   "كابشن"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0003",
+   "SDG-AGENT-0004",
+   "SDG-AGENT-0006",
+   "SDG-AGENT-0008",
+   "SDG-AGENT-0010",
+   "SDG-FLOW-0089",
+   "SDG-FLOW-0091",
+   "SDG-FLOW-0093"
+  ],
+  "tags": [
+   "كابشن",
+   "كلود",
+   "مهارة"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0y3mHpsM1hiYX2pE1MyBLnVrp6NT1ce1iCpfhH2d57Tv5TW9pLRgLqU2cEABAsC7Al/",
+    "date": "2026-11-28",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0014",
+  "type": "skill",
+  "name": "منشور تحديث 2026-11-30 — Claude، ChatGPT، Gemini",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Claude، ChatGPT، Gemini. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: Claude، ChatGPT، Gemini، Skill، GitHub"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Skill",
+   "GitHub"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0009",
+   "SDG-AGENT-0011",
+   "SDG-CONN-0003",
+   "SDG-CONN-0004",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0020",
+   "SDG-FLOW-0024",
+   "SDG-FLOW-0041"
+  ],
+  "tags": [
+   "ChatGPT",
+   "Claude",
+   "Gemini",
+   "GitHub",
+   "Skill"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0213CXT66nzPND2de18Hf6pTEP6ADZY6B4chGjDtq1T9mCpUcXvxiMQHLH9FMfKrCel/",
+    "date": "2026-11-30",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0015",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-01 — Claude، ChatGPT، Skill",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Claude، ChatGPT، Skill. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: Claude، ChatGPT، Skill، GitHub"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "ChatGPT",
+   "Skill",
+   "GitHub"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0009",
+   "SDG-CONN-0003",
+   "SDG-CONN-0004",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0024",
+   "SDG-FLOW-0041",
+   "SDG-FLOW-0056",
+   "SDG-FLOW-0070"
+  ],
+  "tags": [
+   "ChatGPT",
+   "Claude",
+   "GitHub",
+   "Skill"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02jz4d2JTPQQH2Po1JxG93PE19Dmiwb6V3SwGZG93KcrXB8ydMnFanSCDX3jPyXLSRl/",
+    "date": "2026-12-01",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0016",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-01 — مهارة، مهارات",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول مهارة، مهارات. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: مهارة، مهارات"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "مهارة",
+   "مهارات"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-SKILL-0018"
+  ],
+  "tags": [
+   "مهارات",
+   "مهارة"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02sgd8kFCwLt9b7fzeGffAgZQGZZXELnRf45cWjFLCE98YDv8BycvfrgYisRa9UZGsl/",
+    "date": "2026-12-01",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0017",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-13 — Skill، Agent",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Skill، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: Skill، Agent"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "Skill",
+   "Agent"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0007",
+   "SDG-AGENT-0011",
+   "SDG-CONN-0003",
+   "SDG-FLOW-0070",
+   "SDG-FLOW-0081",
+   "SDG-SKILL-0001",
+   "SDG-SKILL-0005",
+   "SDG-SKILL-0008"
+  ],
+  "tags": [
+   "Agent",
+   "Skill"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02k6WLcFz6B5iJL7rF4AC3iCRMhFgtAgtH4GyoL3eNQSzrGDvUsuGGjXCJE4DJNkfdl/",
+    "date": "2026-12-13",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0018",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-13 — مهارة، مهارات",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول مهارة، مهارات. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: مهارة، مهارات"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "مهارة",
+   "مهارات"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-SKILL-0016"
+  ],
+  "tags": [
+   "مهارات",
+   "مهارة"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0CbK9ot44ttK5Pb7UsY1AFWYXXZi267sdgVDDzLRD8WR4FqRTERxp1B6K8XSZ2EsPl/",
+    "date": "2026-12-13",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0019",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-14 — مهارة",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول مهارة. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: كلود، مهارة"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "مهارة"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0003",
+   "SDG-AGENT-0004",
+   "SDG-AGENT-0006",
+   "SDG-AGENT-0008",
+   "SDG-AGENT-0010",
+   "SDG-FLOW-0089",
+   "SDG-FLOW-0091",
+   "SDG-FLOW-0093"
+  ],
+  "tags": [
+   "كلود",
+   "مهارة"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02E4pje7ULY8HgQBS43xVo3jTVPTEKwoZMb2H2UHZwcqM3BQjcDrs6KEJ1uPS9adkAl/",
+    "date": "2026-12-14",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0020",
+  "type": "skill",
+  "name": "منشور تحديث 2026-12-18 — وكيل، مهارة، كابشن",
+  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل، مهارة، كابشن. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+  "capabilities": [
+   "موضوعات مذكورة في المنشور: وكيل، مهارة، كابشن"
+  ],
+  "practical_applications": [
+   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+  ],
+  "requirements_dependencies": [
+   "وكيل",
+   "مهارة",
+   "كابشن"
+  ],
+  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0089",
+   "SDG-FLOW-0097",
+   "SDG-SKILL-0013"
+  ],
+  "tags": [
+   "كابشن",
+   "مهارة",
+   "وكيل"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0JMc6aFJCdr5Xw2jfrhZRPAcSrg2EF65pQuek7L4dm13mneHntLfo8wgdi5S6vYHLl/",
+    "date": "2026-12-18",
+    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_update_2026-11-27_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0021",
+  "type": "skill",
+  "name": "GPT Code Video Skills",
+  "description": "كتالوج مرجعي ضخم لمهارات فيديو بالكود (662 مهارة) وسكربتا تفكيك/تحليل فيديو رائج بلا تبعيات pip.",
+  "capabilities": [
+   "كتالوج مرجعي ضخم لمهارات فيديو بالكود (662 مهارة) وسكربتا تفكيك/تحليل فيديو رائج بلا تبعيات pip."
+  ],
+  "practical_applications": [
+   "كتالوج مرجعي ضخم لمهارات فيديو بالكود (662 مهارة) وسكربتا تفكيك/تحليل فيديو رائج بلا تبعيات pip."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "clone كمرجع بحث باسم video-code-studio، استعمال السكربتين محليًا على فيديو مملوك/مسموح، وعدم تثبيت أي مهارة من الكتالوج دون فحص مصدرها الأصلي.",
+  "limitations": [
+   "لا تثبيت جماعي من الكتالوج.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: جاهز",
+   "بدائل مذكورة في المصدر: analyze-video وrea-video الموجودتان."
+  ],
+  "related_ids": [
+   "SDG-CONN-0005",
+   "SDG-CONN-0006",
+   "SDG-CONN-0007",
+   "SDG-CONN-0008",
+   "SDG-FLOW-0142",
+   "SDG-FLOW-0143",
+   "SDG-FLOW-0144",
+   "SDG-SKILL-0022"
+  ],
+  "tags": [
+   "GPT Code Video Skills",
+   "الفيديو والمونتاج",
+   "جاهز"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/zhenbai123/GPT-code-video-skills",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-18",
+  "verification_notes": "تحقق 2026-12-18: موجود، 1076 نجمة، MIT (وجزء rea-video تحت Apache-2.0)، أُنشئ 2026-12-12، 10 commits. كتالوج مجمّع من مصادر أخرى وتصنيفات SAFE/CAUTION ادعاء المؤلف لا تدقيق مستقل. عندنا rea-video وanalyze-video أصلًا؛ قيمته كمرجع بحث لا قدرة جديدة.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0022",
+  "type": "skill",
+  "name": "Remotion Skills",
+  "description": "مهارات Remotion الرسمية لفيديو بالكود (React).",
+  "capabilities": [
+   "مهارات Remotion الرسمية لفيديو بالكود (React)."
+  ],
+  "practical_applications": [
+   "مهارات Remotion الرسمية لفيديو بالكود (React)."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "لا تثبيت جديد؛ استعمال الموجود، ومراجعة حد 3 أشخاص قبل أي توسع فريق.",
+  "limitations": [
+   "لا قيمة مضافة من إعادة التثبيت.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: موجود أصلًا",
+   "بدائل مذكورة في المصدر: HyperFrames الموجود."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0017",
+   "SDG-CONN-0005",
+   "SDG-CONN-0007",
+   "SDG-CONN-0009",
+   "SDG-FLOW-0144",
+   "SDG-SKILL-0021",
+   "SDG-SKILL-0023",
+   "SDG-SKILL-0024"
+  ],
+  "tags": [
+   "Remotion Skills",
+   "الفيديو والمونتاج",
+   "موجود أصلًا"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION",
+   "07_MOTION_GRAPHICS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/remotion-dev/skills",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_already_available",
+  "verification_notes": "تحقق 2026-12-18: رسمي، 9646 نجمة. عندنا 17 مجلد remotion-* أصلًا (best-practices/create/markup/render/captions...). ترخيص Remotion خاص: مجاني للأفراد والفرق حتى 3 أشخاص وغير الربحي والتقييم تجاريًا أيضًا؛ فوق ذلك Creators ‏25$/شهر/مقعد وAutomators ‏0.01$/رندر بحد أدنى 100$/شهر.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0023",
+  "type": "skill",
+  "name": "ai-film-skills — AI Film Studio",
+  "description": "خط إنتاج فيلم متعدد المزودين (OpenAI/Gemini/ElevenLabs/Seedance وغيرها).",
+  "capabilities": [
+   "خط إنتاج فيلم متعدد المزودين (OpenAI/Gemini/ElevenLabs/Seedance وغيرها)."
+  ],
+  "practical_applications": [
+   "خط إنتاج فيلم متعدد المزودين (OpenAI/Gemini/ElevenLabs/Seedance وغيرها)."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "لا تثبيت ولا مفاتيح دون قرار الدكتور وميزانية واضحة؛ إن لزم: فحص كود وحساب تكلفة المشهد قبل أي مفتاح.",
+  "limitations": [
+   "تكلفة وخصوصية أصول.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: HyperFrames/Remotion وتوليد Muse."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0005",
+   "SDG-CONN-0007",
+   "SDG-FLOW-0144",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0021"
+  ],
+  "tags": [
+   "ai-film-skills",
+   "الفيديو والمونتاج",
+   "قيد التحقق"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/realaman90/ai-film-skills",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: موجود، 11 نجمة، MIT للكود لكن التشغيل مدفوع فعليًا بمفاتيح سبعة مزودين والفيديو يُحاسب بالثانية، ويرفع أصولًا إلى AWS S3 بروابط موقعة/عامة، وتعليمات تثبيته تشير لريبو باسم مختلف — عدم تطابق يستحق الحذر. عندنا HyperFrames وRemotion.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0024",
+  "type": "skill",
+  "name": "china-city-promo-skill",
+  "description": "قالب SKILL.md لخط إنتاج فيديو ترويجي لمدينة (تعليق إنجليزي وترجمة ثنائية).",
+  "capabilities": [
+   "قالب SKILL.md لخط إنتاج فيديو ترويجي لمدينة (تعليق إنجليزي وترجمة ثنائية)."
+  ],
+  "practical_applications": [
+   "قالب SKILL.md لخط إنتاج فيديو ترويجي لمدينة (تعليق إنجليزي وترجمة ثنائية)."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "قراءته كمرجع هيكل فقط دون نسخ محتواه أو أدواته.",
+  "limitations": [
+   "لا يستحق تثبيتًا.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: مهارات promo/video العامة عندنا."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0005",
+   "SDG-CONN-0007",
+   "SDG-FLOW-0144",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0021"
+  ],
+  "tags": [
+   "china-city-promo-skill",
+   "الفيديو والمونتاج",
+   "قيد التحقق"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/cc777ai/china-city-promo-skill",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: موجود لكن 11 نجمة وcommit واحد، MIT مكتوب في README بلا ملف LICENSE، ومحتواه سياحي صيني ضيق؛ قيمته هيكل قالب فقط وأدوات التنفيذ داخل SKILL.md لم تُفحص.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0025",
+  "type": "skill",
+  "name": "code-driven-mv-skill",
+  "description": "محرك فيديو موسيقي متزامن مع الإيقاع: تحليل صوت وWhisper ورندر Chromium/FFmpeg.",
+  "capabilities": [
+   "محرك فيديو موسيقي متزامن مع الإيقاع: تحليل صوت وWhisper ورندر Chromium/FFmpeg."
+  ],
+  "practical_applications": [
+   "محرك فيديو موسيقي متزامن مع الإيقاع: تحليل صوت وWhisper ورندر Chromium/FFmpeg."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "لا اعتماد قبل ظهور ترخيص واضح وفحص الكود؛ يُذكر كفكرة فقط.",
+  "limitations": [
+   "غياب الترخيص مانع.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: inimotion-lyrics الموجودة، HyperFrames."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0005",
+   "SDG-CONN-0007",
+   "SDG-FLOW-0144",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0021"
+  ],
+  "tags": [
+   "code-driven-mv-skill",
+   "الفيديو والمونتاج",
+   "قيد التحقق"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/x-half/code-driven-mv-skill",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: موجود، 59 نجمة، 8 commits، وبلا أي ترخيص (لا ملف LICENSE) أي كل الحقوق محفوظة افتراضيًا — لا حق استخدام/تعديل قانوني واضح رغم مجانية التنزيل، وكوده التنفيذي كامل يحتاج فحصًا. عندنا inimotion-lyrics ومهارات كلمات/موسيقى.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0026",
+  "type": "skill",
+  "name": "muse-video-prompt-skill",
+  "description": "مهارة صياغة برومبتات توليد فيديو Muse مع استخراج إطارات مرجعية محليًا.",
+  "capabilities": [
+   "مهارة صياغة برومبتات توليد فيديو Muse مع استخراج إطارات مرجعية محليًا."
+  ],
+  "practical_applications": [
+   "مهارة صياغة برومبتات توليد فيديو Muse مع استخراج إطارات مرجعية محليًا."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "clone إلى مجلد مهارات الوكيل بعد فحص السكربت، وتجربة توليد واحدة للتحقق من التوفر الإقليمي قبل أي اعتماد.",
+  "limitations": [
+   "لا وعد بقدرة توليد قبل تجربة فعلية.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: برومبتات فيديو HyperFrames/Remotion الحالية."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0005",
+   "SDG-CONN-0007",
+   "SDG-FLOW-0144",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0021"
+  ],
+  "tags": [
+   "muse-video-prompt-skill",
+   "الفيديو والمونتاج",
+   "قيد التحقق"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/masonmosen/muse-video-prompt-skill",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: مصدره مؤكد (masonmosen، 894 نجمة، MIT، أُنشئ 2026-10-05). سكربت extract_frames.py يستدعي ffprobe/ffmpeg محليًا بلا شبكة. لكن المؤلف نفسه يقول إن توليد Muse Video محجوب إقليميًا (403) حتى 2026-12-01 وقفل الوجه ضعيف — القيمة معلقة على التوفر الإقليمي.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0027",
+  "type": "skill",
+  "name": "nuwa-skill",
+  "description": "بناء مهارة «إطار تفكير خبير» من مواده العامة.",
+  "capabilities": [
+   "بناء مهارة «إطار تفكير خبير» من مواده العامة."
+  ],
+  "practical_applications": [
+   "بناء مهارة «إطار تفكير خبير» من مواده العامة."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "إن استُعمل: لشخصيات تاريخية/عامة فقط مع وسم واضح أنه نموذج مستنتج لا رأي الشخص، وفحص السكربتات قبل التشغيل.",
+  "limitations": [
+   "حذر نسب وأخلاقيات.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: مهارات بحث وتحليل عندنا."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0006",
+   "SDG-CONN-0007",
+   "SDG-CONN-0008",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0023"
+  ],
+  "tags": [
+   "nuwa-skill",
+   "البحث والتحليل والبيانات",
+   "قيد التحقق"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "11_DATA_ANALYSIS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/alchaincyf/nuwa-skill",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: مصدر واحد واضح، 40.7K نجمة، MIT، مجاني لكن التقطير يستهلك توكنز النموذج بكثافة. مخاطره انتحال/نسب أقوال لشخص حي وتقديم الاستنتاج كرأيه الحقيقي، والريبو نفسه يقر بحدوده. سكربتات مساعدة تحتاج فحصًا.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0028",
+  "type": "skill",
+  "name": "ui-ux-pro-max-skill",
+  "description": "ذكاء تصميم واجهات قابل للبحث: أنماط ولوحات وخطوط وإرشادات UX.",
+  "capabilities": [
+   "ذكاء تصميم واجهات قابل للبحث: أنماط ولوحات وخطوط وإرشادات UX."
+  ],
+  "practical_applications": [
+   "ذكاء تصميم واجهات قابل للبحث: أنماط ولوحات وخطوط وإرشادات UX."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "استعمال الموجود؛ لا تثبيت حزمة npm العالمية ولا Premium دون قرار.",
+  "limitations": [
+   "مكرر بنسخة حديثة.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: موجود أصلًا",
+   "بدائل مذكورة في المصدر: —"
+  ],
+  "related_ids": [
+   "SDG-AGENT-0017",
+   "SDG-CONN-0009",
+   "SDG-FLOW-0144",
+   "SDG-SKILL-0022",
+   "SDG-TOOL-0017",
+   "SDG-TOOL-0018",
+   "SDG-TOOL-0019",
+   "SDG-TOOL-0022"
+  ],
+  "tags": [
+   "ui-ux-pro-max-skill",
+   "الصور والتصميم",
+   "موجود أصلًا"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "08_IMAGE_GENERATION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_already_available",
+  "verification_notes": "تحقق 2026-12-18: موجود، MIT، الأساسي مجاني مفتوح كامل وPremium مدفوعة للهوية/الشعار. عندنا مجلد ui-ux-pro-max بنفس الأرقام المعلنة (80 نمطًا/194 قاعدة) أي نسخة حديثة، وسكربت بحثه Python قياسي بلا شبكة.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0029",
+  "type": "skill",
+  "name": "ست مهارات ذاكرة — عنوان فقط",
+  "description": "ست مهارات ذاكرة ذُكرت بعنوان فقط بلا أسماء ولا روابط.",
+  "capabilities": [
+   "ست مهارات ذاكرة ذُكرت بعنوان فقط بلا أسماء ولا روابط."
+  ],
+  "practical_applications": [
+   "ست مهارات ذاكرة ذُكرت بعنوان فقط بلا أسماء ولا روابط."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "لا شيء قبل معرفة الأسماء من منشور أو رابط.",
+  "limitations": [
+   "غير مؤكد.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: ذاكرة Muse الأصلية."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0007",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0023",
+   "SDG-SKILL-0024",
+   "SDG-SKILL-0025"
+  ],
+  "tags": [
+   "ست مهارات ذاكرة",
+   "قيد التحقق",
+   "قيد التحقق وغير المؤكد"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "17_EMERGING_TECHNOLOGIES"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: لا أسماء ولا روابط في الجرد فلا يمكن تقييم ما لا يُعرَف ولا تُنسب إليها أدوات معروفة دون دليل.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0030",
+  "type": "skill",
+  "name": "فاحص أمان مهارات قبل التثبيت — اسم غير ملتقط",
+  "description": "فاحص أمان للمهارات قبل تثبيتها ذُكر دون اسم أو رابط ملتقط.",
+  "capabilities": [
+   "فاحص أمان للمهارات قبل تثبيتها ذُكر دون اسم أو رابط ملتقط."
+  ],
+  "practical_applications": [
+   "فاحص أمان للمهارات قبل تثبيتها ذُكر دون اسم أو رابط ملتقط."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "إن اعتُمد SkillShield: فحص كوده هو نفسه أولًا وحسم ترخيصه، واستعماله خط دفاع أول لا ضمانًا.",
+  "limitations": [
+   "المنشور غير مؤكد والبديل يحتاج فحصًا.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: مهارات الأمان الموجودة وفحص يدوي."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0007",
+   "SDG-PLUGIN-0011",
+   "SDG-SKILL-0023",
+   "SDG-SKILL-0024",
+   "SDG-SKILL-0025"
+  ],
+  "tags": [
+   "فاحص أمان مهارات قبل التثبيت",
+   "قيد التحقق",
+   "قيد التحقق وغير المؤكد"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "17_EMERGING_TECHNOLOGIES",
+   "16_SECURITY_AND_PRIVACY"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: العنصر المنشور غير مؤكد. توجد أدوات حقيقية لا تُنسب للمنشور: SkillShield (423 نجمة، 45 قاعدة لحقن البرومبت وتسريب البيانات، محلي بلا تبعيات وفحص الملف المحلي لا يمس الشبكة؛ README يقول MIT وGitHub يعرض NOASSERTION — تناقض يستحق الحذر). عندنا security-review وmcp-security-review وai-trust-agent-skills مفاهيميًا بلا فاحص آلي بقواعد جاهزة.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ }
+]

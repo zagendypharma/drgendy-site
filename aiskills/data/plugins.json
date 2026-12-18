@@ -1,0 +1,582 @@
+[
+ {
+  "id": "SDG-PLUGIN-0001",
+  "type": "plugin",
+  "name": "5 إضافات مجانية بيخلوا Claude Code يكتب كود بمستوى مطوّر",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: 5 إضافات مجانية بيخلوا Claude Code يكتب كود بمستوى مطوّر سينيور.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام Extensions ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "Extensions"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044",
+   "SDG-FLOW-0072"
+  ],
+  "tags": [
+   "Claude Code",
+   "Extensions",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0fRmFvUz8fqUT2dgQTzsHXzzBHUdggtXdS52gPAEJRaePFS1GJi4wASXKUt5gjm8Ul/",
+    "date": "2026-11-19",
+    "author": "AIman"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0002",
+  "type": "plugin",
+  "name": "Claude بيقرا يوتيوب وGitHub وأي موقع من غير اشتراك API،",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: Claude بيقرا يوتيوب وGitHub وأي موقع من غير اشتراك API، باستخدام أداة Agent-Reach.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Agent-Reach ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Agent-Reach"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Agent-Reach",
+   "Claude",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02ciAzW3eHSbzhvgL1SWFQDNACyVUcvdeiU2K1jqaDTmvccRwsAog6eNZMKV4n3Z6ml/",
+    "date": "2026-11-07",
+    "author": "Digitalegyptienne"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0003",
+  "type": "plugin",
+  "name": "«تعبت تشرح نفس الحاجة لـ Claude كل مرة؟» أنثروبيك عملت",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: «تعبت تشرح نفس الحاجة لـ Claude كل مرة؟» أنثروبيك عملت إضافة اسمها Productivity: أمر /start بيعمل قائمة مهام ولوحة لشغلك وبيبدأ يفكّرك بالحاجات (الكابشن مقطوع بعد كده).",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Productivity plugin ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Productivity plugin"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Claude",
+   "Productivity plugin",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid022wVLTxqFJ7fQ4h6bkBHPUKbt3F8X7Dm6uAd86DPzXsZif4swvW45c9LETQRfH1qMl/",
+    "date": "2026-11-22",
+    "author": "Digitalegyptienne"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0004",
+  "type": "plugin",
+  "name": "«علّق بكلمة Coding وهبعت لك الخمس لينكات مع الدليل»: خمس",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: «علّق بكلمة Coding وهبعت لك الخمس لينكات مع الدليل»: خمس إضافات بيقول إن من غيرها البناء على Claude Code أو Codex بيضيّع وقتك — والخمس إضافات مش مذكورين بالاسم في الكابشن الظاهر.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام Codex ضمن هذا سير العمل",
+   "استخدام Extensions ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "Codex",
+   "Extensions"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0007",
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044"
+  ],
+  "tags": [
+   "Claude Code",
+   "Codex",
+   "Extensions",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02htq1MzRqF7FmnH3y9BSaZbeeRM836hVc6tLbzswSptBGtQcHaJ7iKpeGtkLEcuFRl/",
+    "date": "2026-11-22",
+    "author": "Abdallah AI"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0005",
+  "type": "plugin",
+  "name": "أداة MarkItDown من مايكروسوفت: بتحوّل ملفاتك لأي صيغة",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: أداة MarkItDown من مايكروسوفت: بتحوّل ملفاتك لأي صيغة مناسبة قبل ما ترفعها لـ Claude عشان يفهمها أحسن.",
+  "capabilities": [
+   "استخدام MarkItDown ضمن هذا سير العمل",
+   "استخدام Microsoft ضمن هذا سير العمل",
+   "استخدام Claude ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "MarkItDown",
+   "Microsoft",
+   "Claude"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Claude",
+   "MarkItDown",
+   "Microsoft",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0w5Qhr6EAC7ZH8FheJcCeP19Zjrnj6EDd1757yXnwKL2sS3ZV6LGXUUGMNk2q2tzvl/",
+    "date": "2026-11-16",
+    "author": "Digitalegyptienne"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0006",
+  "type": "plugin",
+  "name": "اختبار إضافة Humanizer على Claude — هل بتخلي النص",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: اختبار إضافة Humanizer على Claude — هل بتخلي النص المولّد يبان مكتوب ببشر فعلًا ولا لأ.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Humanizer ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Humanizer"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Claude",
+   "Humanizer",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02fYyH9sYCMKoQdn3NQFs7gsdWxihYXUZNYB6mpR4TPMMKEGBHubuggh8j89hJ9LU7l/",
+    "date": "2026-11-20",
+    "author": "كود بالكلام - أدوات وشرح ذكاء اصطناعي"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0007",
+  "type": "plugin",
+  "name": "ريل بيحذّر: ما تبدأش Claude Code قبل ما تثبّت 4 إضافات،",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ريل بيحذّر: ما تبدأش Claude Code قبل ما تثبّت 4 إضافات، وبيزعم إنها بتوفّر لحد 90% وبتقلل التوكنز 50%.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام Extensions ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "Extensions"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044",
+   "SDG-FLOW-0072"
+  ],
+  "tags": [
+   "Claude Code",
+   "Extensions",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02WNMRnE4ErVc3fnx161pv87M2qGWuF1GNUdXakM2CotPZv4A23YsMAqawt9UCcUXLl/",
+    "date": "2026-11-03",
+    "author": "Revoply AI"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0008",
+  "type": "plugin",
+  "name": "ريل عربي عن استخدام Claude Code مع 5 أدوات بتفرق فعلًا",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ريل عربي عن استخدام Claude Code مع 5 أدوات بتفرق فعلًا في الشغل، وفيه ملف PDF بيتبعت مقابل تعليق «كلود».",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude Code"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044",
+   "SDG-FLOW-0072"
+  ],
+  "tags": [
+   "Claude Code",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0vcKpuq43xMrcd7JzN8TvTkcR1bbg2RgYukrQKarSzKUJncdBGMhbgKBTGB5vgZJcl/",
+    "date": "2026-11-03",
+    "author": "Mahmoud Khalaf"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0009",
+  "type": "plugin",
+  "name": "شرح عملي بالعربي خطوة بخطوة: ربط 4 أدوات بـ Claude",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: شرح عملي بالعربي خطوة بخطوة: ربط 4 أدوات بـ Claude باستخدام Zernio.",
+  "capabilities": [
+   "استخدام Claude ضمن هذا سير العمل",
+   "استخدام Zernio ضمن هذا سير العمل",
+   "استخدام MCP ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude",
+   "Zernio",
+   "MCP"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-CONN-0002",
+   "SDG-CONN-0003",
+   "SDG-CONN-0004",
+   "SDG-SKILL-0007",
+   "SDG-TOOL-0001"
+  ],
+  "tags": [
+   "Claude",
+   "MCP",
+   "Zernio",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid02xcQyvooDYHVYKE49SQ1dVqdwSv3rRFiBHztYPKc9cRU4DL35gvGRo2Xyq1tGHY7Zl/",
+    "date": "2026-11-17",
+    "author": "Hamada"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0010",
+  "type": "plugin",
+  "name": "ما تعملش ريلز ذكاء اصطناعي بـ Claude Code قبل ما تجهّز 4",
+  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: ما تعملش ريلز ذكاء اصطناعي بـ Claude Code قبل ما تجهّز 4 إضافات، أولها تعليق صوتي طبيعي بـ ElevenLabs.",
+  "capabilities": [
+   "استخدام Claude Code ضمن هذا سير العمل",
+   "استخدام ElevenLabs ضمن هذا سير العمل"
+  ],
+  "practical_applications": [
+   "تقوية أدوات الذكاء الاصطناعي بإضافة مجانية"
+  ],
+  "requirements_dependencies": [
+   "Claude Code",
+   "ElevenLabs"
+  ],
+  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+  "limitations": [
+   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0001",
+   "SDG-FLOW-0006",
+   "SDG-FLOW-0010",
+   "SDG-FLOW-0016",
+   "SDG-FLOW-0017",
+   "SDG-FLOW-0035",
+   "SDG-FLOW-0044",
+   "SDG-FLOW-0072"
+  ],
+  "tags": [
+   "Claude Code",
+   "ElevenLabs",
+   "addons"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://facebook.com/61584486219142/posts/pfbid0k3SNcTUqwqKh5AP3fro49kcRmm1emrfR77PzEzaNt9Z8rUkHzE4sMRFA4pQQPAcTl/",
+    "date": "2026-11-03",
+    "author": "Moujtabakhalifa"
+   }
+  ],
+  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+  "review_date": "2026-12-18",
+  "source_origin": "ai_scan_corrected_cards",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0011",
+  "type": "plugin",
+  "name": "إضافة تتبع مشاهدات X — بلا اسم",
+  "description": "إضافة تتبع مشاهدات X ذُكرت بلا اسم ولا رابط.",
+  "capabilities": [
+   "إضافة تتبع مشاهدات X ذُكرت بلا اسم ولا رابط."
+  ],
+  "practical_applications": [
+   "إضافة تتبع مشاهدات X ذُكرت بلا اسم ولا رابط."
+  ],
+  "requirements_dependencies": [],
+  "install_or_use": "استعمال تحليلات X الأصلية فقط.",
+  "limitations": [
+   "غير مؤكد.",
+   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+   "بدائل مذكورة في المصدر: تحليلات X الرسمية."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0012",
+   "SDG-AGENT-0013",
+   "SDG-AGENT-0015",
+   "SDG-CONN-0007",
+   "SDG-SKILL-0023",
+   "SDG-SKILL-0024",
+   "SDG-SKILL-0025",
+   "SDG-SKILL-0026"
+  ],
+  "tags": [
+   "إضافة تتبع مشاهدات X",
+   "قيد التحقق",
+   "قيد التحقق وغير المؤكد"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "17_EMERGING_TECHNOLOGIES"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby",
+    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "pending_verification",
+  "verification_notes": "تحقق 2026-12-18: لا اسم ولا رابط فلا تحقق ممكن؛ إضافات X الطرف الثالثة قد تقرأ الجلسة/الصفحة ولا تُثبَّت بلا مصدر. البديل الرسمي عدّاد مشاهدات المنشور وتحليلات صاحب الحساب.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+  "review_date": "2026-12-18",
+  "source_origin": "library_66_kol_youm_malouma",
+  "merged_source_refs": []
+ }
+]

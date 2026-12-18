@@ -1,0 +1,132 @@
+// render.js — عرض فقط: بطاقات وشارات ومواضع رسوم (لا بحث ولا تخزين هنا)
+import { CATEGORY_META, STATUS_GROUPS, TYPE_LABELS, TYPE_ICONS, statusGroup } from "./config.js";
+import { favorites } from "./store.js";
+
+export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+export function categoryIcon(slug, size = 30) {
+  const meta = CATEGORY_META[slug] || { color: "#084D6B", icon: '<circle cx="12" cy="12" r="8"/>' };
+  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor"
+    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${meta.icon}</svg>`;
+}
+export const categoryColor = (slug) => (CATEGORY_META[slug] || {}).color || "#084D6B";
+
+export function typeIcon(type, size = 26) {
+  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor"
+    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TYPE_ICONS[type] || TYPE_ICONS.tool}</svg>`;
+}
+
+/**
+ * رسم توضيحي لكل عنصر يُفهم بالرؤية قبل القراءة:
+ * لون وأيقونة التصنيف الأساسي + أيقونة النوع + نقطة حالة التحقق،
+ * ونقش عقد معرفية موضعه مشتق حتميًا من معرّف السجل (ثابت بين الزيارات).
+ * موضع دمج لاحق: رسوم Antigravity/Gemini لكل عنصر تحل محل هذا الـSVG
+ * داخل .card-art دون تغيير بنية البطاقة.
+ */
+export function recordArt(rec, { large = false } = {}) {
+  const color = categoryColor(rec.primary_category);
+  const group = statusGroup(rec.verification_status);
+  const statusColor = { ready: "#0A6354", existing: "#07445F", pending: "#B87D12", rejected: "#B84A39" }[group];
+  return `<div class="card-art${large ? " card-art-large" : ""}" style="--cat:${color}" aria-hidden="true"
+      data-art-for="${esc(rec.id)}" data-art-type="${esc(rec.type)}" data-art-status="${group}">
+    <img class="card-art-img" src="assets/img/categories/${esc(rec.primary_category)}.svg" alt=""
+      width="640" height="400" loading="lazy" decoding="async">
+    <span class="art-type-icon" title="${esc(TYPE_LABELS[rec.type] || rec.type)}">${typeIcon(rec.type, large ? 30 : 24)}</span>
+    <span class="art-status-dot" style="background:${statusColor}" title="${esc(STATUS_GROUPS[group].label)}"></span>
+  </div>`;
+}
+
+export function statusBadge(rec) {
+  const group = statusGroup(rec.verification_status);
+  const s = STATUS_GROUPS[group];
+  return `<span class="badge ${s.className}">${s.label}</span>`;
+}
+export const typeBadge = (rec) => `<span class="badge badge-type">${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
+
+export function favButton(rec) {
+  const on = favorites.has(rec.id);
+  return `<button type="button" class="fav-btn${on ? " is-on" : ""}" data-fav="${esc(rec.id)}"
+    aria-pressed="${on}" aria-label="${on ? "إزالة من المفضلة" : "إضافة إلى المفضلة"}: ${esc(rec.name)}"
+    title="${on ? "في المفضلة" : "أضف للمفضلة"}">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <path d="M12 20.5S4.7 16 2.6 11.9C1.2 9.2 2.9 5.8 6 5.8c1.9 0 3.2 1 4 2.2h4c.8-1.2 2.1-2.2 4-2.2 3.1 0 4.8 3.4 3.4 6.1C19.3 16 12 20.5 12 20.5Z"
+        fill="${on ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg></button>`;
+}
+
+
+/**
+ * أزرار المصادر بأمر الدكتور 2026-12-18: المحتوى المستخرج يبقى في الموقع،
+ * ومعه زر للمصدر الرسمي وزر لكل منشور فيسبوك أصلي استُخرج منه العنصر.
+ * compact=true للبطاقة (أول منشور فقط بلا ازدحام)، وكاملًا في صفحة التفاصيل.
+ */
+export function sourceButtons(rec, { compact = false } = {}) {
+  const refs = (rec.facebook_refs || []).filter((f) => f && f.url);
+  const shown = compact ? refs.slice(0, 1) : refs;
+  const official = compact ? "" : (rec.official_source
+    ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">رابط المهارة/المصدر الرسمي ↗</a>`
+    : `<span class="source-none">لا مصدر رسمي موثّق بعد</span>`);
+  const posts = shown.map((f, i) => {
+    const who = f.author ? ` — ${esc(f.author)}` : "";
+    const when = f.date ? ` · ${esc(f.date)}` : "";
+    const label = compact ? "منشور صاحب المهارة ↗"
+      : `منشور صاحب المهارة${refs.length > 1 ? ` ${i + 1}` : ""}${who}${when} ↗`;
+    return `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  }).join("");
+  if (!official && !posts) return "";
+  return `<div class="source-actions${compact ? " source-actions-compact" : ""}">${official}${posts}</div>`;
+}
+
+export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
+  const color = categoryColor(rec.primary_category);
+  const catName = categoryNames[rec.primary_category] || rec.primary_category;
+  const source = rec.official_source
+    ? `<span class="card-source">مصدر رسمي موثّق</span>`
+    : `<span class="card-source is-muted">مرجع فيسبوك — بلا مصدر رسمي بعد</span>`;
+  const why = reasons.length
+    ? `<p class="why"><strong>ليه ظهر؟</strong> ${reasons.map(esc).join(" · ")}</p>` : "";
+  return `<article class="record-card" style="--cat:${color}">
+    ${recordArt(rec)}
+    <div class="card-top">${statusBadge(rec)}${typeBadge(rec)}${favButton(rec)}</div>
+    <h3 class="card-title"><a href="#/record/${esc(rec.id)}">${esc(rec.name)}</a></h3>
+    <p class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(catName)}
+      <span class="card-id" dir="ltr">${esc(rec.id)}</span></p>
+    ${why}
+    <div class="card-foot">${source}
+      <a class="open-link" href="#/record/${esc(rec.id)}">افتح السجل ←</a></div>
+    ${sourceButtons(rec, { compact: true })}
+  </article>`;
+}
+
+export function categoryCard(cat, count) {
+  const color = categoryColor(cat.slug);
+  return `<article class="category-card" style="--cat:${color}">
+    <div class="cat-art" data-art-category="${esc(cat.slug)}">
+      <img class="cat-thumb" src="assets/img/categories/${esc(cat.slug)}.svg"
+        alt="رسم توضيحي لتصنيف ${esc(cat.name_ar)}" width="640" height="400" loading="lazy" decoding="async">
+      <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.slug, 34)}</span>
+    </div>
+    <h3>${esc(cat.name_ar)}</h3>
+    <p class="cat-count"><strong>${count}</strong> سجل</p>
+    <a class="cat-open" href="#/category/${esc(cat.slug)}" aria-label="فتح تصنيف ${esc(cat.name_ar)}">فتح التصنيف ←</a>
+  </article>`;
+}
+
+/**
+ * موضع رسم Gemini التوليدي لاحقًا: عنصر placeholder أنيق بنفس الهوية.
+ * الاستبدال لاحقًا: ضع <img> داخل figure[data-gemini-slot] دون تغيير البنية حوله.
+ */
+export function generativeSlot(kind, title, description) {
+  const slotImg = kind === "hero"
+    ? `<img class="gen-img" src="assets/img/hero.svg" alt="${esc(title)}" width="800" height="500" loading="eager" fetchpriority="high" decoding="async">`
+    : `<img class="gen-img" src="assets/img/categories/${kind === "video" ? "06_VIDEO_PRODUCTION" : "13_MEDICAL_AI"}.svg" alt="${esc(title)}" width="640" height="400" loading="lazy" decoding="async">`;
+  return `<figure class="gen-slot gen-${kind}" data-gemini-slot="${kind}">
+    ${slotImg}
+    <figcaption><strong>${esc(title)}</strong><span>${esc(description)}</span></figcaption>
+  </figure>`;
+}
+
+export function emptyState(title, hint = "") {
+  return `<div class="empty"><h3>${esc(title)}</h3>${hint ? `<p>${esc(hint)}</p>` : ""}</div>`;
+}
