@@ -3,7 +3,7 @@ import { loadData } from "./data.js";
 import { filterRecords, latestDate } from "./search.js";
 import { favorites, recent } from "./store.js";
 import { STATUS_GROUPS, TYPE_LABELS, statusGroup, statusDetail } from "./config.js";
-import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons, executionPromptBlock } from "./render.js";
+import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons, executionPromptBlock, typeIcon } from "./render.js";
 
 const app = document.getElementById("app");
 let DB = null;
@@ -82,6 +82,8 @@ function searchForm(values = {}) {
       <input type="search" name="q" value="${esc(q)}" autocomplete="off"
         placeholder="مثال: عايز أداة مونتاج فيديو مجانية، أو وكيل برمجة…">
     </label>
+    <details class="advanced-filters"${category || status || type || tag || tool || use ? " open" : ""}>
+      <summary>فلاتر متقدمة — تصنيف وحالة ونوع ووسم وأداة</summary>
     <div class="filter-grid">
       <label>التصنيف<select name="category"><option value="">كل التصنيفات</option>${catOptions}</select></label>
       <label>حالة التحقق<select name="status"><option value="">كل الحالات</option>${statusOptions}</select></label>
@@ -90,6 +92,7 @@ function searchForm(values = {}) {
       <label>أداة / متطلب<input type="text" name="tool" value="${esc(tool)}" placeholder="MCP"></label>
       <label>حالة استخدام<input type="text" name="use" value="${esc(use)}" placeholder="مونتاج"></label>
     </div>
+    </details>
     <div class="search-actions">
       <button type="submit" class="btn btn-primary">بحث واكتشاف</button>
       <a class="btn btn-ghost" href="#/search">تصفير الفلاتر</a>
@@ -133,8 +136,6 @@ function homePage() {
   const recentRecs = recent.list().map((id) => DB.byId.get(id)).filter(Boolean).slice(0, 3);
   const statusChips = Object.entries(STATUS_GROUPS).map(([k, v]) =>
     `<a class="chip" href="#/search?status=${k}">${v.label} <strong>${s[k]}</strong></a>`).join("");
-  const typeChips = Object.entries(TYPE_LABELS).map(([k, v]) =>
-    `<a class="chip" href="#/search?type=${k}">${v} <strong>${DB.records.filter((r) => r.type === k).length}</strong></a>`).join("");
 
   app.innerHTML = `
   <section class="hero">
@@ -157,7 +158,28 @@ function homePage() {
 
   ${searchForm()}
   <div class="chip-row" aria-label="فلترة سريعة بالحالة">${statusChips}</div>
-  <div class="chip-row" aria-label="فلترة سريعة بالنوع">${typeChips}</div>
+
+  <section class="howto" aria-labelledby="howto-h">
+    <h2 id="howto-h" class="section-title">إزاي تستخدم أي عنصر؟</h2>
+    <ol class="steps">
+      <li><span class="step-num">1</span><strong>اختار تصنيف أو ابحث</strong><span>تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
+      <li><span class="step-num">2</span><strong>افتح بطاقة العنصر</strong><span>اقرأ الشرح وحالة التحقق والمصدر</span></li>
+      <li><span class="step-num">3</span><strong>انسخ البرومبت التنفيذي</strong><span>بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
+      <li><span class="step-num">4</span><strong>الصقه عند أي وكيل</strong><span>وابدأ التنفيذ فورًا</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="types-h">
+    <h2 id="types-h" class="section-title">تصفّح حسب النوع</h2>
+    <div class="type-grid">
+      ${Object.entries(TYPE_LABELS).map(([k, v]) => `
+        <a class="type-card" href="#/search?type=${k}">
+          <span class="type-card-icon" aria-hidden="true">${typeIcon(k, 30)}</span>
+          <strong>${v}</strong>
+          <span class="type-card-count">${DB.records.filter((r) => r.type === k).length} سجل</span>
+        </a>`).join("")}
+    </div>
+  </section>
 
   <section aria-labelledby="cats-h">
     <h2 id="cats-h" class="section-title">التصنيفات الـ${s.categories}</h2>
@@ -224,8 +246,23 @@ function categoryPage(slug, params) {
       <p>${totalInCat} سجل في هذا التصنيف (منها ${cat.primary_record_count} بتصنيف أساسي هنا).</p></div>
     </section>
     ${slot}
+    <nav class="cat-pager" aria-label="تنقّل بين التصنيفات">
+      ${(() => { const i = DB.mainCategories.findIndex((c) => c.slug === slug);
+        const prev = DB.mainCategories[(i - 1 + DB.mainCategories.length) % DB.mainCategories.length];
+        const next = DB.mainCategories[(i + 1) % DB.mainCategories.length];
+        return `<a class="btn btn-ghost" href="#/category/${esc(prev.slug)}">→ ${esc(prev.name_ar)}</a>
+                <a class="btn btn-ghost" href="#/categories">كل التصنيفات</a>
+                <a class="btn btn-ghost" href="#/category/${esc(next.slug)}">${esc(next.name_ar)} ←</a>`; })()}
+    </nav>
+    <div class="chip-row" aria-label="فلترة سريعة بالنوع داخل التصنيف">
+      <a class="chip${!type ? " is-active" : ""}" href="#/category/${esc(slug)}">كل الأنواع</a>
+      ${Object.entries(TYPE_LABELS).map(([k, v]) => {
+        const n = DB.records.filter((r) => r.categories.includes(slug) && r.type === k).length;
+        return n ? `<a class="chip${type === k ? " is-active" : ""}" href="#/category/${esc(slug)}?type=${k}">${v} <strong>${n}</strong></a>` : "";
+      }).join("")}
+    </div>
     <form id="cat-filter" class="search-box compact">
-      <div class="filter-grid">
+    <div class="filter-grid">
         <label>حالة التحقق<select name="status"><option value="">كل الحالات</option>
           ${Object.entries(STATUS_GROUPS).map(([k, v]) => `<option value="${k}"${k === status ? " selected" : ""}>${v.label}</option>`).join("")}</select></label>
         <label>النوع<select name="type"><option value="">كل الأنواع</option>
@@ -283,6 +320,14 @@ function recordPage(id) {
     <p class="status-detail"><strong>حالة التحقق بدقة:</strong> ${esc(statusDetail(rec.verification_status))}
       · تاريخ المراجعة <span dir="ltr">${esc(rec.review_date)}</span></p>
     ${rec.verification_notes ? `<p class="verify-notes">${esc(rec.verification_notes)}</p>` : ""}
+    <div class="record-actions" aria-label="إجراءات سريعة">
+      ${rec.execution_prompt ? `<button type="button" class="btn copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">نسخ البرومبت</button>` : ""}
+      ${(rec.facebook_refs || []).filter((f) => f && f.url).slice(0, 1).map((f) =>
+        `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">منشور صاحب المهارة ↗</a>`).join("")}
+      ${rec.official_source
+        ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">المصدر الرسمي ↗</a>`
+        : `<span class="source-none">لا مصدر رسمي موثّق بعد</span>`}
+    </div>
     <section class="detail-block source-block"><h2>روابط العنصر ومصدره</h2>
       ${sourceButtons(rec)}
       <p class="honest-note">المحتوى المستخرج معروض هنا في الموقع، والأزرار تفتح المصدر الرسمي ومنشور صاحب المهارة الأصلي في تبويب جديد.</p></section>
@@ -398,9 +443,10 @@ function route() {
 document.addEventListener("click", async (e) => {
   const copyBtn = e.target.closest("[data-copy-prompt]");
   if (copyBtn?.dataset?.copyPrompt) {
-    const block = copyBtn.closest(".prompt-block");
+    const block = copyBtn.closest(".prompt-block") || document.querySelector(".prompt-block");
     const area = block?.querySelector(".execution-prompt");
     const status = block?.querySelector(".copy-status");
+    if (!area) return;
     try {
       await navigator.clipboard.writeText(area.value);
       if (status) status.textContent = "اتنسخ البرومبت كاملًا.";

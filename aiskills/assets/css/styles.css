@@ -640,3 +640,119 @@ a { color: var(--emerald); }
   border-top: 3px solid var(--gold-2); color: #EAF3EE;
 }
 .footer-note { color: #C9DED4; }
+
+/* ============================================================
+   إعادة تصميم Muse 2026-12-18 — بأسلوب صور الإنفوجرافيك:
+   تصنيف بصري سهل، بحث بارز، خطوات واضحة، إجراءات في مكانها
+   ============================================================ */
+html, body { overflow-x: hidden; }
+img, svg { max-width: 100%; }
+
+/* بحث بارز: حقل كبير وزر واضح وفلاتر مطوية */
+.search-box { box-shadow: 0 10px 28px rgba(4,56,46,.14); }
+.search-main input {
+  min-height: 68px; font-size: 1.15rem; font-weight: 700;
+  border: 2.5px solid var(--gold-2); background: #fff;
+}
+.search-main input:focus { outline: 3px solid rgba(227,178,60,.45); outline-offset: 1px; }
+.advanced-filters { margin-top: 14px; }
+.advanced-filters summary {
+  min-height: var(--touch); display: flex; align-items: center; cursor: pointer;
+  font-weight: 800; color: var(--deep-2); padding: 8px 18px;
+  background: var(--ivory); border: 1.5px solid var(--gold-line); border-radius: 999px;
+  list-style: none;
+}
+.advanced-filters summary::-webkit-details-marker { display: none; }
+.advanced-filters summary::after { content: "▾"; margin-inline-start: auto; color: var(--gold); }
+.advanced-filters[open] summary::after { content: "▴"; }
+.chip.is-active { background: linear-gradient(135deg, var(--deep-2), var(--emerald)); color: #fff; border-color: var(--deep-2); }
+.chip.is-active strong { color: var(--gold-2); }
+
+/* خطوات «إزاي تستخدم أي عنصر؟» كما في الإنفوجرافيك */
+.howto { margin-block: 10px 4px; }
+.steps {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 12px;
+}
+.steps li {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  background: #fff; border: 1.5px solid var(--gold-line); border-radius: var(--radius);
+  padding: 14px 18px; box-shadow: var(--shadow);
+}
+.step-num {
+  width: 52px; height: 52px; flex: none; border-radius: 50%;
+  display: grid; place-items: center; font-size: 1.35rem; font-weight: 900; color: #fff;
+  background: linear-gradient(135deg, var(--deep-2), var(--emerald));
+  border: 2.5px solid var(--gold-2);
+}
+.steps li:nth-child(even) .step-num { background: linear-gradient(135deg, var(--deep), var(--deep-2)); }
+.steps strong { font-size: 1.12rem; color: var(--deep); }
+.steps li span:last-child { color: var(--ink-2); width: 100%; padding-inline-start: 66px; margin-top: -8px; }
+@media (min-width: 900px) {
+  .steps { grid-template-columns: repeat(4, 1fr); }
+  .steps li { flex-direction: column; text-align: center; }
+  .steps li span:last-child { padding-inline-start: 0; margin-top: 0; }
+}
+
+/* بطاقات الأنواع الستة بأيقونات دائرية */
+.type-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.type-card {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
+  min-height: 132px; padding: 18px 10px; text-decoration: none;
+  background: #fff; border: 1.5px solid var(--gold-line); border-radius: var(--radius);
+  box-shadow: var(--shadow); color: var(--deep);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.type-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); border-color: var(--gold-2); }
+.type-card-icon {
+  width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+  color: #fff; background: linear-gradient(135deg, var(--deep-2), var(--emerald));
+  border: 2.5px solid var(--gold-2);
+}
+.type-card strong { font-size: 1.12rem; font-weight: 900; }
+.type-card-count { color: var(--gold); font-weight: 800; }
+@media (min-width: 900px) { .type-grid { grid-template-columns: repeat(6, 1fr); } }
+
+/* بطاقة تصنيف: كلها رابط، شارة عدد فوق الصورة، عمودان على الموبايل */
+a.category-card { text-decoration: none; color: inherit; }
+.cat-count-badge {
+  position: absolute; inset-inline-end: 12px; top: 12px;
+  background: rgba(4,56,46,.92); color: #fff; border: 1.5px solid var(--gold-2);
+  border-radius: 999px; padding: 4px 14px; font-weight: 700; font-size: .95rem;
+}
+.cat-count-badge strong { color: var(--gold-2); font-size: 1.1rem; }
+.category-card h3 { color: var(--deep); font-weight: 900; }
+.category-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.category-card { padding: 14px; }
+.cat-art { margin: -14px -14px 6px; }
+@media (min-width: 640px) { .category-grid { grid-template-columns: repeat(3, 1fr); } .category-card { padding: 20px; } .cat-art { margin: -20px -20px 8px; } }
+@media (min-width: 1024px) { .category-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* بطاقة عنصر: مقتطف نظيف وشارة نوع بأيقونة */
+.card-excerpt {
+  margin: 0; color: var(--ink-2); font-size: .98rem; line-height: 1.7;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.badge-type { gap: 6px; }
+.badge-type-icon { display: grid; place-items: center; color: var(--deep-2); }
+.record-card .source-actions-compact .source-btn { width: 100%; }
+
+/* تنقّل بين التصنيفات */
+.cat-pager { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 16px 4px; }
+.cat-pager .btn { flex: 1 1 auto; }
+
+/* صفحة العنصر: شريط إجراءات واضح ثابت أثناء التمرير */
+.record-actions {
+  position: sticky; top: 84px; z-index: 30;
+  display: flex; flex-wrap: wrap; gap: 10px; margin-block: 16px;
+  background: rgba(247,241,227,.96); border: 1.5px solid var(--gold-line);
+  border-radius: var(--radius); padding: 12px; box-shadow: var(--shadow);
+  backdrop-filter: blur(6px);
+}
+.record-actions .btn, .record-actions .source-btn, .record-actions .source-none { flex: 1 1 150px; }
+@media (max-width: 767px) { .record-actions { top: 76px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .type-card, .category-card, .record-card { transition: none; }
+  .type-card:hover { transform: none; }
+}

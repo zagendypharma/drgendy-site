@@ -42,7 +42,7 @@ export function statusBadge(rec) {
   const s = STATUS_GROUPS[group];
   return `<span class="badge ${s.className}">${s.label}</span>`;
 }
-export const typeBadge = (rec) => `<span class="badge badge-type">${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
+export const typeBadge = (rec) => `<span class="badge badge-type"><span class="badge-type-icon" aria-hidden="true">${typeIcon(rec.type, 18)}</span>${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
 
 export function favButton(rec) {
   const on = favorites.has(rec.id);
@@ -107,6 +107,7 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
     ${recordArt(rec)}
     <div class="card-top">${statusBadge(rec)}${typeBadge(rec)}${favButton(rec)}</div>
     <h3 class="card-title"><a href="#/record/${esc(rec.id)}">${esc(rec.name)}</a></h3>
+    <p class="card-excerpt">${esc(String(rec.description || "").slice(0, 220))}</p>
     <p class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(catName)}
       <span class="card-id" dir="ltr">${esc(rec.id)}</span></p>
     ${why}
@@ -118,16 +119,17 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
 
 export function categoryCard(cat, count) {
   const color = categoryColor(cat.slug);
-  return `<article class="category-card" style="--cat:${color}">
+  return `<a class="category-card" style="--cat:${color}" href="#/category/${esc(cat.slug)}"
+      aria-label="فتح تصنيف ${esc(cat.name_ar)} — ${count} سجل">
     <div class="cat-art" data-art-category="${esc(cat.slug)}">
       <img class="cat-thumb" src="assets/img/categories/${esc(cat.slug)}.svg"
         alt="رسم توضيحي لتصنيف ${esc(cat.name_ar)}" width="640" height="400" loading="lazy" decoding="async">
       <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.slug, 34)}</span>
+      <span class="cat-count-badge"><strong>${count}</strong> سجل</span>
     </div>
     <h3>${esc(cat.name_ar)}</h3>
-    <p class="cat-count"><strong>${count}</strong> سجل</p>
-    <a class="cat-open" href="#/category/${esc(cat.slug)}" aria-label="فتح تصنيف ${esc(cat.name_ar)}">فتح التصنيف ←</a>
-  </article>`;
+    <span class="cat-open" aria-hidden="true">فتح التصنيف ←</span>
+  </a>`;
 }
 
 /**
