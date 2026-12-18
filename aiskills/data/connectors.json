@@ -488,5 +488,52 @@
   "review_date": "2026-12-18",
   "source_origin": "library_66_kol_youm_malouma",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-CONN-0010",
+  "type": "connector",
+  "name": "كونّكتورز Instinct (Google/Facebook)",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): ربط وكيل Instinct بخدمات Google وFacebook عبر كونّكتورز حسب الناشر.",
+  "capabilities": [
+   "ربط وكيل Instinct بخدمات Google وFacebook عبر كونّكتورز حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Instinct",
+   "Google",
+   "Facebook"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Instinct",
+   "Google",
+   "Facebook"
+  ],
+  "categories": [
+   "04_CONNECTORS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "04_CONNECTORS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]

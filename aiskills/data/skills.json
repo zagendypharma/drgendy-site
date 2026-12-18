@@ -1660,5 +1660,146 @@
   "review_date": "2026-12-18",
   "source_origin": "library_66_kol_youm_malouma",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0031",
+  "type": "skill",
+  "name": "مكتبة موشن 240+ (Claude/Instinct/Pally/Yolias)",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مكتبة حركات موشن تتجاوز 240 عنصرًا قابلة للاستخدام مع وكلاء مثل Claude وInstinct حسب الناشر.",
+  "capabilities": [
+   "مكتبة حركات موشن تتجاوز 240 عنصرًا قابلة للاستخدام مع وكلاء مثل Claude وInstinct حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "motion library",
+   "Claude",
+   "Instinct",
+   "Pally",
+   "Yolias"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "motion library",
+   "Claude",
+   "Instinct",
+   "Pally",
+   "Yolias"
+  ],
+  "categories": [
+   "07_MOTION_GRAPHICS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "07_MOTION_GRAPHICS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0032",
+  "type": "skill",
+  "name": "Promptat Kshta — مكتبة برومبتات",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مكتبة برومبتات جاهزة باسم Promptat Kshta حسب الناشر.",
+  "capabilities": [
+   "مكتبة برومبتات جاهزة باسم Promptat Kshta حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Promptat Kshta",
+   "prompt library"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Promptat Kshta",
+   "prompt library"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "15_KNOWLEDGE_MANAGEMENT"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0033",
+  "type": "skill",
+  "name": "ملف مهارات DolaAI",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): ملف مهارات جاهز للاستخدام مع DolaAI حسب الناشر.",
+  "capabilities": [
+   "ملف مهارات جاهز للاستخدام مع DolaAI حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "DolaAI",
+   "skills file"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "DolaAI",
+   "skills file"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]

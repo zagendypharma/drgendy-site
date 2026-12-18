@@ -7339,5 +7339,699 @@
   "review_date": "2026-12-18",
   "source_origin": "library_66_kol_youm_malouma",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0145",
+  "type": "workflow",
+  "name": "Kling AI 4.5 عبر Higgsfield",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): سير عمل لاستخدام نموذج Kling AI 4.5 لتوليد الفيديو من خلال منصة Higgsfield حسب الناشر.",
+  "capabilities": [
+   "سير عمل لاستخدام نموذج Kling AI 4.5 لتوليد الفيديو من خلال منصة Higgsfield حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Kling AI 4.5",
+   "Higgsfield"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Kling AI 4.5",
+   "Higgsfield"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "07_MOTION_GRAPHICS"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0146",
+  "type": "workflow",
+  "name": "سير عمل OXI / Arena AI / Flow FX",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): سير عمل يجمع OXI وArena AI وFlow FX لإنتاج الفيديو حسب الناشر.",
+  "capabilities": [
+   "سير عمل يجمع OXI وArena AI وFlow FX لإنتاج الفيديو حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "OXI",
+   "Arena AI",
+   "Flow FX"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "OXI",
+   "Arena AI",
+   "Flow FX"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0147",
+  "type": "workflow",
+  "name": "استضافة n8n ذاتيًا مع Docker",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): طريقة لتشغيل n8n للأتمتة باستضافة ذاتية عبر Docker حسب الناشر.",
+  "capabilities": [
+   "طريقة لتشغيل n8n للأتمتة باستضافة ذاتية عبر Docker حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "n8n",
+   "Docker",
+   "self-host"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "n8n",
+   "Docker",
+   "self-host"
+  ],
+  "categories": [
+   "12_BUSINESS_AUTOMATION",
+   "10_SOFTWARE_DEVELOPMENT"
+  ],
+  "primary_category": "12_BUSINESS_AUTOMATION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0148",
+  "type": "workflow",
+  "name": "Neon Orchestrator مع Antigravity",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): تنسيق وكلاء عبر Neon Orchestrator بالتكامل مع Antigravity حسب الناشر.",
+  "capabilities": [
+   "تنسيق وكلاء عبر Neon Orchestrator بالتكامل مع Antigravity حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Neon Orchestrator",
+   "Antigravity"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Neon Orchestrator",
+   "Antigravity"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "10_SOFTWARE_DEVELOPMENT"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0149",
+  "type": "workflow",
+  "name": "ربط AI Studio API بـ Antigravity",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): طريقة لربط واجهة Google AI Studio البرمجية ببيئة Antigravity حسب الناشر.",
+  "capabilities": [
+   "طريقة لربط واجهة Google AI Studio البرمجية ببيئة Antigravity حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "AI Studio API",
+   "Antigravity"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "AI Studio API",
+   "Antigravity"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "04_CONNECTORS"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0150",
+  "type": "workflow",
+  "name": "تشغيل Qwen4 على Colab",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): طريقة لتشغيل نموذج Qwen4 على Google Colab حسب الناشر.",
+  "capabilities": [
+   "طريقة لتشغيل نموذج Qwen4 على Google Colab حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Qwen4",
+   "Colab"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Qwen4",
+   "Colab"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "17_EMERGING_TECHNOLOGIES"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0151",
+  "type": "workflow",
+  "name": "دليل أدوات (Manus/Hyv/Pally/Cue/Yolias/HoloTab)",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): دليل مقارن لأدوات Manus وHyv وPally وCue وYolias وHoloTab حسب الناشر.",
+  "capabilities": [
+   "دليل مقارن لأدوات Manus وHyv وPally وCue وYolias وHoloTab حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Manus",
+   "Hyv",
+   "Pally",
+   "Cue",
+   "Yolias",
+   "HoloTab"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Manus",
+   "Hyv",
+   "Pally",
+   "Cue",
+   "Yolias",
+   "HoloTab"
+  ],
+  "categories": [
+   "01_AI_LEARNING",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "01_AI_LEARNING",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0152",
+  "type": "workflow",
+  "name": "Agent-Native Design",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): منهج تصميم منتجات مهيأة أصلًا لعمل الوكلاء حسب الناشر.",
+  "capabilities": [
+   "منهج تصميم منتجات مهيأة أصلًا لعمل الوكلاء حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Agent-Native Design"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Agent-Native Design"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0153",
+  "type": "workflow",
+  "name": "ComfyUI محليًا",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): تشغيل ComfyUI محليًا لتوليد الصور بسير عمل عقدي حسب الناشر.",
+  "capabilities": [
+   "تشغيل ComfyUI محليًا لتوليد الصور بسير عمل عقدي حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "ComfyUI",
+   "local"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "ComfyUI",
+   "local"
+  ],
+  "categories": [
+   "08_IMAGE_GENERATION",
+   "10_SOFTWARE_DEVELOPMENT"
+  ],
+  "primary_category": "08_IMAGE_GENERATION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0154",
+  "type": "workflow",
+  "name": "Suno مع Omni Flash",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): سير عمل يجمع Suno للموسيقى مع Omni Flash حسب الناشر.",
+  "capabilities": [
+   "سير عمل يجمع Suno للموسيقى مع Omni Flash حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Suno",
+   "Omni Flash"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Suno",
+   "Omni Flash"
+  ],
+  "categories": [
+   "09_AUDIO_AND_VOICE",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "09_AUDIO_AND_VOICE",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0155",
+  "type": "workflow",
+  "name": "NordyAI مع MiniMax H3",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): استخدام نموذج MiniMax H3 عبر NordyAI حسب الناشر.",
+  "capabilities": [
+   "استخدام نموذج MiniMax H3 عبر NordyAI حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "NordyAI",
+   "MiniMax H3"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "NordyAI",
+   "MiniMax H3"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0156",
+  "type": "workflow",
+  "name": "Hamza/Hamzawy مع Seedance",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): سير عمل فيديو يجمع Hamza/Hamzawy مع نموذج Seedance حسب الناشر.",
+  "capabilities": [
+   "سير عمل فيديو يجمع Hamza/Hamzawy مع نموذج Seedance حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Hamza",
+   "Hamzawy",
+   "Seedance"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Hamza",
+   "Hamzawy",
+   "Seedance"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0157",
+  "type": "workflow",
+  "name": "Genjutsu / مرجع حركة Higgsfield",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): استخدام مرجع حركة Genjutsu داخل Higgsfield حسب الناشر.",
+  "capabilities": [
+   "استخدام مرجع حركة Genjutsu داخل Higgsfield حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Genjutsu",
+   "Higgsfield",
+   "motion reference"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Genjutsu",
+   "Higgsfield",
+   "motion reference"
+  ],
+  "categories": [
+   "07_MOTION_GRAPHICS",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "07_MOTION_GRAPHICS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0158",
+  "type": "workflow",
+  "name": "ثبات الشخصية وستوري بورد (Google Flow/ImageFX/OmniFlash)",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): سير عمل للحفاظ على ثبات الشخصية وبناء ستوري بورد عبر Google Flow وImageFX وOmniFlash حسب الناشر.",
+  "capabilities": [
+   "سير عمل للحفاظ على ثبات الشخصية وبناء ستوري بورد عبر Google Flow وImageFX وOmniFlash حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "character consistency",
+   "storyboard",
+   "Google Flow",
+   "ImageFX",
+   "OmniFlash"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "character consistency",
+   "storyboard",
+   "Google Flow",
+   "ImageFX",
+   "OmniFlash"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0159",
+  "type": "workflow",
+  "name": "أخلاقيات نسبة البرومبت لصاحبه",
+  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مبدأ أخلاقي لنسبة البرومبتات والأعمال لأصحابها عند إعادة الاستخدام حسب الناشر.",
+  "capabilities": [
+   "مبدأ أخلاقي لنسبة البرومبتات والأعمال لأصحابها عند إعادة الاستخدام حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "prompt credit",
+   "ethics"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "prompt credit",
+   "ethics"
+  ],
+  "categories": [
+   "15_KNOWLEDGE_MANAGEMENT",
+   "01_AI_LEARNING"
+  ],
+  "primary_category": "15_KNOWLEDGE_MANAGEMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Ahmed Hamdi Kshta"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]
