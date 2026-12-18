@@ -66,14 +66,14 @@
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 21,
-  "primary_record_count": 10
+  "record_count": 22,
+  "primary_record_count": 11
  },
  {
   "id": "SDG-CAT-11",
   "slug": "11_DATA_ANALYSIS",
   "name_ar": "تحليل البيانات والبحث",
-  "record_count": 8,
+  "record_count": 9,
   "primary_record_count": 2
  },
  {
@@ -101,7 +101,7 @@
   "id": "SDG-CAT-15",
   "slug": "15_KNOWLEDGE_MANAGEMENT",
   "name_ar": "إدارة المعرفة والإنتاجية",
-  "record_count": 19,
+  "record_count": 20,
   "primary_record_count": 12
  },
  {
