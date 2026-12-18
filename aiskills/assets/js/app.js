@@ -3,7 +3,7 @@ import { loadData } from "./data.js";
 import { filterRecords, latestDate } from "./search.js";
 import { favorites, recent } from "./store.js";
 import { STATUS_GROUPS, TYPE_LABELS, statusGroup, statusDetail } from "./config.js";
-import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons } from "./render.js";
+import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons, executionPromptBlock } from "./render.js";
 
 const app = document.getElementById("app");
 let DB = null;
@@ -286,6 +286,7 @@ function recordPage(id) {
     <section class="detail-block source-block"><h2>روابط العنصر ومصدره</h2>
       ${sourceButtons(rec)}
       <p class="honest-note">المحتوى المستخرج معروض هنا في الموقع، والأزرار تفتح المصدر الرسمي ومنشور صاحب المهارة الأصلي في تبويب جديد.</p></section>
+    ${executionPromptBlock(rec)}
     <section class="detail-block"><h2>الوصف — ملخص معرفي</h2><p>${esc(rec.description)}</p></section>
     ${listSection("القدرات", rec.capabilities)}
     ${listSection("التطبيقات العملية وحالات الاستخدام", rec.practical_applications)}
@@ -394,7 +395,22 @@ function route() {
   currentHash = hash;
 }
 
-document.addEventListener("click", (e) => {
+document.addEventListener("click", async (e) => {
+  const copyBtn = e.target.closest("[data-copy-prompt]");
+  if (copyBtn?.dataset?.copyPrompt) {
+    const block = copyBtn.closest(".prompt-block");
+    const area = block?.querySelector(".execution-prompt");
+    const status = block?.querySelector(".copy-status");
+    try {
+      await navigator.clipboard.writeText(area.value);
+      if (status) status.textContent = "اتنسخ البرومبت كاملًا.";
+    } catch {
+      area.focus(); area.select();
+      const ok = document.execCommand?.("copy");
+      if (status) status.textContent = ok ? "اتنسخ البرومبت كاملًا." : "البرومبت متحدد؛ انسخه يدويًا.";
+    }
+    return;
+  }
   const btn = e.target.closest("[data-fav]");
   if (!btn) return;
   const on = favorites.toggle(btn.dataset.fav);

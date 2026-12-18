@@ -490,3 +490,17 @@ main { padding-block: 22px 56px; min-height: 60vh; min-width: 0; }
 .source-block { background: var(--cream); border: 1.5px solid var(--border);
   border-radius: var(--radius); padding: 16px 18px; }
 @media (prefers-reduced-motion: reduce) { .source-btn { transition: none; } }
+
+/* ---------- برومبت التنفيذ الكامل وزر النسخ (أمر الدكتور 2026-12-18) ---------- */
+.prompt-block { background: var(--cream); border: 1.5px solid var(--border);
+  border-radius: var(--radius); padding: 16px 18px; }
+.prompt-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.prompt-head h2 { margin: 0; }
+.copy-prompt-btn { min-height: var(--touch); }
+.execution-prompt {
+  width: 100%; box-sizing: border-box; margin-top: 12px; padding: 16px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  background: #fff; color: var(--ink); font: inherit; line-height: 1.8;
+  resize: vertical; white-space: pre-wrap;
+}
+.copy-status { min-height: 1.8em; margin: 8px 0 0; font-weight: 700; color: var(--emerald); }

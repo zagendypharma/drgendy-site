@@ -78,6 +78,23 @@ export function sourceButtons(rec, { compact = false } = {}) {
   return `<div class="source-actions${compact ? " source-actions-compact" : ""}">${official}${posts}</div>`;
 }
 
+/**
+ * برومبت التنفيذ الكامل بأمر الدكتور 2026-12-18: نص عربي منظم مولّد من
+ * حقول السجل الحقيقية، مع زر نسخ يعمل عند أي وكيل مباشرة.
+ */
+export function executionPromptBlock(rec) {
+  if (!rec.execution_prompt) return "";
+  return `<section class="detail-block prompt-block">
+    <div class="prompt-head">
+      <h2>برومبت التنفيذ الكامل</h2>
+      <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">نسخ البرومبت</button>
+    </div>
+    <p class="honest-note">انسخه لأي وكيل، واملأ المتغيرات بين القوسين. حالة التحقق وقيود السلامة مكتوبة داخل البرومبت نفسه.</p>
+    <textarea class="execution-prompt" readonly rows="18" aria-label="برومبت تنفيذ ${esc(rec.name)}">${esc(rec.execution_prompt)}</textarea>
+    <p class="copy-status" role="status" aria-live="polite"></p>
+  </section>`;
+}
+
 export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
   const color = categoryColor(rec.primary_category);
   const catName = categoryNames[rec.primary_category] || rec.primary_category;

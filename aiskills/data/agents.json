@@ -1,1115 +1,1137 @@
 [
- {
-  "id": "SDG-AGENT-0001",
-  "type": "agent",
-  "name": "بداية كورس Antigravity مجاني من Diamond Ai Academy،",
-  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: بداية كورس Antigravity مجاني من Diamond Ai Academy، حلقاته بتنزل في التعليقات يوميًا/أسبوعيًا؛ الحلقة الأولى «إيه هو Google Antigravity؟»: دليل بسيط للبرمجة بالوكلاء الأذكياء — Agent Manager والمحرر المدمج وCLI والتكامل مع VS Code وAndroid Studio وSDK للأتمتة، ومش مربوط بموديل ذكاء اصطناعي واحد.",
-  "capabilities": [
-   "استخدام Google Antigravity ضمن هذا سير العمل",
-   "استخدام VS Code ضمن هذا سير العمل",
-   "استخدام Android Studio ضمن هذا سير العمل"
-  ],
-  "practical_applications": [
-   "بيئة وكلاء Google Antigravity للتطوير"
-  ],
-  "requirements_dependencies": [
-   "Google Antigravity",
-   "VS Code",
-   "Android Studio"
-  ],
-  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
-  "limitations": [
-   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
-   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
-  ],
-  "related_ids": [],
-  "tags": [
-   "Android Studio",
-   "Google Antigravity",
-   "VS Code",
-   "antigravity"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "10_SOFTWARE_DEVELOPMENT"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0wHCmkk6icdfe7jEmasA6nCTQNHiyZrPC6WcXtNcBRDZ6CxtwkTBbirknVGHfqKJMl/",
-    "date": "2026-11-25",
-    "author": "Eng.Ali Al-Gallab"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
-  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
-  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
-  "review_date": "2026-12-18",
-  "source_origin": "ai_scan_corrected_cards",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0002",
-  "type": "agent",
-  "name": "لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه",
-  "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه سطر من خمسة: اسم، وشخصية وطريقة كلام، ومهمة واحدة في جملة واحدة، والأدوات المسموح له يستخدمها — والسطر الخامس مش ظاهر كامل في الكابشن.",
-  "capabilities": [
-   "استخدام AI Agent ضمن هذا سير العمل"
-  ],
-  "practical_applications": [
-   "تصميم وكيل ذكاء اصطناعي من خمسة عناصر"
-  ],
-  "requirements_dependencies": [
-   "AI Agent"
-  ],
-  "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
-  "limitations": [
-   "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
-   "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
-  ],
-  "related_ids": [
-   "SDG-FLOW-0022",
-   "SDG-FLOW-0036",
-   "SDG-FLOW-0052"
-  ],
-  "tags": [
-   "AI Agent",
-   "agent5"
-  ],
-  "categories": [
-   "02_AI_AGENTS"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0nz8gVzVV9Uudf4dCPMxrQRAfzzhkinguvFGzFDQXXwj3QWbzsXndLkwhwNAoz2gKl/",
-    "date": "2026-11-26",
-    "author": "Digitalegyptienne"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
-  "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
-  "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
-  "review_date": "2026-12-18",
-  "source_origin": "ai_scan_corrected_cards",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0003",
-  "type": "agent",
-  "name": "منشور تحديث 2026-11-30 — وكيل",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: الذكاء الاصطناعي، ذكاء الاصطناعي، كلود، وكيل"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكيل"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0004",
-   "SDG-AGENT-0006",
-   "SDG-AGENT-0008",
-   "SDG-AGENT-0010",
-   "SDG-FLOW-0089",
-   "SDG-FLOW-0091",
-   "SDG-FLOW-0092",
-   "SDG-FLOW-0093"
-  ],
-  "tags": [
-   "الذكاء الاصطناعي",
-   "ذكاء الاصطناعي",
-   "كلود",
-   "وكيل"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0Tk8KoWmPeWJmy1gwpnHCwtLahXedAPY4sBVxhNr4G4HiVdGufAK66DadUzAkTPV1l/",
-    "date": "2026-11-30",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0004",
-  "type": "agent",
-  "name": "منشور تحديث 2026-11-30 — وكيل ذكاء، وكيل",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل ذكاء، وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: ذكاء اصطناعي، وكيل ذكاء، كلود، وكيل"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكيل ذكاء",
-   "وكيل"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0003",
-   "SDG-AGENT-0006",
-   "SDG-AGENT-0008",
-   "SDG-AGENT-0010",
-   "SDG-FLOW-0089",
-   "SDG-FLOW-0091",
-   "SDG-FLOW-0093",
-   "SDG-FLOW-0095"
-  ],
-  "tags": [
-   "ذكاء اصطناعي",
-   "كلود",
-   "وكيل",
-   "وكيل ذكاء"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0jAT12PvuuNR8Zir61hQXRjUddLNF11RofAQrhxkgt3RNxu6bHy7bxXY9qvBdfkxXl/",
-    "date": "2026-11-30",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0005",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-04 — وكلاء",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: وكلاء"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكلاء"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0009"
-  ],
-  "tags": [
-   "وكلاء"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0z4JPaGF7U7J1FfZFSqSwXR6g5A6Vu7gbAR9VwxYpeMmum5FBPuoZXSUN3VvXXQyql/",
-    "date": "2026-12-04",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0006",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-04 — وكيل",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: كلود، وكيل"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكيل"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0003",
-   "SDG-AGENT-0004",
-   "SDG-AGENT-0008",
-   "SDG-AGENT-0010",
-   "SDG-FLOW-0089",
-   "SDG-FLOW-0091",
-   "SDG-FLOW-0093",
-   "SDG-FLOW-0095"
-  ],
-  "tags": [
-   "كلود",
-   "وكيل"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid09LpKeqjxgvP2krYVdRVZXf4zKHjgRYWqJLMjVypboPoZxVL3Vmocr4UfQsE36WAbl/",
-    "date": "2026-12-04",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0007",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-05 — Codex، Agent",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Codex، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: Codex، Agent"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "Codex",
-   "Agent"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0011",
-   "SDG-CONN-0003",
-   "SDG-FLOW-0077",
-   "SDG-FLOW-0107",
-   "SDG-PLUGIN-0004",
-   "SDG-SKILL-0002",
-   "SDG-SKILL-0007",
-   "SDG-SKILL-0012"
-  ],
-  "tags": [
-   "Agent",
-   "Codex"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid02oMLAuuZXAd2LpCnPkq9Azj6uzsgZNshThnDeVKEg4gMXA4ymLZYEMwbDb8hcGH93l/",
-    "date": "2026-12-05",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0008",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-12 — وكيل",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: كلود، وكيل"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكيل"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0003",
-   "SDG-AGENT-0004",
-   "SDG-AGENT-0006",
-   "SDG-AGENT-0010",
-   "SDG-FLOW-0089",
-   "SDG-FLOW-0091",
-   "SDG-FLOW-0093",
-   "SDG-FLOW-0095"
-  ],
-  "tags": [
-   "كلود",
-   "وكيل"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid02WAF2UKC5K4sr3KFwffp2ePYS1JVQtLe2twXkuPqfeLox54t7KNvy3ErH1vuNgZKRl/",
-    "date": "2026-12-12",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0009",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-14 — وكلاء، وكيل، GitHub",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء، وكيل، GitHub. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: وكلاء، وكيل، GitHub"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكلاء",
-   "وكيل",
-   "GitHub"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0005",
-   "SDG-CONN-0003",
-   "SDG-CONN-0004",
-   "SDG-FLOW-0010",
-   "SDG-FLOW-0085",
-   "SDG-FLOW-0107",
-   "SDG-SKILL-0006",
-   "SDG-SKILL-0014"
-  ],
-  "tags": [
-   "GitHub",
-   "وكلاء",
-   "وكيل"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid03GqEseELZDxDPpgg7s9QxjiJMEEVAHzjQT1YRPBMZJuZi9qN2vqwXk2DU5yRkhA2l/",
-    "date": "2026-12-14",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0010",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-17 — وكيل",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: كلود، وكيل"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "وكيل"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0003",
-   "SDG-AGENT-0004",
-   "SDG-AGENT-0006",
-   "SDG-AGENT-0008",
-   "SDG-FLOW-0089",
-   "SDG-FLOW-0091",
-   "SDG-FLOW-0093",
-   "SDG-FLOW-0095"
-  ],
-  "tags": [
-   "كلود",
-   "وكيل"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid029n9pRsacUmhPKUJxzt6AxvS3XUEaoC8kUMxgT4owVocftv58rnCS6F7VF9tCk8t6l/",
-    "date": "2026-12-17",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0011",
-  "type": "agent",
-  "name": "منشور تحديث 2026-12-18 — Gemini، Agent",
-  "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Gemini، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
-  "capabilities": [
-   "موضوعات مذكورة في المنشور: Gemini، Agent"
-  ],
-  "practical_applications": [
-   "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
-  ],
-  "requirements_dependencies": [
-   "Gemini",
-   "Agent"
-  ],
-  "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
-   "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0007",
-   "SDG-CONN-0003",
-   "SDG-FLOW-0020",
-   "SDG-FLOW-0041",
-   "SDG-FLOW-0056",
-   "SDG-FLOW-0062",
-   "SDG-FLOW-0063",
-   "SDG-FLOW-0075"
-  ],
-  "tags": [
-   "Agent",
-   "Gemini"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://facebook.com/61584486219142/posts/pfbid0ZnN5thqimYmEpPKquMXbSyUYFUiDNujLUPXmkUEFdJ6KFidtfJcmETRYQJv9yLJ1l/",
-    "date": "2026-12-18",
-    "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
-   }
-  ],
-  "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_update_2026-11-27_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0012",
-  "type": "agent",
-  "name": "Daming-OS",
-  "description": "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة.",
-  "capabilities": [
-   "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة."
-  ],
-  "practical_applications": [
-   "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "لا تثبيت دون فحص كود وقرار اختيار طبقة ذاكرة واحدة فقط.",
-  "limitations": [
-   "ثلاث طبقات ذاكرة متنافسة لا تُجمع.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
-   "بدائل مذكورة في المصدر: ذاكرة Muse الأصلية، LearnMuse بوضع المدقق."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0013",
-   "SDG-AGENT-0014",
-   "SDG-AGENT-0015",
-   "SDG-AGENT-0016",
-   "SDG-AGENT-0017",
-   "SDG-CONN-0007",
-   "SDG-CONN-0009",
-   "SDG-PLUGIN-0011"
-  ],
-  "tags": [
-   "Daming-OS",
-   "الأتمتة والوكلاء والكونّكتورز",
-   "قيد التحقق"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": "https://github.com/dylanma8232-art/Daming-OS",
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "pending_verification",
-  "verification_notes": "تحقق 2026-12-18: موجود، 32 نجمة و169 commit، ترخيص CC BY-NC-SA 4.0 غير التجاري (GitHub يعرض NOASSERTION)، مجاني وإضافات اختيارية قد تحتاج مفاتيح. يثبّت نفسه في بيئة Muse ويكتب ذاكرة/مهارات ويحدّث نفسه من GitHub — كود عميق الصلاحية، ويتداخل مع ذاكرة Muse وLearnMuse وMEIS.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0013",
-  "type": "agent",
-  "name": "LearnMuse",
-  "description": "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير.",
-  "capabilities": [
-   "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير."
-  ],
-  "practical_applications": [
-   "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "إن وافق الدكتور: فحص الكود، البدء بوضع المدقق فقط، تعطيل community والأوضاع التلقائية، وموافقة صريحة لكل تغيير ذاكرة/مهارة.",
-  "limitations": [
-   "أنضج تصميم أمان في عناصر الذاكرة.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
-   "بدائل مذكورة في المصدر: ذاكرة Muse الأصلية ومراجعة يدوية دورية."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0012",
-   "SDG-AGENT-0014",
-   "SDG-AGENT-0015",
-   "SDG-AGENT-0016",
-   "SDG-AGENT-0017",
-   "SDG-CONN-0007",
-   "SDG-CONN-0009",
-   "SDG-PLUGIN-0011"
-  ],
-  "tags": [
-   "LearnMuse",
-   "الأتمتة والوكلاء والكونّكتورز",
-   "قيد التحقق"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": "https://github.com/reblox01/LearnMuse",
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "pending_verification",
-  "verification_notes": "تحقق 2026-12-18: موجود، MIT، مجاني بلا مفتاح LLM، 15 نجمة و61 commit و12 إصدارًا، أُنشئ 2026-11-09. تصميمه المعلن حذر: لا كتابة بلا موافقة صريحة، أرشفة لا حذف، سجل قابل للتراجع. مخاطرة: مهارة community الاختيارية قد تفتح issues/نجمة عبر gh المُصادَق، وأي وضع تلقائي/بلا نقرات يجب ألا يُفعَّل. عندنا ذاكرة Muse ومهارات أمان لكن لا حلقة مراجعة ليلية بهذا الشكل.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0014",
-  "type": "agent",
-  "name": "Multi-Agent Account Manager",
-  "description": "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي.",
-  "capabilities": [
-   "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي."
-  ],
-  "practical_applications": [
-   "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "لا خطوات إطلاقًا لحسابات الدكتور.",
-  "limitations": [
-   "مرفوض توصيةً بشكل صريح.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — أعلى مخاطرة",
-   "بدائل مذكورة في المصدر: حساب Muse الرسمي وقنواته الحالية."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0012",
-   "SDG-AGENT-0013",
-   "SDG-AGENT-0015",
-   "SDG-AGENT-0016",
-   "SDG-AGENT-0017",
-   "SDG-CONN-0009",
-   "SDG-TOOL-0011"
-  ],
-  "tags": [
-   "Multi-Agent Account Manager",
-   "الأتمتة والوكلاء والكونّكتورز",
-   "مرفوض — أعلى مخاطرة"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": "https://github.com/ldjx7/multi-agent-account-manager",
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "rejected_after_review",
-  "verification_notes": "تحقق 2026-12-18: موجود، Apache-2.0، مجاني، لكنه يستورد كوكيز تسجيل دخول ويدير بروكسيات وتدوير IP لكل حساب ويبدّل تلقائيًا لأعلى رصيد ويزامن عبر خوادم وسيطة ويمنح تحكمًا كاملًا بالكمبيوتر قابلًا للاستدعاء من النماذج بموافقة تلقائية افتراضية — تجميع أسرار جلسات وتجاوز حدود منصات محتمل وسطح اختراق واحد لكل الحسابات.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0015",
-  "type": "agent",
-  "name": "Muse Surgeon",
-  "description": "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256.",
-  "capabilities": [
-   "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256."
-  ],
-  "practical_applications": [
-   "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "لا تشغيل على الذاكرة الحية؛ إن لزم: نسخة احتياطية كاملة وتجربة على نسخة من الذاكرة وقراءة الكود سطرًا سطرًا وموافقة الدكتور.",
-  "limitations": [
-   "لا يُجمع مع طبقات ذاكرة أخرى.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
-   "بدائل مذكورة في المصدر: مراجعة ذاكرة بوكيل Muse مع نسخ احتياطي."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0012",
-   "SDG-AGENT-0013",
-   "SDG-AGENT-0014",
-   "SDG-AGENT-0016",
-   "SDG-AGENT-0017",
-   "SDG-CONN-0007",
-   "SDG-CONN-0009",
-   "SDG-PLUGIN-0011"
-  ],
-  "tags": [
-   "Muse Surgeon",
-   "الأتمتة والوكلاء والكونّكتورز",
-   "قيد التحقق"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": "https://github.com/CroudGoat/muse-surgeon",
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "pending_verification",
-  "verification_notes": "تحقق 2026-12-18: موجود، MIT، مجاني Python قياسي، لكن 14 نجمة و3 commits فقط وأُنشئ 2026-12-08. يقرأ MEMORY.md و~/memory وطبقة dreams ويطبّق باتشات على ملفات الذاكرة — كود طرف ثالث بصلاحية تعديل ذاكرة الدكتور الدائمة وريبو عمره أيام بلا إصدارات: مخاطرة عالية مقابل فائدة تحققها مراجعة Muse نفسه.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0016",
-  "type": "agent",
-  "name": "Muse4AI",
-  "description": "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي.",
-  "capabilities": [
-   "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي."
-  ],
-  "practical_applications": [
-   "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "لا خطوات.",
-  "limitations": [
-   "مخاطرة لا تبررها فائدة.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — مخاطرة حسابات",
-   "بدائل مذكورة في المصدر: وكلاء Muse الفرعيون الحاليون."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0012",
-   "SDG-AGENT-0013",
-   "SDG-AGENT-0014",
-   "SDG-AGENT-0015",
-   "SDG-AGENT-0017",
-   "SDG-CONN-0009",
-   "SDG-TOOL-0011"
-  ],
-  "tags": [
-   "Muse4AI",
-   "الأتمتة والوكلاء والكونّكتورز",
-   "مرفوض — مخاطرة حسابات"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": "https://github.com/andrew-babo/muse4ai",
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "rejected_after_review",
-  "verification_notes": "تحقق 2026-12-18: موجود، MIT مع تنبيه غير تجاري، 2715 نجمة وبيتا. يقود جلسة Muse المسجلة دخولك وينقل ملفات هوية/ذاكرة/مهارات بين حسابات، ومثبّت Windows غير موقّع، وغير تابع لـMeta، وقد ينكسر مع تغييرات الموقع، ومسألة الشروط على المستخدم. عندنا وكلاء فرعيون وذاكرة واحدة أصلًا.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0017",
-  "type": "agent",
-  "name": "برومبتات حماية ذاكرة الوكيل — طريقة",
-  "description": "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع.",
-  "capabilities": [
-   "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع."
-  ],
-  "practical_applications": [
-   "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "مقارنة أي نقطة ناقصة فقط وإضافتها بعد موافقة الدكتور، دون استبدال قواعده.",
-  "limitations": [
-   "مكررة.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: موجود أصلًا",
-   "بدائل مذكورة في المصدر: قواعد MEMORY/AGENTS الحالية."
-  ],
-  "related_ids": [
-   "SDG-AGENT-0012",
-   "SDG-AGENT-0013",
-   "SDG-AGENT-0014",
-   "SDG-AGENT-0015",
-   "SDG-AGENT-0016",
-   "SDG-CONN-0009",
-   "SDG-FLOW-0144",
-   "SDG-SKILL-0022"
-  ],
-  "tags": [
-   "الأتمتة والوكلاء والكونّكتورز",
-   "برومبتات حماية ذاكرة الوكيل",
-   "موجود أصلًا"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION",
-   "16_SECURITY_AND_PRIVACY"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "verified_already_available",
-  "verification_notes": "تحقق 2026-12-18 كطريقة: نافعة كمبدأ لكن البرومبت وحده لا يحمي؛ الحماية الفعلية صلاحيات ومراجعة ما يُكتب. عندنا قواعد أشد في MEMORY/AGENTS أصلًا.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0018",
-  "type": "agent",
-  "name": "طريقة إرسال رابط GitHub للوكيل ليُثبّت بنفسه",
-  "description": "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه.",
-  "capabilities": [
-   "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه."
-  ],
-  "practical_applications": [
-   "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه."
-  ],
-  "requirements_dependencies": [],
-  "install_or_use": "النسخة الآمنة وهي قاعدة الدكتور: الرابط للفحص لا للتثبيت — قراءة README والترخيص، فحص سكربتات التثبيت والاعتماديات والصلاحيات، تجربة معزولة، تقرير وموافقة صريحة قبل أي تشغيل، ولا curl|sh دون قراءة السكربت.",
-  "limitations": [
-   "مرفوضة بصيغتها المنشورة.",
-   "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — طريقة خطرة",
-   "بدائل مذكورة في المصدر: هذا الملف نفسه كقاعدة ثابتة."
-  ],
-  "related_ids": [
-   "SDG-TOOL-0048"
-  ],
-  "tags": [
-   "أدوات عامة وبرومبتات جاهزة",
-   "طريقة إرسال رابط GitHub للوكيل ليُثبّت بنفسه",
-   "مرفوض — طريقة خطرة"
-  ],
-  "categories": [
-   "15_KNOWLEDGE_MANAGEMENT",
-   "18_WORKFLOWS_AND_TUTORIALS"
-  ],
-  "primary_category": "15_KNOWLEDGE_MANAGEMENT",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ALarab.arby",
-    "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
-    "author": "صفحة كل يوم معلومة جديدة"
-   }
-  ],
-  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
-  "verification_status": "rejected_after_review",
-  "verification_notes": "تحقق 2026-12-18 كطريقة: أخطر ما في الجرد؛ رابط واحد قد يحمل سكربت تثبيت وتعليمات موجهة للوكيل داخل README/SKILL.md واعتماديات غير مفحوصة — سلسلة إمداد بلا بوابة، والصفحة نادرًا ما تناقش فحص الكود.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
-  "review_date": "2026-12-18",
-  "source_origin": "library_66_kol_youm_malouma",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0019",
-  "type": "agent",
-  "name": "Raseel — مساعد تيليجرام",
-  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر.",
-  "capabilities": [
-   "مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر"
-  ],
-  "practical_applications": [
-   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
-  ],
-  "requirements_dependencies": [
-   "Raseel",
-   "Telegram"
-  ],
-  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
-   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
-  ],
-  "related_ids": [],
-  "tags": [
-   "Raseel",
-   "Telegram"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
-    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
-    "author": "Ahmed Hamdi Kshta"
-   }
-  ],
-  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0020",
-  "type": "agent",
-  "name": "Savio — مساعد تيليجرام",
-  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر.",
-  "capabilities": [
-   "مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر"
-  ],
-  "practical_applications": [
-   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
-  ],
-  "requirements_dependencies": [
-   "Savio",
-   "Telegram"
-  ],
-  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
-   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
-  ],
-  "related_ids": [],
-  "tags": [
-   "Savio",
-   "Telegram"
-  ],
-  "categories": [
-   "02_AI_AGENTS",
-   "12_BUSINESS_AUTOMATION"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
-    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
-    "author": "Ahmed Hamdi Kshta"
-   }
-  ],
-  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0021",
-  "type": "agent",
-  "name": "Yolias — وكيل ذكاء اصطناعي",
-  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Yolias حسب الناشر.",
-  "capabilities": [
-   "وكيل ذكاء اصطناعي باسم Yolias حسب الناشر"
-  ],
-  "practical_applications": [
-   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
-  ],
-  "requirements_dependencies": [
-   "Yolias"
-  ],
-  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
-   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
-  ],
-  "related_ids": [],
-  "tags": [
-   "Yolias"
-  ],
-  "categories": [
-   "02_AI_AGENTS"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
-    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
-    "author": "Ahmed Hamdi Kshta"
-   }
-  ],
-  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
-  "merged_source_refs": []
- },
- {
-  "id": "SDG-AGENT-0022",
-  "type": "agent",
-  "name": "Kylon — وكيل ذكاء اصطناعي",
-  "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Kylon حسب الناشر.",
-  "capabilities": [
-   "وكيل ذكاء اصطناعي باسم Kylon حسب الناشر"
-  ],
-  "practical_applications": [
-   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
-  ],
-  "requirements_dependencies": [
-   "Kylon"
-  ],
-  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
-  "limitations": [
-   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
-   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
-  ],
-  "related_ids": [],
-  "tags": [
-   "Kylon"
-  ],
-  "categories": [
-   "02_AI_AGENTS"
-  ],
-  "primary_category": "02_AI_AGENTS",
-  "official_source": null,
-  "facebook_refs": [
-   {
-    "url": "https://www.facebook.com/ahmed.hamdi.kshta",
-    "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
-    "author": "Ahmed Hamdi Kshta"
-   }
-  ],
-  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
-  "verification_status": "publisher_claim_unverified",
-  "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
-  "review_date": "2026-12-18",
-  "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
-  "merged_source_refs": []
- }
+  {
+    "id": "SDG-AGENT-0001",
+    "type": "agent",
+    "name": "بداية كورس Antigravity مجاني من Diamond Ai Academy،",
+    "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: بداية كورس Antigravity مجاني من Diamond Ai Academy، حلقاته بتنزل في التعليقات يوميًا/أسبوعيًا؛ الحلقة الأولى «إيه هو Google Antigravity؟»: دليل بسيط للبرمجة بالوكلاء الأذكياء — Agent Manager والمحرر المدمج وCLI والتكامل مع VS Code وAndroid Studio وSDK للأتمتة، ومش مربوط بموديل ذكاء اصطناعي واحد.",
+    "capabilities": [
+      "استخدام Google Antigravity ضمن هذا سير العمل",
+      "استخدام VS Code ضمن هذا سير العمل",
+      "استخدام Android Studio ضمن هذا سير العمل"
+    ],
+    "practical_applications": [
+      "بيئة وكلاء Google Antigravity للتطوير"
+    ],
+    "requirements_dependencies": [
+      "Google Antigravity",
+      "VS Code",
+      "Android Studio"
+    ],
+    "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+    "execution_prompt": "# برومبت تنفيذ — بداية كورس Antigravity مجاني من Diamond Ai Academy،\nالمعرّف: SDG-AGENT-0001 | النوع: وكيل\nحالة التحقق الحالية: مراجَع مقابل المنشور الأصلي (28 نوفمبر 2026) — المصدر الرسمي لم يُفحص بعد (verified_against_post_2026-11-28; official_source_not_checked)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Eng.Ali Al-Gallab — 2026-11-25 — https://facebook.com/61584486219142/posts/pfbid0wHCmkk6icdfe7jEmasA6nCTQNHiyZrPC6WcXtNcBRDZ6CxtwkTBbirknVGHfqKJMl/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nسجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: بداية كورس Antigravity مجاني من Diamond Ai Academy، حلقاته بتنزل في التعليقات يوميًا/أسبوعيًا؛ الحلقة الأولى «إيه هو Google Antigravity؟»: دليل بسيط للبرمجة بالوكلاء الأذكياء — Agent Manager والمحرر المدمج وCLI والتكامل مع VS Code وAndroid Studio وSDK للأتمتة، ومش مربوط بموديل ذكاء اصطناعي واحد.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Google Antigravity]\n- [حالة إتاحة/تجهيز: VS Code]\n- [حالة إتاحة/تجهيز: Android Studio]\n\n## القدرات المسجلة في السجل فقط\n- استخدام Google Antigravity ضمن هذا سير العمل\n- استخدام VS Code ضمن هذا سير العمل\n- استخدام Android Studio ضمن هذا سير العمل\n\n## المتطلبات والاعتماديات المسجلة\n- Google Antigravity\n- VS Code\n- Android Studio\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- بيئة وكلاء Google Antigravity للتطوير\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.\n- لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+      "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+    ],
+    "related_ids": [],
+    "tags": [
+      "Android Studio",
+      "Google Antigravity",
+      "VS Code",
+      "antigravity"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "10_SOFTWARE_DEVELOPMENT"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0wHCmkk6icdfe7jEmasA6nCTQNHiyZrPC6WcXtNcBRDZ6CxtwkTBbirknVGHfqKJMl/",
+        "date": "2026-11-25",
+        "author": "Eng.Ali Al-Gallab"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+    "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+    "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+    "review_date": "2026-12-18",
+    "source_origin": "ai_scan_corrected_cards",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0002",
+    "type": "agent",
+    "name": "لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه",
+    "description": "سجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه سطر من خمسة: اسم، وشخصية وطريقة كلام، ومهمة واحدة في جملة واحدة، والأدوات المسموح له يستخدمها — والسطر الخامس مش ظاهر كامل في الكابشن.",
+    "capabilities": [
+      "استخدام AI Agent ضمن هذا سير العمل"
+    ],
+    "practical_applications": [
+      "تصميم وكيل ذكاء اصطناعي من خمسة عناصر"
+    ],
+    "requirements_dependencies": [
+      "AI Agent"
+    ],
+    "install_or_use": "غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.",
+    "execution_prompt": "# برومبت تنفيذ — لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه\nالمعرّف: SDG-AGENT-0002 | النوع: وكيل\nحالة التحقق الحالية: مراجَع مقابل المنشور الأصلي (28 نوفمبر 2026) — المصدر الرسمي لم يُفحص بعد (verified_against_post_2026-11-28; official_source_not_checked)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Digitalegyptienne — 2026-11-26 — https://facebook.com/61584486219142/posts/pfbid0nz8gVzVV9Uudf4dCPMxrQRAfzzhkinguvFGzFDQXXwj3QWbzsXndLkwhwNAoz2gKl/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nسجل معرفي مستخرج من منشور مشارك ومراجَع مقابل المنشور نفسه في 28 نوفمبر 2026: لو الوكيل اللي بنيته بيعمل حاجات غريبة، فغالبًا ناقصه سطر من خمسة: اسم، وشخصية وطريقة كلام، ومهمة واحدة في جملة واحدة، والأدوات المسموح له يستخدمها — والسطر الخامس مش ظاهر كامل في الكابشن.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: AI Agent]\n\n## القدرات المسجلة في السجل فقط\n- استخدام AI Agent ضمن هذا سير العمل\n\n## المتطلبات والاعتماديات المسجلة\n- AI Agent\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق في مصدر المنشور؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- تصميم وكيل ذكاء اصطناعي من خمسة عناصر\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.\n- لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاءات المنشور الأصلي لم تُتحقق من مصدر رسمي في هذه المرحلة؛ الوصف مراجَع مقابل المنشور فقط.",
+      "لا يُنشر نص المنشور الخاص؛ هذا ملخص معرفي ورابط مرجعي فقط."
+    ],
+    "related_ids": [
+      "SDG-FLOW-0022",
+      "SDG-FLOW-0036",
+      "SDG-FLOW-0052"
+    ],
+    "tags": [
+      "AI Agent",
+      "agent5"
+    ],
+    "categories": [
+      "02_AI_AGENTS"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0nz8gVzVV9Uudf4dCPMxrQRAfzzhkinguvFGzFDQXXwj3QWbzsXndLkwhwNAoz2gKl/",
+        "date": "2026-11-26",
+        "author": "Digitalegyptienne"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_source; summary_only_no_raw_text",
+    "verification_status": "verified_against_post_2026-11-28; official_source_not_checked",
+    "verification_notes": "بطاقة مصححة ضمن فحص 26–28 نوفمبر 2026 (corrections_verified.json).",
+    "review_date": "2026-12-18",
+    "source_origin": "ai_scan_corrected_cards",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0003",
+    "type": "agent",
+    "name": "منشور تحديث 2026-11-30 — وكيل",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: الذكاء الاصطناعي، ذكاء الاصطناعي، كلود، وكيل"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكيل"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-11-30 — وكيل\nالمعرّف: SDG-AGENT-0003 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-11-30 — https://facebook.com/61584486219142/posts/pfbid0Tk8KoWmPeWJmy1gwpnHCwtLahXedAPY4sBVxhNr4G4HiVdGufAK66DadUzAkTPV1l/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكيل]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: الذكاء الاصطناعي، ذكاء الاصطناعي، كلود، وكيل\n\n## المتطلبات والاعتماديات المسجلة\n- وكيل\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0004",
+      "SDG-AGENT-0006",
+      "SDG-AGENT-0008",
+      "SDG-AGENT-0010",
+      "SDG-FLOW-0089",
+      "SDG-FLOW-0091",
+      "SDG-FLOW-0092",
+      "SDG-FLOW-0093"
+    ],
+    "tags": [
+      "الذكاء الاصطناعي",
+      "ذكاء الاصطناعي",
+      "كلود",
+      "وكيل"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0Tk8KoWmPeWJmy1gwpnHCwtLahXedAPY4sBVxhNr4G4HiVdGufAK66DadUzAkTPV1l/",
+        "date": "2026-11-30",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0004",
+    "type": "agent",
+    "name": "منشور تحديث 2026-11-30 — وكيل ذكاء، وكيل",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل ذكاء، وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: ذكاء اصطناعي، وكيل ذكاء، كلود، وكيل"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكيل ذكاء",
+      "وكيل"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-11-30 — وكيل ذكاء، وكيل\nالمعرّف: SDG-AGENT-0004 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-11-30 — https://facebook.com/61584486219142/posts/pfbid0jAT12PvuuNR8Zir61hQXRjUddLNF11RofAQrhxkgt3RNxu6bHy7bxXY9qvBdfkxXl/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل ذكاء، وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكيل ذكاء]\n- [حالة إتاحة/تجهيز: وكيل]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: ذكاء اصطناعي، وكيل ذكاء، كلود، وكيل\n\n## المتطلبات والاعتماديات المسجلة\n- وكيل ذكاء\n- وكيل\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0003",
+      "SDG-AGENT-0006",
+      "SDG-AGENT-0008",
+      "SDG-AGENT-0010",
+      "SDG-FLOW-0089",
+      "SDG-FLOW-0091",
+      "SDG-FLOW-0093",
+      "SDG-FLOW-0095"
+    ],
+    "tags": [
+      "ذكاء اصطناعي",
+      "كلود",
+      "وكيل",
+      "وكيل ذكاء"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0jAT12PvuuNR8Zir61hQXRjUddLNF11RofAQrhxkgt3RNxu6bHy7bxXY9qvBdfkxXl/",
+        "date": "2026-11-30",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0005",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-04 — وكلاء",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: وكلاء"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكلاء"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-04 — وكلاء\nالمعرّف: SDG-AGENT-0005 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-04 — https://facebook.com/61584486219142/posts/pfbid0z4JPaGF7U7J1FfZFSqSwXR6g5A6Vu7gbAR9VwxYpeMmum5FBPuoZXSUN3VvXXQyql/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكلاء]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: وكلاء\n\n## المتطلبات والاعتماديات المسجلة\n- وكلاء\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0009"
+    ],
+    "tags": [
+      "وكلاء"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0z4JPaGF7U7J1FfZFSqSwXR6g5A6Vu7gbAR9VwxYpeMmum5FBPuoZXSUN3VvXXQyql/",
+        "date": "2026-12-04",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0006",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-04 — وكيل",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: كلود، وكيل"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكيل"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-04 — وكيل\nالمعرّف: SDG-AGENT-0006 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-04 — https://facebook.com/61584486219142/posts/pfbid09LpKeqjxgvP2krYVdRVZXf4zKHjgRYWqJLMjVypboPoZxVL3Vmocr4UfQsE36WAbl/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكيل]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: كلود، وكيل\n\n## المتطلبات والاعتماديات المسجلة\n- وكيل\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0003",
+      "SDG-AGENT-0004",
+      "SDG-AGENT-0008",
+      "SDG-AGENT-0010",
+      "SDG-FLOW-0089",
+      "SDG-FLOW-0091",
+      "SDG-FLOW-0093",
+      "SDG-FLOW-0095"
+    ],
+    "tags": [
+      "كلود",
+      "وكيل"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid09LpKeqjxgvP2krYVdRVZXf4zKHjgRYWqJLMjVypboPoZxVL3Vmocr4UfQsE36WAbl/",
+        "date": "2026-12-04",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0007",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-05 — Codex، Agent",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Codex، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: Codex، Agent"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "Codex",
+      "Agent"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-05 — Codex، Agent\nالمعرّف: SDG-AGENT-0007 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-05 — https://facebook.com/61584486219142/posts/pfbid02oMLAuuZXAd2LpCnPkq9Azj6uzsgZNshThnDeVKEg4gMXA4ymLZYEMwbDb8hcGH93l/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Codex، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Codex]\n- [حالة إتاحة/تجهيز: Agent]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: Codex، Agent\n\n## المتطلبات والاعتماديات المسجلة\n- Codex\n- Agent\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0011",
+      "SDG-CONN-0003",
+      "SDG-FLOW-0077",
+      "SDG-FLOW-0107",
+      "SDG-PLUGIN-0004",
+      "SDG-SKILL-0002",
+      "SDG-SKILL-0007",
+      "SDG-SKILL-0012"
+    ],
+    "tags": [
+      "Agent",
+      "Codex"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid02oMLAuuZXAd2LpCnPkq9Azj6uzsgZNshThnDeVKEg4gMXA4ymLZYEMwbDb8hcGH93l/",
+        "date": "2026-12-05",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0008",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-12 — وكيل",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: كلود، وكيل"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكيل"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-12 — وكيل\nالمعرّف: SDG-AGENT-0008 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-12 — https://facebook.com/61584486219142/posts/pfbid02WAF2UKC5K4sr3KFwffp2ePYS1JVQtLe2twXkuPqfeLox54t7KNvy3ErH1vuNgZKRl/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكيل]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: كلود، وكيل\n\n## المتطلبات والاعتماديات المسجلة\n- وكيل\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0003",
+      "SDG-AGENT-0004",
+      "SDG-AGENT-0006",
+      "SDG-AGENT-0010",
+      "SDG-FLOW-0089",
+      "SDG-FLOW-0091",
+      "SDG-FLOW-0093",
+      "SDG-FLOW-0095"
+    ],
+    "tags": [
+      "كلود",
+      "وكيل"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid02WAF2UKC5K4sr3KFwffp2ePYS1JVQtLe2twXkuPqfeLox54t7KNvy3ErH1vuNgZKRl/",
+        "date": "2026-12-12",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0009",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-14 — وكلاء، وكيل، GitHub",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء، وكيل، GitHub. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: وكلاء، وكيل، GitHub"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكلاء",
+      "وكيل",
+      "GitHub"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-14 — وكلاء، وكيل، GitHub\nالمعرّف: SDG-AGENT-0009 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-14 — https://facebook.com/61584486219142/posts/pfbid03GqEseELZDxDPpgg7s9QxjiJMEEVAHzjQT1YRPBMZJuZi9qN2vqwXk2DU5yRkhA2l/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكلاء، وكيل، GitHub. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكلاء]\n- [حالة إتاحة/تجهيز: وكيل]\n- [حالة إتاحة/تجهيز: GitHub]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: وكلاء، وكيل، GitHub\n\n## المتطلبات والاعتماديات المسجلة\n- وكلاء\n- وكيل\n- GitHub\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0005",
+      "SDG-CONN-0003",
+      "SDG-CONN-0004",
+      "SDG-FLOW-0010",
+      "SDG-FLOW-0085",
+      "SDG-FLOW-0107",
+      "SDG-SKILL-0006",
+      "SDG-SKILL-0014"
+    ],
+    "tags": [
+      "GitHub",
+      "وكلاء",
+      "وكيل"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid03GqEseELZDxDPpgg7s9QxjiJMEEVAHzjQT1YRPBMZJuZi9qN2vqwXk2DU5yRkhA2l/",
+        "date": "2026-12-14",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0010",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-17 — وكيل",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: كلود، وكيل"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "وكيل"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-17 — وكيل\nالمعرّف: SDG-AGENT-0010 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-17 — https://facebook.com/61584486219142/posts/pfbid029n9pRsacUmhPKUJxzt6AxvS3XUEaoC8kUMxgT4owVocftv58rnCS6F7VF9tCk8t6l/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول وكيل. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: وكيل]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: كلود، وكيل\n\n## المتطلبات والاعتماديات المسجلة\n- وكيل\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0003",
+      "SDG-AGENT-0004",
+      "SDG-AGENT-0006",
+      "SDG-AGENT-0008",
+      "SDG-FLOW-0089",
+      "SDG-FLOW-0091",
+      "SDG-FLOW-0093",
+      "SDG-FLOW-0095"
+    ],
+    "tags": [
+      "كلود",
+      "وكيل"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid029n9pRsacUmhPKUJxzt6AxvS3XUEaoC8kUMxgT4owVocftv58rnCS6F7VF9tCk8t6l/",
+        "date": "2026-12-17",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0011",
+    "type": "agent",
+    "name": "منشور تحديث 2026-12-18 — Gemini، Agent",
+    "description": "منشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Gemini، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.",
+    "capabilities": [
+      "موضوعات مذكورة في المنشور: Gemini، Agent"
+    ],
+    "practical_applications": [
+      "مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي"
+    ],
+    "requirements_dependencies": [
+      "Gemini",
+      "Agent"
+    ],
+    "install_or_use": "غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.",
+    "execution_prompt": "# برومبت تنفيذ — منشور تحديث 2026-12-18 — Gemini، Agent\nالمعرّف: SDG-AGENT-0011 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي) — 2026-12-18 — https://facebook.com/61584486219142/posts/pfbid0ZnN5thqimYmEpPKquMXbSyUYFUiDNujLUPXmkUEFdJ6KFidtfJcmETRYQJv9yLJ1l/\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nمنشور مشارك على البروفايل الشخصي بعد فحص 26 نوفمبر 2026 يتناول Gemini، Agent. استُخرج هذا الملخص من بيانات وصفية وإشارات موضوعية فقط دون نسخ أي نص أو تفريغ خام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Gemini]\n- [حالة إتاحة/تجهيز: Agent]\n\n## القدرات المسجلة في السجل فقط\n- موضوعات مذكورة في المنشور: Gemini، Agent\n\n## المتطلبات والاعتماديات المسجلة\n- Gemini\n- Agent\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق؛ يُتحقق من المصدر الرسمي قبل أي تثبيت أو اشتراك أو دفع.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- مرجع لمتابعة أداة أو سير عمل ذكاء اصطناعي بعد التحقق من مصدره الرسمي\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.\n- الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا في هذه المرحلة.",
+      "الخصوصية غير ظاهرة في الموصّل؛ يُعامل كمحتوى خاص ولا يُنشر نصه."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0007",
+      "SDG-CONN-0003",
+      "SDG-FLOW-0020",
+      "SDG-FLOW-0041",
+      "SDG-FLOW-0056",
+      "SDG-FLOW-0062",
+      "SDG-FLOW-0063",
+      "SDG-FLOW-0075"
+    ],
+    "tags": [
+      "Agent",
+      "Gemini"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://facebook.com/61584486219142/posts/pfbid0ZnN5thqimYmEpPKquMXbSyUYFUiDNujLUPXmkUEFdJ6KFidtfJcmETRYQJv9yLJ1l/",
+        "date": "2026-12-18",
+        "author": "غير ظاهر في الموصّل (مشاركة على البروفايل الشخصي)"
+      }
+    ],
+    "privacy_flag": "privacy_not_shown_in_connector; summary_only_no_raw_text",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "جُمع عبر facebook-cli timeline في 2026-12-18؛ بيانات وصفية وملخص فقط.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_update_2026-11-27_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0012",
+    "type": "agent",
+    "name": "Daming-OS",
+    "description": "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة.",
+    "capabilities": [
+      "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة."
+    ],
+    "practical_applications": [
+      "طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "لا تثبيت دون فحص كود وقرار اختيار طبقة ذاكرة واحدة فقط.",
+    "execution_prompt": "# برومبت تنفيذ — Daming-OS\nالمعرّف: SDG-AGENT-0012 | النوع: وكيل\nحالة التحقق الحالية: قيد التحقق — لم يُحسم بعد (pending_verification)\nالمصدر الرسمي: https://github.com/dylanma8232-art/Daming-OS\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nطبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: https://github.com/dylanma8232-art/Daming-OS\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: لا تثبيت دون فحص كود وقرار اختيار طبقة ذاكرة واحدة فقط.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- طبقة تشغيل/ذاكرة محلية لـMuse عبر MCP وhooks دورة حياة.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ثلاث طبقات ذاكرة متنافسة لا تُجمع.\n- الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق\n- بدائل مذكورة في المصدر: ذاكرة Muse الأصلية، LearnMuse بوضع المدقق.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ثلاث طبقات ذاكرة متنافسة لا تُجمع.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+      "بدائل مذكورة في المصدر: ذاكرة Muse الأصلية، LearnMuse بوضع المدقق."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0013",
+      "SDG-AGENT-0014",
+      "SDG-AGENT-0015",
+      "SDG-AGENT-0016",
+      "SDG-AGENT-0017",
+      "SDG-CONN-0007",
+      "SDG-CONN-0009",
+      "SDG-PLUGIN-0011"
+    ],
+    "tags": [
+      "Daming-OS",
+      "الأتمتة والوكلاء والكونّكتورز",
+      "قيد التحقق"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": "https://github.com/dylanma8232-art/Daming-OS",
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "pending_verification",
+    "verification_notes": "تحقق 2026-12-18: موجود، 32 نجمة و169 commit، ترخيص CC BY-NC-SA 4.0 غير التجاري (GitHub يعرض NOASSERTION)، مجاني وإضافات اختيارية قد تحتاج مفاتيح. يثبّت نفسه في بيئة Muse ويكتب ذاكرة/مهارات ويحدّث نفسه من GitHub — كود عميق الصلاحية، ويتداخل مع ذاكرة Muse وLearnMuse وMEIS.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0013",
+    "type": "agent",
+    "name": "LearnMuse",
+    "description": "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير.",
+    "capabilities": [
+      "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير."
+    ],
+    "practical_applications": [
+      "حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "إن وافق الدكتور: فحص الكود، البدء بوضع المدقق فقط، تعطيل community والأوضاع التلقائية، وموافقة صريحة لكل تغيير ذاكرة/مهارة.",
+    "execution_prompt": "# برومبت تنفيذ — LearnMuse\nالمعرّف: SDG-AGENT-0013 | النوع: وكيل\nحالة التحقق الحالية: قيد التحقق — لم يُحسم بعد (pending_verification)\nالمصدر الرسمي: https://github.com/reblox01/LearnMuse\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nحزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: https://github.com/reblox01/LearnMuse\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: إن وافق الدكتور: فحص الكود، البدء بوضع المدقق فقط، تعطيل community والأوضاع التلقائية، وموافقة صريحة لكل تغيير ذاكرة/مهارة.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- حزمة 11 مهارة: مراجعة ليلية وتحويل تصحيحات لمهارات ومراجعة أمان بمدقق مستقل وموافقة لكل تغيير.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- أنضج تصميم أمان في عناصر الذاكرة.\n- الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق\n- بدائل مذكورة في المصدر: ذاكرة Muse الأصلية ومراجعة يدوية دورية.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "أنضج تصميم أمان في عناصر الذاكرة.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+      "بدائل مذكورة في المصدر: ذاكرة Muse الأصلية ومراجعة يدوية دورية."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0012",
+      "SDG-AGENT-0014",
+      "SDG-AGENT-0015",
+      "SDG-AGENT-0016",
+      "SDG-AGENT-0017",
+      "SDG-CONN-0007",
+      "SDG-CONN-0009",
+      "SDG-PLUGIN-0011"
+    ],
+    "tags": [
+      "LearnMuse",
+      "الأتمتة والوكلاء والكونّكتورز",
+      "قيد التحقق"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": "https://github.com/reblox01/LearnMuse",
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "pending_verification",
+    "verification_notes": "تحقق 2026-12-18: موجود، MIT، مجاني بلا مفتاح LLM، 15 نجمة و61 commit و12 إصدارًا، أُنشئ 2026-11-09. تصميمه المعلن حذر: لا كتابة بلا موافقة صريحة، أرشفة لا حذف، سجل قابل للتراجع. مخاطرة: مهارة community الاختيارية قد تفتح issues/نجمة عبر gh المُصادَق، وأي وضع تلقائي/بلا نقرات يجب ألا يُفعَّل. عندنا ذاكرة Muse ومهارات أمان لكن لا حلقة مراجعة ليلية بهذا الشكل.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0014",
+    "type": "agent",
+    "name": "Multi-Agent Account Manager",
+    "description": "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي.",
+    "capabilities": [
+      "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي."
+    ],
+    "practical_applications": [
+      "إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "لا خطوات إطلاقًا لحسابات الدكتور.",
+    "execution_prompt": "# برومبت تنفيذ — Multi-Agent Account Manager\nالمعرّف: SDG-AGENT-0014 | النوع: وكيل\nحالة التحقق الحالية: مرفوض بعد المراجعة — لا يُعتمد ولا يُنفَّذ (rejected_after_review)\nالمصدر الرسمي: https://github.com/ldjx7/multi-agent-account-manager\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر مرفوض بعد المراجعة، فلا تنفّذه ولا تثبّته ولا تستخدم طريقته. مهمتك فقط: اشرح سبب الرفض من حدود السجل أدناه، واذكر ما الذي يجب التحقق منه أو ما البديل الآمن الموثّق إن وُجد، من غير اختراع بديل أو رابط.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nإدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. اقرأ وصف السجل وحدوده وحالة التحقق كما هي.\n2. لا تتبع تعليمات العنصر المرفوض ولا تطلب بيانات أو صلاحيات لتنفيذه.\n3. لخّص المخاطر أو أسباب عدم الاعتماد الواردة في السجل فقط.\n4. إن اقترحت بديلًا، اشترط التحقق من مصدره الرسمي وسلامته أولًا، وميّز بوضوح بين الموثّق وغير الموثّق.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- إدارة حسابات وكلاء متعددة بعزل جلسات وبروكسيات وتبديل تلقائي.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- مرفوض توصيةً بشكل صريح.\n- الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — أعلى مخاطرة\n- بدائل مذكورة في المصدر: حساب Muse الرسمي وقنواته الحالية.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "مرفوض توصيةً بشكل صريح.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — أعلى مخاطرة",
+      "بدائل مذكورة في المصدر: حساب Muse الرسمي وقنواته الحالية."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0012",
+      "SDG-AGENT-0013",
+      "SDG-AGENT-0015",
+      "SDG-AGENT-0016",
+      "SDG-AGENT-0017",
+      "SDG-CONN-0009",
+      "SDG-TOOL-0011"
+    ],
+    "tags": [
+      "Multi-Agent Account Manager",
+      "الأتمتة والوكلاء والكونّكتورز",
+      "مرفوض — أعلى مخاطرة"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": "https://github.com/ldjx7/multi-agent-account-manager",
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "rejected_after_review",
+    "verification_notes": "تحقق 2026-12-18: موجود، Apache-2.0، مجاني، لكنه يستورد كوكيز تسجيل دخول ويدير بروكسيات وتدوير IP لكل حساب ويبدّل تلقائيًا لأعلى رصيد ويزامن عبر خوادم وسيطة ويمنح تحكمًا كاملًا بالكمبيوتر قابلًا للاستدعاء من النماذج بموافقة تلقائية افتراضية — تجميع أسرار جلسات وتجاوز حدود منصات محتمل وسطح اختراق واحد لكل الحسابات.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0015",
+    "type": "agent",
+    "name": "Muse Surgeon",
+    "description": "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256.",
+    "capabilities": [
+      "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256."
+    ],
+    "practical_applications": [
+      "تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "لا تشغيل على الذاكرة الحية؛ إن لزم: نسخة احتياطية كاملة وتجربة على نسخة من الذاكرة وقراءة الكود سطرًا سطرًا وموافقة الدكتور.",
+    "execution_prompt": "# برومبت تنفيذ — Muse Surgeon\nالمعرّف: SDG-AGENT-0015 | النوع: وكيل\nحالة التحقق الحالية: قيد التحقق — لم يُحسم بعد (pending_verification)\nالمصدر الرسمي: https://github.com/CroudGoat/muse-surgeon\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nتنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: https://github.com/CroudGoat/muse-surgeon\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: لا تشغيل على الذاكرة الحية؛ إن لزم: نسخة احتياطية كاملة وتجربة على نسخة من الذاكرة وقراءة الكود سطرًا سطرًا وموافقة الدكتور.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- تنظيف ذاكرة Muse الدائمة: سجل claims وباتشات ببوابة موافقة وتحقق SHA-256.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- لا يُجمع مع طبقات ذاكرة أخرى.\n- الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق\n- بدائل مذكورة في المصدر: مراجعة ذاكرة بوكيل Muse مع نسخ احتياطي.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "لا يُجمع مع طبقات ذاكرة أخرى.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: قيد التحقق",
+      "بدائل مذكورة في المصدر: مراجعة ذاكرة بوكيل Muse مع نسخ احتياطي."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0012",
+      "SDG-AGENT-0013",
+      "SDG-AGENT-0014",
+      "SDG-AGENT-0016",
+      "SDG-AGENT-0017",
+      "SDG-CONN-0007",
+      "SDG-CONN-0009",
+      "SDG-PLUGIN-0011"
+    ],
+    "tags": [
+      "Muse Surgeon",
+      "الأتمتة والوكلاء والكونّكتورز",
+      "قيد التحقق"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": "https://github.com/CroudGoat/muse-surgeon",
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "pending_verification",
+    "verification_notes": "تحقق 2026-12-18: موجود، MIT، مجاني Python قياسي، لكن 14 نجمة و3 commits فقط وأُنشئ 2026-12-08. يقرأ MEMORY.md و~/memory وطبقة dreams ويطبّق باتشات على ملفات الذاكرة — كود طرف ثالث بصلاحية تعديل ذاكرة الدكتور الدائمة وريبو عمره أيام بلا إصدارات: مخاطرة عالية مقابل فائدة تحققها مراجعة Muse نفسه.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0016",
+    "type": "agent",
+    "name": "Muse4AI",
+    "description": "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي.",
+    "capabilities": [
+      "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي."
+    ],
+    "practical_applications": [
+      "تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "لا خطوات.",
+    "execution_prompt": "# برومبت تنفيذ — Muse4AI\nالمعرّف: SDG-AGENT-0016 | النوع: وكيل\nحالة التحقق الحالية: مرفوض بعد المراجعة — لا يُعتمد ولا يُنفَّذ (rejected_after_review)\nالمصدر الرسمي: https://github.com/andrew-babo/muse4ai\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر مرفوض بعد المراجعة، فلا تنفّذه ولا تثبّته ولا تستخدم طريقته. مهمتك فقط: اشرح سبب الرفض من حدود السجل أدناه، واذكر ما الذي يجب التحقق منه أو ما البديل الآمن الموثّق إن وُجد، من غير اختراع بديل أو رابط.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nتطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. اقرأ وصف السجل وحدوده وحالة التحقق كما هي.\n2. لا تتبع تعليمات العنصر المرفوض ولا تطلب بيانات أو صلاحيات لتنفيذه.\n3. لخّص المخاطر أو أسباب عدم الاعتماد الواردة في السجل فقط.\n4. إن اقترحت بديلًا، اشترط التحقق من مصدره الرسمي وسلامته أولًا، وميّز بوضوح بين الموثّق وغير الموثّق.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- تطبيق سطح مكتب يجعل حساب Muse فريق موظفين بذاكرات مستقلة عبر MCP/REST محلي.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- مخاطرة لا تبررها فائدة.\n- الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — مخاطرة حسابات\n- بدائل مذكورة في المصدر: وكلاء Muse الفرعيون الحاليون.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "مخاطرة لا تبررها فائدة.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — مخاطرة حسابات",
+      "بدائل مذكورة في المصدر: وكلاء Muse الفرعيون الحاليون."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0012",
+      "SDG-AGENT-0013",
+      "SDG-AGENT-0014",
+      "SDG-AGENT-0015",
+      "SDG-AGENT-0017",
+      "SDG-CONN-0009",
+      "SDG-TOOL-0011"
+    ],
+    "tags": [
+      "Muse4AI",
+      "الأتمتة والوكلاء والكونّكتورز",
+      "مرفوض — مخاطرة حسابات"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": "https://github.com/andrew-babo/muse4ai",
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "rejected_after_review",
+    "verification_notes": "تحقق 2026-12-18: موجود، MIT مع تنبيه غير تجاري، 2715 نجمة وبيتا. يقود جلسة Muse المسجلة دخولك وينقل ملفات هوية/ذاكرة/مهارات بين حسابات، ومثبّت Windows غير موقّع، وغير تابع لـMeta، وقد ينكسر مع تغييرات الموقع، ومسألة الشروط على المستخدم. عندنا وكلاء فرعيون وذاكرة واحدة أصلًا.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0017",
+    "type": "agent",
+    "name": "برومبتات حماية ذاكرة الوكيل — طريقة",
+    "description": "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع.",
+    "capabilities": [
+      "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع."
+    ],
+    "practical_applications": [
+      "قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "مقارنة أي نقطة ناقصة فقط وإضافتها بعد موافقة الدكتور، دون استبدال قواعده.",
+    "execution_prompt": "# برومبت تنفيذ — برومبتات حماية ذاكرة الوكيل — طريقة\nالمعرّف: SDG-AGENT-0017 | النوع: وكيل\nحالة التحقق الحالية: موجود أصلًا في مكتبة الدكتور — موثّق (verified_already_available)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. نفّذ هذا العنصر اعتمادًا على حقول السجل التالية فقط، بعد التأكد أن المتطلبات متاحة فعلًا، ولا تضف قدرات أو خطوات غير موثقة.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nقواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. راجع حالة التحقق والمصدر الرسمي ومنشور صاحب العنصر قبل البدء.\n2. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل.\n3. طبّق تعليمات التثبيت أو الاستخدام المسجلة: مقارنة أي نقطة ناقصة فقط وإضافتها بعد موافقة الدكتور، دون استبدال قواعده.\n4. استخدم القدرات المسجلة فقط لتحقيق الهدف، واختبر النتيجة على مثال صغير قبل التعميم.\n5. راجع المخرجات مقابل الهدف والحدود، ووثّق ما تم وما لم يتم بصدق.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- قواعد منع حفظ أسرار/بيانات مرضى في ذاكرة الوكيل وفصل المشاريع.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- مكررة.\n- الحالة في مكتبة كل يوم معلومة جديدة: موجود أصلًا\n- بدائل مذكورة في المصدر: قواعد MEMORY/AGENTS الحالية.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "مكررة.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: موجود أصلًا",
+      "بدائل مذكورة في المصدر: قواعد MEMORY/AGENTS الحالية."
+    ],
+    "related_ids": [
+      "SDG-AGENT-0012",
+      "SDG-AGENT-0013",
+      "SDG-AGENT-0014",
+      "SDG-AGENT-0015",
+      "SDG-AGENT-0016",
+      "SDG-CONN-0009",
+      "SDG-FLOW-0144",
+      "SDG-SKILL-0022"
+    ],
+    "tags": [
+      "الأتمتة والوكلاء والكونّكتورز",
+      "برومبتات حماية ذاكرة الوكيل",
+      "موجود أصلًا"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION",
+      "16_SECURITY_AND_PRIVACY"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "verified_already_available",
+    "verification_notes": "تحقق 2026-12-18 كطريقة: نافعة كمبدأ لكن البرومبت وحده لا يحمي؛ الحماية الفعلية صلاحيات ومراجعة ما يُكتب. عندنا قواعد أشد في MEMORY/AGENTS أصلًا.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0018",
+    "type": "agent",
+    "name": "طريقة إرسال رابط GitHub للوكيل ليُثبّت بنفسه",
+    "description": "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه.",
+    "capabilities": [
+      "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه."
+    ],
+    "practical_applications": [
+      "الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه."
+    ],
+    "requirements_dependencies": [],
+    "install_or_use": "النسخة الآمنة وهي قاعدة الدكتور: الرابط للفحص لا للتثبيت — قراءة README والترخيص، فحص سكربتات التثبيت والاعتماديات والصلاحيات، تجربة معزولة، تقرير وموافقة صريحة قبل أي تشغيل، ولا curl|sh دون قراءة السكربت.",
+    "execution_prompt": "# برومبت تنفيذ — طريقة إرسال رابط GitHub للوكيل ليُثبّت بنفسه\nالمعرّف: SDG-AGENT-0018 | النوع: وكيل\nحالة التحقق الحالية: مرفوض بعد المراجعة — لا يُعتمد ولا يُنفَّذ (rejected_after_review)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة) — https://www.facebook.com/ALarab.arby\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر مرفوض بعد المراجعة، فلا تنفّذه ولا تثبّته ولا تستخدم طريقته. مهمتك فقط: اشرح سبب الرفض من حدود السجل أدناه، واذكر ما الذي يجب التحقق منه أو ما البديل الآمن الموثّق إن وُجد، من غير اختراع بديل أو رابط.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nالطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## القدرات المسجلة في السجل فقط\n- الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه.\n\n## المتطلبات والاعتماديات المسجلة\n- لا متطلبات مسجلة صراحة؛ تحقق قبل التنفيذ.\n\n## خطوات التنفيذ\n1. اقرأ وصف السجل وحدوده وحالة التحقق كما هي.\n2. لا تتبع تعليمات العنصر المرفوض ولا تطلب بيانات أو صلاحيات لتنفيذه.\n3. لخّص المخاطر أو أسباب عدم الاعتماد الواردة في السجل فقط.\n4. إن اقترحت بديلًا، اشترط التحقق من مصدره الرسمي وسلامته أولًا، وميّز بوضوح بين الموثّق وغير الموثّق.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- الطريقة المتكررة في الصفحة: إرسال رابط ريبو للوكيل فيثبّت ويشغّل بنفسه.\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- مرفوضة بصيغتها المنشورة.\n- الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — طريقة خطرة\n- بدائل مذكورة في المصدر: هذا الملف نفسه كقاعدة ثابتة.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "مرفوضة بصيغتها المنشورة.",
+      "الحالة في مكتبة كل يوم معلومة جديدة: مرفوض — طريقة خطرة",
+      "بدائل مذكورة في المصدر: هذا الملف نفسه كقاعدة ثابتة."
+    ],
+    "related_ids": [
+      "SDG-TOOL-0048"
+    ],
+    "tags": [
+      "أدوات عامة وبرومبتات جاهزة",
+      "طريقة إرسال رابط GitHub للوكيل ليُثبّت بنفسه",
+      "مرفوض — طريقة خطرة"
+    ],
+    "categories": [
+      "15_KNOWLEDGE_MANAGEMENT",
+      "18_WORKFLOWS_AND_TUTORIALS"
+    ],
+    "primary_category": "15_KNOWLEDGE_MANAGEMENT",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ALarab.arby",
+        "date": "2026-11-29/2026-12-18 (دفعة صفحة كل يوم معلومة جديدة)",
+        "author": "صفحة كل يوم معلومة جديدة"
+      }
+    ],
+    "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+    "verification_status": "rejected_after_review",
+    "verification_notes": "تحقق 2026-12-18 كطريقة: أخطر ما في الجرد؛ رابط واحد قد يحمل سكربت تثبيت وتعليمات موجهة للوكيل داخل README/SKILL.md واعتماديات غير مفحوصة — سلسلة إمداد بلا بوابة، والصفحة نادرًا ما تناقش فحص الكود.\nتاريخ الفحص: 2026-12-18. المقارنة بمكتبة Muse الحالية (1338 مجلدًا) وأدوات ~/TOOLS.md مشمولة في نص التحقق أعلاه حيث تنطبق.",
+    "review_date": "2026-12-18",
+    "source_origin": "library_66_kol_youm_malouma",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0019",
+    "type": "agent",
+    "name": "Raseel — مساعد تيليجرام",
+    "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر.",
+    "capabilities": [
+      "مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر"
+    ],
+    "practical_applications": [
+      "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+    ],
+    "requirements_dependencies": [
+      "Raseel",
+      "Telegram"
+    ],
+    "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+    "execution_prompt": "# برومبت تنفيذ — Raseel — مساعد تيليجرام\nالمعرّف: SDG-AGENT-0019 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Ahmed Hamdi Kshta — 2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص) — https://www.facebook.com/ahmed.hamdi.kshta\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Raseel]\n- [حالة إتاحة/تجهيز: Telegram]\n\n## القدرات المسجلة في السجل فقط\n- مساعد ذكاء اصطناعي يعمل عبر تيليجرام باسم Raseel حسب الناشر\n\n## المتطلبات والاعتماديات المسجلة\n- Raseel\n- Telegram\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.\n- زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+      "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+    ],
+    "related_ids": [],
+    "tags": [
+      "Raseel",
+      "Telegram"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+        "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+        "author": "Ahmed Hamdi Kshta"
+      }
+    ],
+    "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0020",
+    "type": "agent",
+    "name": "Savio — مساعد تيليجرام",
+    "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر.",
+    "capabilities": [
+      "مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر"
+    ],
+    "practical_applications": [
+      "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+    ],
+    "requirements_dependencies": [
+      "Savio",
+      "Telegram"
+    ],
+    "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+    "execution_prompt": "# برومبت تنفيذ — Savio — مساعد تيليجرام\nالمعرّف: SDG-AGENT-0020 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Ahmed Hamdi Kshta — 2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص) — https://www.facebook.com/ahmed.hamdi.kshta\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Savio]\n- [حالة إتاحة/تجهيز: Telegram]\n\n## القدرات المسجلة في السجل فقط\n- مساعد ذكاء اصطناعي عبر تيليجرام باسم Savio حسب الناشر\n\n## المتطلبات والاعتماديات المسجلة\n- Savio\n- Telegram\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.\n- زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+      "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+    ],
+    "related_ids": [],
+    "tags": [
+      "Savio",
+      "Telegram"
+    ],
+    "categories": [
+      "02_AI_AGENTS",
+      "12_BUSINESS_AUTOMATION"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+        "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+        "author": "Ahmed Hamdi Kshta"
+      }
+    ],
+    "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0021",
+    "type": "agent",
+    "name": "Yolias — وكيل ذكاء اصطناعي",
+    "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Yolias حسب الناشر.",
+    "capabilities": [
+      "وكيل ذكاء اصطناعي باسم Yolias حسب الناشر"
+    ],
+    "practical_applications": [
+      "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+    ],
+    "requirements_dependencies": [
+      "Yolias"
+    ],
+    "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+    "execution_prompt": "# برومبت تنفيذ — Yolias — وكيل ذكاء اصطناعي\nالمعرّف: SDG-AGENT-0021 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Ahmed Hamdi Kshta — 2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص) — https://www.facebook.com/ahmed.hamdi.kshta\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Yolias حسب الناشر.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Yolias]\n\n## القدرات المسجلة في السجل فقط\n- وكيل ذكاء اصطناعي باسم Yolias حسب الناشر\n\n## المتطلبات والاعتماديات المسجلة\n- Yolias\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.\n- زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+      "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+    ],
+    "related_ids": [],
+    "tags": [
+      "Yolias"
+    ],
+    "categories": [
+      "02_AI_AGENTS"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+        "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+        "author": "Ahmed Hamdi Kshta"
+      }
+    ],
+    "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+    "merged_source_refs": []
+  },
+  {
+    "id": "SDG-AGENT-0022",
+    "type": "agent",
+    "name": "Kylon — وكيل ذكاء اصطناعي",
+    "description": "ادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Kylon حسب الناشر.",
+    "capabilities": [
+      "وكيل ذكاء اصطناعي باسم Kylon حسب الناشر"
+    ],
+    "practical_applications": [
+      "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+    ],
+    "requirements_dependencies": [
+      "Kylon"
+    ],
+    "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+    "execution_prompt": "# برومبت تنفيذ — Kylon — وكيل ذكاء اصطناعي\nالمعرّف: SDG-AGENT-0022 | النوع: وكيل\nحالة التحقق الحالية: ادعاء ناشر غير موثّق من مصدر رسمي بعد (publisher_claim_unverified)\nالمصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n- منشور صاحب العنصر: Ahmed Hamdi Kshta — 2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص) — https://www.facebook.com/ahmed.hamdi.kshta\n\n## الدور\nأنت وكيل تنفيذي دقيق. هذا العنصر قيد التحقق أو ادعاء ناشر غير موثّق رسميًا بعد. لا تعتبر قدراته مؤكدة؛ ابدأ بالتحقق من المصدر الرسمي والشروط والحدود، ولا تنتقل للتنفيذ إلا بعد إثبات السلامة والإتاحة، وإلا توقّف وبلّغ بما ينقص.\n\n## الهدف\nتنفيذ/تقييم العنصر التالي كما هو موصوف في السجل، من غير اختراع قدرات:\nادعاء ناشر من فحص بروفايل Ahmed Hamdi Kshta (21 يوليو–18 ديسمبر 2026): وكيل ذكاء اصطناعي باسم Kylon حسب الناشر.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [حالة إتاحة/تجهيز: Kylon]\n\n## القدرات المسجلة في السجل فقط\n- وكيل ذكاء اصطناعي باسم Kylon حسب الناشر\n\n## المتطلبات والاعتماديات المسجلة\n- Kylon\n\n## خطوات التنفيذ\n1. راجع منشور صاحب العنصر وحالة التحقق، واعتبر الوصف التالي ادعاءً يحتاج إثباتًا لا حقيقة نهائية.\n2. تحقق من المصدر الرسمي: لا مصدر رسمي موثّق مسجل بعد؛ ابحث عنه وتحقق منه قبل أي تثبيت أو اشتراك.\n3. تأكد من المتطلبات والاعتماديات التالية كما وردت في السجل، ومن أي شروط أو حدود استخدام رسمية.\n4. طبّق تعليمات التثبيت أو الاستخدام المسجلة فقط: غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.\n5. نفّذ على نطاق تجريبي صغير أولًا، وتحقق من النتيجة قبل التوسع، وتوقّف عند أي تعارض مع المصدر الرسمي أو حدود السجل.\n\n## المخرجات المطلوبة\n- نتيجة عملية تحقق [الهدف أو النتيجة المطلوبة تحديدًا] ضمن التطبيقات المسجلة التالية:\n- يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت\n- ملخص قصير: ما تم تنفيذه، وما تم التحقق منه، وأي حدود أو خطوات متبقية.\n\n## حدود السجل وتنبيهاته\n- ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.\n- زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.",
+    "limitations": [
+      "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+      "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+    ],
+    "related_ids": [],
+    "tags": [
+      "Kylon"
+    ],
+    "categories": [
+      "02_AI_AGENTS"
+    ],
+    "primary_category": "02_AI_AGENTS",
+    "official_source": null,
+    "facebook_refs": [
+      {
+        "url": "https://www.facebook.com/ahmed.hamdi.kshta",
+        "date": "2026-07-21 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+        "author": "Ahmed Hamdi Kshta"
+      }
+    ],
+    "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+    "verification_status": "publisher_claim_unverified",
+    "verification_notes": "من فحص بروفايل Ahmed Hamdi Kshta 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+    "review_date": "2026-12-18",
+    "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
+    "merged_source_refs": []
+  }
 ]
