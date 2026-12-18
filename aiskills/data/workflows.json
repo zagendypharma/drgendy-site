@@ -8033,5 +8033,438 @@
   "review_date": "2026-12-18",
   "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0160",
+  "type": "workflow",
+  "name": "VPS منزلي من جهاز قديم",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): تحويل جهاز قديم إلى خادم منزلي خاص (VPS منزلي) لاستضافة الخدمات والأتمتة ذاتيًا حسب الناشر.",
+  "capabilities": [
+   "تحويل جهاز قديم إلى خادم منزلي خاص (VPS منزلي) لاستضافة الخدمات والأتمتة ذاتيًا حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "home VPS",
+   "self-host",
+   "old device"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "home VPS",
+   "self-host",
+   "old device"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "12_BUSINESS_AUTOMATION"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0161",
+  "type": "workflow",
+  "name": "RAG محلي مع ذاكرة وبوابة ونسخ احتياطي للوكلاء",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): منظومة RAG محلية للوكلاء مع ذاكرة وبوابة وصول ونسخ احتياطي حسب الناشر.",
+  "capabilities": [
+   "منظومة RAG محلية للوكلاء مع ذاكرة وبوابة وصول ونسخ احتياطي حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "RAG",
+   "local",
+   "agent memory",
+   "backup",
+   "gateway"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "RAG",
+   "local",
+   "agent memory",
+   "backup",
+   "gateway"
+  ],
+  "categories": [
+   "15_KNOWLEDGE_MANAGEMENT",
+   "02_AI_AGENTS",
+   "16_SECURITY_AND_PRIVACY"
+  ],
+  "primary_category": "15_KNOWLEDGE_MANAGEMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0162",
+  "type": "workflow",
+  "name": "MoviePy وRevideo لفيديو تعليمي برمجي",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): إنتاج فيديو تعليمي برمجيًا بمكتبتي MoviePy وRevideo حسب الناشر.",
+  "capabilities": [
+   "إنتاج فيديو تعليمي برمجيًا بمكتبتي MoviePy وRevideo حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "MoviePy",
+   "Revideo",
+   "programmatic video"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "MoviePy",
+   "Revideo",
+   "programmatic video"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "10_SOFTWARE_DEVELOPMENT",
+   "01_AI_LEARNING"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0163",
+  "type": "workflow",
+  "name": "أمر /swarm في Antigravity",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): استخدام أمر /swarm في Antigravity لتشغيل سرب وكلاء بالتوازي حسب الناشر.",
+  "capabilities": [
+   "استخدام أمر /swarm في Antigravity لتشغيل سرب وكلاء بالتوازي حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Antigravity",
+   "/swarm",
+   "multi-agent"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Antigravity",
+   "/swarm",
+   "multi-agent"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "10_SOFTWARE_DEVELOPMENT"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0164",
+  "type": "workflow",
+  "name": "متجر مجاني على Cloudflare Workers",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): بناء متجر إلكتروني على Cloudflare Workers ضمن حدود الخطة المجانية حسب الناشر.",
+  "capabilities": [
+   "بناء متجر إلكتروني على Cloudflare Workers ضمن حدود الخطة المجانية حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Cloudflare Workers",
+   "free store"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Cloudflare Workers",
+   "free store"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "12_BUSINESS_AUTOMATION"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0165",
+  "type": "workflow",
+  "name": "بوت Telegram لقيادة الوكلاء عبر API",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): بوت تيليجرام لقيادة الوكلاء والتحكم فيهم عبر API حسب الناشر.",
+  "capabilities": [
+   "بوت تيليجرام لقيادة الوكلاء والتحكم فيهم عبر API حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Telegram bot",
+   "agents",
+   "API"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Telegram bot",
+   "agents",
+   "API"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "04_CONNECTORS"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0166",
+  "type": "workflow",
+  "name": "Docker Sandbox لاستوديو الوكلاء",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): عزل استوديو الوكلاء داخل Docker Sandbox لتشغيل آمن حسب الناشر.",
+  "capabilities": [
+   "عزل استوديو الوكلاء داخل Docker Sandbox لتشغيل آمن حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Docker",
+   "sandbox",
+   "agent studio"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Docker",
+   "sandbox",
+   "agent studio"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "10_SOFTWARE_DEVELOPMENT",
+   "16_SECURITY_AND_PRIVACY"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0167",
+  "type": "workflow",
+  "name": "بدائل تسويق: Semrush وCanva وAnswerThePublic وEnvato",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): مجموعة أدوات تسويق وتصميم ومحتوى: Semrush وCanva وAnswerThePublic وEnvato كبدائل عملية حسب الناشر.",
+  "capabilities": [
+   "مجموعة أدوات تسويق وتصميم ومحتوى: Semrush وCanva وAnswerThePublic وEnvato كبدائل عملية حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Semrush",
+   "Canva",
+   "AnswerThePublic",
+   "Envato",
+   "marketing"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Semrush",
+   "Canva",
+   "AnswerThePublic",
+   "Envato",
+   "marketing"
+  ],
+  "categories": [
+   "12_BUSINESS_AUTOMATION",
+   "14_CONTENT_CREATION",
+   "11_DATA_ANALYSIS"
+  ],
+  "primary_category": "12_BUSINESS_AUTOMATION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-FLOW-0168",
+  "type": "workflow",
+  "name": "تحذير خصوصية Instinct وMuse — مخاطر موثقة",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): تحذير موثق بروابط الناشر من مخاطر خصوصية مرتبطة باستخدام Instinct وMuse؛ يُراجع قبل إدخال أي بيانات حساسة.",
+  "capabilities": [
+   "تحذير موثق بروابط الناشر من مخاطر خصوصية مرتبطة باستخدام Instinct وMuse؛ يُراجع قبل إدخال أي بيانات حساسة"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Instinct",
+   "Muse",
+   "privacy risk"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Instinct",
+   "Muse",
+   "privacy risk"
+  ],
+  "categories": [
+   "16_SECURITY_AND_PRIVACY",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "16_SECURITY_AND_PRIVACY",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]

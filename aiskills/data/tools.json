@@ -3206,5 +3206,333 @@
   "review_date": "2026-12-18",
   "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0064",
+  "type": "tool",
+  "name": "لوحة تحكم وكلاء محلية (Chief Brain / Swarm Arena / MCP Plugins / CLI-Hub / AI Clipper / UGC Director)",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): لوحة تحكم محلية لإدارة وكلاء متعددين تجمع Chief Brain وSwarm Arena وإضافات MCP وCLI-Hub وأدوات قص فيديو AI Clipper وإخراج UGC Director حسب الناشر.",
+  "capabilities": [
+   "لوحة تحكم محلية لإدارة وكلاء متعددين تجمع Chief Brain وSwarm Arena وإضافات MCP وCLI-Hub وأدوات قص فيديو AI Clipper وإخراج UGC Director حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Chief Brain",
+   "Swarm Arena",
+   "MCP Plugins",
+   "CLI-Hub",
+   "AI Clipper",
+   "UGC Director",
+   "local agents"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Chief Brain",
+   "Swarm Arena",
+   "MCP Plugins",
+   "CLI-Hub",
+   "AI Clipper",
+   "UGC Director",
+   "local agents"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "10_SOFTWARE_DEVELOPMENT",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0065",
+  "type": "tool",
+  "name": "Metricool لتحليلات السوشيال ميديا",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): أداة Metricool لتحليل أداء حسابات السوشيال ميديا وجدولة المحتوى حسب الناشر.",
+  "capabilities": [
+   "أداة Metricool لتحليل أداء حسابات السوشيال ميديا وجدولة المحتوى حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Metricool",
+   "social analytics"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Metricool",
+   "social analytics"
+  ],
+  "categories": [
+   "12_BUSINESS_AUTOMATION",
+   "11_DATA_ANALYSIS"
+  ],
+  "primary_category": "12_BUSINESS_AUTOMATION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0066",
+  "type": "tool",
+  "name": "Lovable لبناء المواقع",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): منصة Lovable لبناء مواقع وتطبيقات ويب بالوصف النصي حسب الناشر.",
+  "capabilities": [
+   "منصة Lovable لبناء مواقع وتطبيقات ويب بالوصف النصي حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Lovable",
+   "website builder"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Lovable",
+   "website builder"
+  ],
+  "categories": [
+   "10_SOFTWARE_DEVELOPMENT",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "10_SOFTWARE_DEVELOPMENT",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0067",
+  "type": "tool",
+  "name": "Wonderstudio للمؤثرات البصرية VFX",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): أداة Wonderstudio لإنتاج مؤثرات بصرية VFX بالذكاء الاصطناعي حسب الناشر.",
+  "capabilities": [
+   "أداة Wonderstudio لإنتاج مؤثرات بصرية VFX بالذكاء الاصطناعي حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Wonderstudio",
+   "VFX"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Wonderstudio",
+   "VFX"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "07_MOTION_GRAPHICS"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0068",
+  "type": "tool",
+  "name": "Nvidia RTX Chatbot محلي",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): روبوت محادثة محلي من Nvidia يعمل على كروت RTX حسب الناشر.",
+  "capabilities": [
+   "روبوت محادثة محلي من Nvidia يعمل على كروت RTX حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "Nvidia",
+   "RTX Chatbot",
+   "local LLM"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "Nvidia",
+   "RTX Chatbot",
+   "local LLM"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "17_EMERGING_TECHNOLOGIES"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0069",
+  "type": "tool",
+  "name": "أداة محاضرات Lecture Mode بصيغة MP4",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): أداة تحويل المحاضرات إلى فيديو MP4 بوضع Lecture Mode حسب الناشر.",
+  "capabilities": [
+   "أداة تحويل المحاضرات إلى فيديو MP4 بوضع Lecture Mode حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "lecture mode",
+   "MP4"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "lecture mode",
+   "MP4"
+  ],
+  "categories": [
+   "01_AI_LEARNING",
+   "06_VIDEO_PRODUCTION"
+  ],
+  "primary_category": "01_AI_LEARNING",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-TOOL-0070",
+  "type": "tool",
+  "name": "مسجل شاشة بلا حدود أو علامة مائية (ادعاء ناشر)",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): مسجل شاشة يدّعي الناشر أنه بلا حدود زمنية وبلا علامة مائية؛ الادعاء غير متحقق منه.",
+  "capabilities": [
+   "مسجل شاشة يدّعي الناشر أنه بلا حدود زمنية وبلا علامة مائية؛ الادعاء غير متحقق منه"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "screen recorder",
+   "no watermark"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "screen recorder",
+   "no watermark"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]

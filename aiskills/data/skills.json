@@ -1801,5 +1801,142 @@
   "review_date": "2026-12-18",
   "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0034",
+  "type": "skill",
+  "name": "PromptVault — مكتبة برومبتات",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): مكتبة برومبتات جاهزة باسم PromptVault حسب الناشر.",
+  "capabilities": [
+   "مكتبة برومبتات جاهزة باسم PromptVault حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "PromptVault",
+   "prompt library"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "PromptVault",
+   "prompt library"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "15_KNOWLEDGE_MANAGEMENT"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0035",
+  "type": "skill",
+  "name": "هيكلة البرومبت: Role / Persona",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): طريقة هيكلة البرومبت بتحديد الدور والشخصية Role/Persona قبل المهمة حسب الناشر.",
+  "capabilities": [
+   "طريقة هيكلة البرومبت بتحديد الدور والشخصية Role/Persona قبل المهمة حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "prompt structure",
+   "role",
+   "persona"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "prompt structure",
+   "role",
+   "persona"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "01_AI_LEARNING"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
+ },
+ {
+  "id": "SDG-SKILL-0036",
+  "type": "skill",
+  "name": "50 برومبت ChatGPT جاهزًا",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): مجموعة خمسين برومبتًا جاهزًا لChatGPT حسب الناشر؛ النصوص نفسها غير منسوخة هنا.",
+  "capabilities": [
+   "مجموعة خمسين برومبتًا جاهزًا لChatGPT حسب الناشر؛ النصوص نفسها غير منسوخة هنا"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "ChatGPT prompts",
+   "50 prompts"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "ChatGPT prompts",
+   "50 prompts"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]

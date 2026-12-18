@@ -578,5 +578,50 @@
   "review_date": "2026-12-18",
   "source_origin": "library_66_kol_youm_malouma",
   "merged_source_refs": []
+ },
+ {
+  "id": "SDG-PLUGIN-0012",
+  "type": "plugin",
+  "name": "AIPRM — قوالب ChatGPT",
+  "description": "ادعاء ناشر من فحص بروفايل Mohamed Tarek (7 فبراير 2024–18 ديسمبر 2026): إضافة AIPRM لقوالب برومبتات جاهزة داخل ChatGPT حسب الناشر.",
+  "capabilities": [
+   "إضافة AIPRM لقوالب برومبتات جاهزة داخل ChatGPT حسب الناشر"
+  ],
+  "practical_applications": [
+   "يُقيَّم بعد التحقق من المصدر الرسمي قبل أي اعتماد أو تثبيت"
+  ],
+  "requirements_dependencies": [
+   "AIPRM",
+   "ChatGPT templates"
+  ],
+  "install_or_use": "غير موثّق رسميًا؛ يُتحقق من المصدر الرسمي للأداة قبل أي تثبيت أو اشتراك أو إدخال بيانات.",
+  "limitations": [
+   "ادعاء ناشر غير متحقق منه رسميًا حتى 2026-12-18؛ لا رابط رسمي موثق في ملخص الفحص.",
+   "زر المنشور يوجه لبروفايل الناشر؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص."
+  ],
+  "related_ids": [],
+  "tags": [
+   "AIPRM",
+   "ChatGPT templates"
+  ],
+  "categories": [
+   "05_PLUGINS",
+   "03_AI_SKILLS"
+  ],
+  "primary_category": "05_PLUGINS",
+  "official_source": null,
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/mohamed.tarek.939212",
+    "date": "2024-02-07 إلى 2026-12-18 (نطاق الفحص؛ تاريخ المنشور الدقيق غير متاح في ملخص الفحص)",
+    "author": "Mohamed Tarek"
+   }
+  ],
+  "privacy_flag": "public_profile_scan; summary_only_no_raw_text; no_invite_codes_copied",
+  "verification_status": "publisher_claim_unverified",
+  "verification_notes": "من فحص بروفايل Mohamed Tarek 2026-12-18؛ ادعاء ناشر، لم يُتحقق رسميًا، ولا روابط مخترعة.",
+  "review_date": "2026-12-18",
+  "source_origin": "fb_profile_mohamed_tarek_scan_2026-12-18",
+  "merged_source_refs": []
  }
 ]
