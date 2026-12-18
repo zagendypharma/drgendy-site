@@ -504,3 +504,139 @@ main { padding-block: 22px 56px; min-height: 60vh; min-width: 0; }
   resize: vertical; white-space: pre-wrap;
 }
 .copy-status { min-height: 1.8em; margin: 8px 0 0; font-weight: 700; color: var(--emerald); }
+
+/* ============================================================
+   هوية الإنفوجرافيك (أمر الدكتور 2026-12-18): زمردي غامق متدرج،
+   ذهبي، عاجي/كريمي، بطاقات بيضاء مدورة بحواف ذهبية رفيعة، Cairo
+   ============================================================ */
+:root {
+  --deep: #04382E;          /* زمردي غامق — الهيدر والبطل */
+  --deep-2: #065F4D;        /* زمردي متوسط — تدرج */
+  --emerald: #07795F;
+  --gold: #B8860B;
+  --gold-2: #E3B23C;        /* ذهبي فاتح — أزرار ولمسات */
+  --gold-line: #D9BC7A;     /* حواف ذهبية رفيعة */
+  --ivory: #F7F1E3;
+  --cream: #FFFFFF;
+  --ink: #0E2A24;
+  --ink-2: #4C5F58;
+  --border: #E7DCC4;
+  --radius: 22px;
+  --radius-sm: 16px;
+  --shadow: 0 4px 18px rgba(4, 56, 46, .10);
+  --shadow-hover: 0 12px 30px rgba(4, 56, 46, .18);
+}
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+  background:
+    radial-gradient(900px 420px at 85% -120px, rgba(227,178,60,.20), transparent 60%),
+    radial-gradient(800px 400px at 5% 0, rgba(7,121,95,.14), transparent 55%),
+    var(--ivory);
+}
+h1, h2, h3, .section-title, .page-title { font-weight: 900; }
+:focus-visible { outline-color: var(--gold-2); }
+
+/* هيدر زمردي غامق متدرج */
+.site-header {
+  background: linear-gradient(90deg, var(--deep), var(--deep-2) 60%, var(--emerald));
+  border-bottom: 3px solid var(--gold-2);
+  box-shadow: 0 8px 24px rgba(4,56,46,.35);
+}
+.brand-text strong { color: #fff; }
+.brand-text small { color: var(--gold-2); }
+.nav-link { color: #fff; }
+.nav-link:hover { background: rgba(255,255,255,.16); }
+.fav-link { color: var(--gold-2); }
+.fav-count { background: var(--gold-2); color: var(--deep); }
+
+/* بطل زمردي غامق بلمسة ذهبية */
+.hero {
+  background:
+    radial-gradient(700px 320px at 85% -10%, rgba(227,178,60,.35), transparent 60%),
+    linear-gradient(135deg, var(--deep), var(--deep-2) 60%, var(--emerald));
+  border: 2px solid var(--gold-line);
+  border-radius: 28px; color: #fff;
+  box-shadow: 0 16px 40px rgba(4,56,46,.35);
+}
+.hero h1 { color: #fff; }
+.hero p { color: #EAF3EE; }
+.hero-domain { color: var(--gold-2) !important; }
+.hero .gen-slot { border-color: var(--gold-line); }
+
+/* إحصائيات: بطاقات بيضاء بحواف ذهبية وأرقام زمردي/ذهبي */
+.stat {
+  background: #fff; border: 1.5px solid var(--gold-line); border-top: 6px solid var(--emerald);
+  border-radius: var(--radius);
+}
+.stat:nth-child(2) { border-top-color: var(--gold-2); }
+.stat:nth-child(3) { border-top-color: var(--deep-2); }
+.stat:nth-child(4) { border-top-color: var(--gold); }
+.stat strong { color: var(--deep-2); font-weight: 900; }
+.stat:nth-child(2) strong, .stat:nth-child(4) strong { color: var(--gold); }
+
+/* بحث وفلاتر */
+.search-box { background: #fff; border: 2px solid var(--gold-line); border-radius: var(--radius); }
+.search-main { color: var(--deep); }
+.search-main input, .filter-grid select, .filter-grid input {
+  background: var(--ivory); border-color: var(--gold-line); border-radius: 999px;
+  padding-inline: 20px;
+}
+.btn-primary { background: linear-gradient(135deg, var(--deep-2), var(--emerald)); color: #fff; }
+.btn-primary:hover { background: var(--deep); }
+.btn-ghost { color: var(--deep-2); border-color: var(--gold-line); background: #fff; }
+.chip, .cat-chip { background: #fff; border-color: var(--gold-line); color: var(--deep); }
+.chip:hover, .cat-chip:hover, .cat-chip.is-active { border-color: var(--gold-2); background: #FFF8E8; }
+.chip strong { color: var(--gold); }
+
+/* عناوين أقسام بزخرفة ذهبية */
+.section-title { color: var(--deep); }
+.section-title::after {
+  content: ""; display: block; width: 90px; height: 4px; margin: 8px auto 0;
+  border-radius: 999px; background: linear-gradient(90deg, var(--gold-2), var(--emerald));
+}
+.page-title, .result-count { color: var(--deep); }
+
+/* بطاقات بيضاء مدورة بحواف ذهبية رفيعة */
+.category-card, .record-card, .record-detail, .category-hero,
+.side-nav, .gen-slot, .empty, .source-block, .prompt-block {
+  background: #fff; border: 1.5px solid var(--gold-line); border-radius: var(--radius);
+}
+.category-card { border-inline-start: 8px solid var(--cat, var(--emerald)); }
+.record-card { border-top: 6px solid var(--cat, var(--emerald)); }
+.record-detail { border-top: 8px solid var(--cat, var(--emerald)); }
+.category-hero { border-inline-start: 8px solid var(--cat, var(--emerald)); }
+.cat-icon, .art-cat-icon { border-radius: 50%; border: 2px solid var(--gold-line); }
+.cat-open { background: linear-gradient(135deg, var(--deep-2), var(--emerald)); }
+.card-title a:hover { color: var(--emerald); }
+.open-link { background: var(--ivory); color: var(--deep-2); border-color: var(--gold-line); }
+.open-link:hover { border-color: var(--gold-2); background: #FFF8E8; }
+.badge { border-radius: 999px; }
+.fav-btn { background: var(--ivory); border-color: var(--gold-line); }
+.why { background: #FFF8E8; border-color: var(--gold-line); color: var(--deep); }
+.status-detail { background: var(--ivory); border: 1px solid var(--gold-line); }
+.detail-block h2 { color: var(--deep); }
+.back-link { background: #fff; border-color: var(--gold-line); color: var(--deep-2); }
+.side-link.is-active { background: #FFF8E8; }
+a { color: var(--emerald); }
+
+/* أزرار المصادر والبرومبت كما في الإنفوجرافيك */
+.source-btn-post { background: linear-gradient(135deg, var(--deep-2), var(--emerald)); color: #fff; }
+.source-btn-post:hover { filter: brightness(1.15); }
+.source-btn-official { background: #fff; color: var(--deep-2); border-color: var(--gold-line); }
+.source-btn-official:hover { background: #FFF8E8; border-color: var(--gold-2); }
+.copy-prompt-btn {
+  background: linear-gradient(135deg, var(--gold-2), #C9971C); color: var(--deep);
+  border: 2px solid var(--gold-line); font-weight: 900;
+}
+.copy-prompt-btn:hover { filter: brightness(1.08); background: linear-gradient(135deg, var(--gold-2), #C9971C); }
+.execution-prompt { background: var(--ivory); border-color: var(--gold-line); font-family: "Cairo", Tahoma, sans-serif; }
+.copy-status { color: var(--emerald); }
+
+/* شريط سفلي وفوتر */
+.bottom-nav { background: rgba(255,255,255,.97); border-top: 2px solid var(--gold-line); }
+.bottom-nav a.is-active { color: var(--deep-2); background: #E9F3EF; box-shadow: inset 0 3px 0 var(--gold-2); }
+.site-footer {
+  background: linear-gradient(90deg, var(--deep), var(--deep-2));
+  border-top: 3px solid var(--gold-2); color: #EAF3EE;
+}
+.footer-note { color: #C9DED4; }
