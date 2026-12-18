@@ -3,7 +3,7 @@ import { loadData } from "./data.js";
 import { filterRecords, latestDate } from "./search.js";
 import { favorites, recent } from "./store.js";
 import { STATUS_GROUPS, TYPE_LABELS, statusGroup, statusDetail } from "./config.js";
-import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons, executionPromptBlock, typeIcon } from "./render.js";
+import { esc, recordCard, categoryCard, generativeSlot, emptyState, statusBadge, typeBadge, favButton, categoryIcon, categoryColor, recordArt, sourceButtons, executionPromptBlock, typeIcon, actionIcon, statusIcon } from "./render.js";
 
 const app = document.getElementById("app");
 let DB = null;
@@ -24,7 +24,7 @@ function renderChrome(activePage, activeCategory = "") {
     strip.innerHTML = DB.mainCategories.map((c) => {
       const count = DB.records.filter((r) => r.categories.includes(c.slug)).length;
       return `<a class="cat-chip${c.slug === activeCategory ? " is-active" : ""}" href="#/category/${esc(c.slug)}"
-        style="--cat:${categoryColor(c.slug)}"><span class="cat-dot" aria-hidden="true"></span>${esc(c.name_ar)} <strong>${count}</strong></a>`;
+        style="--cat:${categoryColor(c.slug)}">${categoryIcon(c.slug, 34, `تصنيف ${c.name_ar}`)}${esc(c.name_ar)} <strong>${count}</strong></a>`;
     }).join("");
   }
   const sidebar = document.getElementById("sidebar");
@@ -36,15 +36,15 @@ function renderChrome(activePage, activeCategory = "") {
         ${DB.mainCategories.map((c) => {
           const count = DB.records.filter((r) => r.categories.includes(c.slug)).length;
           return `<a class="side-link${c.slug === activeCategory ? " is-active" : ""}" href="#/category/${esc(c.slug)}"
-            style="--cat:${categoryColor(c.slug)}"><span class="side-icon" aria-hidden="true">${categoryIcon(c.slug, 22)}</span>
+            style="--cat:${categoryColor(c.slug)}"><span class="side-icon">${categoryIcon(c.slug, 40, `تصنيف ${c.name_ar}`)}</span>
             <span>${esc(c.name_ar)}</span><strong>${count}</strong></a>`;
         }).join("")}
       </nav>
       <nav class="side-nav" aria-label="حالات التحقق">
         <h2>حالات التحقق</h2>
         ${Object.entries(STATUS_GROUPS).map(([k, v]) =>
-          `<a class="side-link" href="#/search?status=${k}"><span>${v.label}</span><strong>${st[k]}</strong></a>`).join("")}
-        <a class="side-link" href="#/inventory"><span>جرد كل السجلات</span><strong>${st.total}</strong></a>
+          `<a class="side-link" href="#/search?status=${k}">${statusIcon(k, 36)}<span>${v.label}</span><strong>${st[k]}</strong></a>`).join("")}
+        <a class="side-link" href="#/inventory">${actionIcon("list", 36)}<span>جرد كل السجلات</span><strong>${st.total}</strong></a>
       </nav>`;
   }
   document.querySelectorAll?.(".bottom-nav a").forEach((a) => {
@@ -78,12 +78,12 @@ function searchForm(values = {}) {
     `<option value="${k}"${k === type ? " selected" : ""}>${v}</option>`).join("");
   return `<form id="search-form" class="search-box" role="search">
     <label class="search-main">
-      <span>ابحث أو اكتشف بلغتك الطبيعية</span>
+      <span class="search-label">${actionIcon("search", 40)}ابحث أو اكتشف بلغتك الطبيعية</span>
       <input type="search" name="q" value="${esc(q)}" autocomplete="off"
         placeholder="مثال: عايز أداة مونتاج فيديو مجانية، أو وكيل برمجة…">
     </label>
     <details class="advanced-filters"${category || status || type || tag || tool || use ? " open" : ""}>
-      <summary>فلاتر متقدمة — تصنيف وحالة ونوع ووسم وأداة</summary>
+      <summary>${actionIcon("filter", 34)}فلاتر متقدمة — تصنيف وحالة ونوع ووسم وأداة</summary>
     <div class="filter-grid">
       <label>التصنيف<select name="category"><option value="">كل التصنيفات</option>${catOptions}</select></label>
       <label>حالة التحقق<select name="status"><option value="">كل الحالات</option>${statusOptions}</select></label>
@@ -94,8 +94,8 @@ function searchForm(values = {}) {
     </div>
     </details>
     <div class="search-actions">
-      <button type="submit" class="btn btn-primary">بحث واكتشاف</button>
-      <a class="btn btn-ghost" href="#/search">تصفير الفلاتر</a>
+      <button type="submit" class="btn btn-primary">${actionIcon("search", 32, "cream")}بحث واكتشاف</button>
+      <a class="btn btn-ghost" href="#/search">${actionIcon("reset", 32)}تصفير الفلاتر</a>
     </div>
     <p class="honest-note">الاكتشاف هنا <strong>مطابقة محلية</strong> بالكلمات والوسوم والمرادفات داخل قاعدة البيانات الفعلية،
       مع تعليل صلة لكل نتيجة — ليس ذكاءً توليديًا ولا يخترع نتائج من خارج السجلات.</p>
@@ -118,7 +118,7 @@ function resultGrid(items) {
   if (!items.length) return emptyState("لا نتائج مطابقة", "جرّب كلمات أقل أو صفِّر أحد الفلاتر — البحث لا يعرض إلا سجلات حقيقية من القاعدة.");
   const visible = items.slice(0, shownCount);
   const more = items.length > shownCount
-    ? `<div class="more-row"><button type="button" class="btn btn-ghost" id="show-more">عرض المزيد (${items.length - shownCount} متبقٍ)</button></div>` : "";
+    ? `<div class="more-row"><button type="button" class="btn btn-ghost" id="show-more">${actionIcon("layers", 32)}عرض المزيد (${items.length - shownCount} متبقٍ)</button></div>` : "";
   return `<p class="result-count">${items.length} نتيجة</p>
     <div class="record-grid">${visible.map(({ rec, reasons }) => recordCard(rec, { categoryNames: DB.categoryNames, reasons })).join("")}</div>${more}`;
 }
@@ -135,7 +135,7 @@ function homePage() {
   const latest = [...DB.records].sort((a, b) => latestDate(b).localeCompare(latestDate(a)) || a.id.localeCompare(b.id)).slice(0, 6);
   const recentRecs = recent.list().map((id) => DB.byId.get(id)).filter(Boolean).slice(0, 3);
   const statusChips = Object.entries(STATUS_GROUPS).map(([k, v]) =>
-    `<a class="chip" href="#/search?status=${k}">${v.label} <strong>${s[k]}</strong></a>`).join("");
+    `<a class="chip" href="#/search?status=${k}">${statusIcon(k, 30)}${v.label} <strong>${s[k]}</strong></a>`).join("");
 
   app.innerHTML = `
   <section class="hero">
@@ -162,10 +162,10 @@ function homePage() {
   <section class="howto" aria-labelledby="howto-h">
     <h2 id="howto-h" class="section-title">إزاي تستخدم أي عنصر؟</h2>
     <ol class="steps">
-      <li><span class="step-num">1</span><strong>اختار تصنيف أو ابحث</strong><span>تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
-      <li><span class="step-num">2</span><strong>افتح بطاقة العنصر</strong><span>اقرأ الشرح وحالة التحقق والمصدر</span></li>
-      <li><span class="step-num">3</span><strong>انسخ البرومبت التنفيذي</strong><span>بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
-      <li><span class="step-num">4</span><strong>الصقه عند أي وكيل</strong><span>وابدأ التنفيذ فورًا</span></li>
+      <li><span class="step-num">1</span>${actionIcon("search", 44)}<strong>اختار تصنيف أو ابحث</strong><span>تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
+      <li><span class="step-num">2</span>${actionIcon("cursor", 44)}<strong>افتح بطاقة العنصر</strong><span>اقرأ الشرح وحالة التحقق والمصدر</span></li>
+      <li><span class="step-num">3</span>${actionIcon("copy", 44)}<strong>انسخ البرومبت التنفيذي</strong><span>بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
+      <li><span class="step-num">4</span>${typeIcon("agent", 44)}<strong>الصقه عند أي وكيل</strong><span>وابدأ التنفيذ فورًا</span></li>
     </ol>
   </section>
 
@@ -174,7 +174,7 @@ function homePage() {
     <div class="type-grid">
       ${Object.entries(TYPE_LABELS).map(([k, v]) => `
         <a class="type-card" href="#/search?type=${k}">
-          <span class="type-card-icon" aria-hidden="true">${typeIcon(k, 30)}</span>
+          <span class="type-card-icon">${typeIcon(k, 68)}</span>
           <strong>${v}</strong>
           <span class="type-card-count">${DB.records.filter((r) => r.type === k).length} سجل</span>
         </a>`).join("")}
@@ -217,7 +217,7 @@ function searchPage(params) {
   const filters = Object.fromEntries(["q", "category", "status", "type", "tag", "tool", "use"].map((k) => [k, params.get(k) || ""]));
   const items = filterRecords(DB.records, filters, DB.categoryNames);
   const render = () => {
-    app.innerHTML = `<a class="back-link" href="#/">→ رجوع للرئيسية</a>
+    app.innerHTML = `<a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية</a>
       <nav class="breadcrumb" aria-label="مسار التنقل"><a href="#/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">بحث واكتشاف</span></nav>
       <h1 class="page-title">بحث واكتشاف</h1>${searchForm(filters)}${resultGrid(items)}`;
     bindSearchForm(); bindShowMore(render);
@@ -238,10 +238,10 @@ function categoryPage(slug, params) {
       : "";
   const render = () => {
     app.innerHTML = `
-    <a class="back-link" href="#/">→ رجوع للرئيسية والتصنيفات</a>
+    <a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية والتصنيفات</a>
     <nav class="breadcrumb" aria-label="مسار التنقل"><a href="#/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">${esc(cat.name_ar)}</span></nav>
     <section class="category-hero" style="--cat:${categoryColor(slug)}">
-      <div class="cat-icon big" aria-hidden="true">${categoryIcon(slug, 44)}</div>
+      <div class="cat-icon big">${categoryIcon(slug, 84, `تصنيف ${cat.name_ar}`)}</div>
       <div><h1 class="page-title">${esc(cat.name_ar)}</h1>
       <p>${totalInCat} سجل في هذا التصنيف (منها ${cat.primary_record_count} بتصنيف أساسي هنا).</p></div>
     </section>
@@ -250,15 +250,15 @@ function categoryPage(slug, params) {
       ${(() => { const i = DB.mainCategories.findIndex((c) => c.slug === slug);
         const prev = DB.mainCategories[(i - 1 + DB.mainCategories.length) % DB.mainCategories.length];
         const next = DB.mainCategories[(i + 1) % DB.mainCategories.length];
-        return `<a class="btn btn-ghost" href="#/category/${esc(prev.slug)}">→ ${esc(prev.name_ar)}</a>
-                <a class="btn btn-ghost" href="#/categories">كل التصنيفات</a>
-                <a class="btn btn-ghost" href="#/category/${esc(next.slug)}">${esc(next.name_ar)} ←</a>`; })()}
+        return `<a class="btn btn-ghost" href="#/category/${esc(prev.slug)}">${actionIcon("back", 32)}${esc(prev.name_ar)}</a>
+                <a class="btn btn-ghost" href="#/categories">${actionIcon("grid", 32)}كل التصنيفات</a>
+                <a class="btn btn-ghost" href="#/category/${esc(next.slug)}">${esc(next.name_ar)}${actionIcon("next", 32)}</a>`; })()}
     </nav>
     <div class="chip-row" aria-label="فلترة سريعة بالنوع داخل التصنيف">
-      <a class="chip${!type ? " is-active" : ""}" href="#/category/${esc(slug)}">كل الأنواع</a>
+      <a class="chip${!type ? " is-active" : ""}" href="#/category/${esc(slug)}">${actionIcon("layers", 30)}كل الأنواع</a>
       ${Object.entries(TYPE_LABELS).map(([k, v]) => {
         const n = DB.records.filter((r) => r.categories.includes(slug) && r.type === k).length;
-        return n ? `<a class="chip${type === k ? " is-active" : ""}" href="#/category/${esc(slug)}?type=${k}">${v} <strong>${n}</strong></a>` : "";
+        return n ? `<a class="chip${type === k ? " is-active" : ""}" href="#/category/${esc(slug)}?type=${k}">${typeIcon(k, 30)}${v} <strong>${n}</strong></a>` : "";
       }).join("")}
     </div>
     <form id="cat-filter" class="search-box compact">
@@ -268,8 +268,8 @@ function categoryPage(slug, params) {
         <label>النوع<select name="type"><option value="">كل الأنواع</option>
           ${Object.entries(TYPE_LABELS).map(([k, v]) => `<option value="${k}"${k === type ? " selected" : ""}>${v}</option>`).join("")}</select></label>
       </div>
-      <div class="search-actions"><button type="submit" class="btn btn-primary">تطبيق الفلتر</button>
-      <a class="btn btn-ghost" href="#/category/${esc(slug)}">تصفير</a></div>
+      <div class="search-actions"><button type="submit" class="btn btn-primary">${actionIcon("filter", 32, "cream")}تطبيق الفلتر</button>
+      <a class="btn btn-ghost" href="#/category/${esc(slug)}">${actionIcon("reset", 32)}تصفير</a></div>
     </form>
     ${totalInCat === 0
       ? emptyState("لا سجلات في هذا التصنيف بعد", "التصنيف محفوظ في البنية بانتظار سجلات موثّقة — لا نملؤه بمحتوى مخترع.")
@@ -301,12 +301,12 @@ function recordPage(id) {
     <li><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">مرجع فيسبوك</a>
       ${f.author ? `— ${esc(f.author)}` : ""} ${f.date ? `<span dir="ltr">${esc(f.date)}</span>` : ""}</li>`).join("");
   const tagChips = (rec.tags || []).map((t) =>
-    `<a class="chip chip-small" href="#/search?tag=${encodeURIComponent(t)}">${esc(t)}</a>`).join("");
+    `<a class="chip chip-small" href="#/search?tag=${encodeURIComponent(t)}">${actionIcon("tag", 28)}${esc(t)}</a>`).join("");
   const catChips = (rec.categories || []).map((c) =>
-    `<a class="chip chip-small" href="#/category/${esc(c)}">${esc(DB.categoryNames[c] || c)}</a>`).join("");
+    `<a class="chip chip-small" href="#/category/${esc(c)}">${categoryIcon(c, 28, `تصنيف ${DB.categoryNames[c] || c}`)}${esc(DB.categoryNames[c] || c)}</a>`).join("");
 
   app.innerHTML = `
-  <a class="back-link" href="#/category/${esc(rec.primary_category)}">→ رجوع لتصنيف ${esc(catName)}</a>
+  <a class="back-link" href="#/category/${esc(rec.primary_category)}">${actionIcon("back", 32)}رجوع لتصنيف ${esc(catName)}</a>
   <nav class="breadcrumb" aria-label="مسار التنقل">
     <a href="#/">الرئيسية</a><span aria-hidden="true">‹</span>
     <a href="#/category/${esc(rec.primary_category)}">${esc(catName)}</a><span aria-hidden="true">‹</span>
@@ -321,11 +321,11 @@ function recordPage(id) {
       · تاريخ المراجعة <span dir="ltr">${esc(rec.review_date)}</span></p>
     ${rec.verification_notes ? `<p class="verify-notes">${esc(rec.verification_notes)}</p>` : ""}
     <div class="record-actions" aria-label="إجراءات سريعة">
-      ${rec.execution_prompt ? `<button type="button" class="btn copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">نسخ البرومبت</button>` : ""}
+      ${rec.execution_prompt ? `<button type="button" class="btn copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 32, "deep")}نسخ البرومبت</button>` : ""}
       ${(rec.facebook_refs || []).filter((f) => f && f.url).slice(0, 1).map((f) =>
-        `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">منشور صاحب المهارة ↗</a>`).join("")}
+        `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 32, "cream")}منشور صاحب المهارة</a>`).join("")}
       ${rec.official_source
-        ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">المصدر الرسمي ↗</a>`
+        ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 32, "cream")}المصدر الرسمي</a>`
         : `<span class="source-none">لا مصدر رسمي موثّق بعد</span>`}
     </div>
     <section class="detail-block source-block"><h2>روابط العنصر ومصدره</h2>
@@ -354,30 +354,30 @@ function recordPage(id) {
 
 function favoritesPage() {
   const recs = favorites.list().map((id) => DB.byId.get(id)).filter(Boolean);
-  app.innerHTML = `<a class="back-link" href="#/">→ رجوع للرئيسية</a>
+  app.innerHTML = `<a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية</a>
     <nav class="breadcrumb" aria-label="مسار التنقل"><a href="#/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">المفضلة</span></nav>
     <h1 class="page-title">المفضلة (${recs.length})</h1>
     <p class="honest-note">تُحفظ في متصفحك فقط (localStorage) — لا حساب ولا خادم.</p>
     ${recs.length ? `<div class="record-grid">${recs.map((r) => recordCard(r, { categoryNames: DB.categoryNames })).join("")}</div>
-      <div class="more-row"><button type="button" class="btn btn-ghost" id="clear-fav">مسح المفضلة كلها</button></div>`
+      <div class="more-row"><button type="button" class="btn btn-ghost" id="clear-fav">${actionIcon("reset", 32)}مسح المفضلة كلها</button></div>`
       : emptyState("المفضلة فارغة", "اضغط قلب أي سجل لإضافته هنا.")}`;
   document.getElementById("clear-fav")?.addEventListener("click", () => { favorites.clear(); updateFavCount(); route(); });
 }
 
 function recentPage() {
   const recs = recent.list().map((id) => DB.byId.get(id)).filter(Boolean);
-  app.innerHTML = `<a class="back-link" href="#/">→ رجوع للرئيسية</a>
+  app.innerHTML = `<a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية</a>
     <nav class="breadcrumb" aria-label="مسار التنقل"><a href="#/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">أخيرًا شوهد</span></nav>
     <h1 class="page-title">أخيرًا شوهد (${recs.length})</h1>
     <p class="honest-note">تُحفظ في متصفحك فقط (localStorage)، الأحدث أولًا، بحد أقصى 24 سجلًا.</p>
     ${recs.length ? `<div class="record-grid">${recs.map((r) => recordCard(r, { categoryNames: DB.categoryNames })).join("")}</div>
-      <div class="more-row"><button type="button" class="btn btn-ghost" id="clear-recent">مسح السجل</button></div>`
+      <div class="more-row"><button type="button" class="btn btn-ghost" id="clear-recent">${actionIcon("reset", 32)}مسح السجل</button></div>`
       : emptyState("لا شيء شوهد بعد", "افتح أي سجل وسيظهر هنا.")}`;
   document.getElementById("clear-recent")?.addEventListener("click", () => { recent.clear(); route(); });
 }
 
 function categoriesPage() {
-  app.innerHTML = `<a class="back-link" href="#/">→ رجوع للرئيسية</a>
+  app.innerHTML = `<a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية</a>
     <h1 class="page-title">كل التصنيفات (${DB.mainCategories.length})</h1>
     <div class="category-grid">
       ${DB.mainCategories.map((c) => categoryCard(c, DB.records.filter((r) => r.categories.includes(c.slug)).length)).join("")}
@@ -387,7 +387,7 @@ function categoriesPage() {
 function inventoryPage() {
   const items = filterRecords(DB.records, {}, DB.categoryNames);
   const render = () => {
-    app.innerHTML = `<a class="back-link" href="#/">→ رجوع للرئيسية</a>
+    app.innerHTML = `<a class="back-link" href="#/">${actionIcon("back", 32)}رجوع للرئيسية</a>
       <h1 class="page-title">جرد كل السجلات (${items.length})</h1>
       <p class="honest-note">كل سجلات القاعدة الحقيقية مرتبة بالحالة ثم الأحدث — استخدم البحث والفلاتر للتضييق.</p>
       ${resultGrid(items)}`;

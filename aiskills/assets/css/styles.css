@@ -756,3 +756,41 @@ a.category-card { text-decoration: none; color: inherit; }
   .type-card, .category-card, .record-card { transition: none; }
   .type-card:hover { transform: none; }
 }
+
+/* ============================================================
+   أيقونات موحدة بستايل صور الإنفوجرافيك — أمر الدكتور 2026-12-18
+   دائرة زمردي/بترولي/ذهبي/كريمي، حد ذهبي رفيع، ظل ناعم، رمز سميك واضح
+   ============================================================ */
+.icon-badge {
+  display: inline-grid; place-items: center; flex: none; border-radius: 50%;
+  color: #fff; border: 2px solid var(--gold-line, #D9BC7A);
+  box-shadow: 0 5px 14px rgba(4,56,46,.22), inset 0 1px 0 rgba(255,255,255,.35);
+  background: linear-gradient(140deg, var(--deep-2, #065F4D), var(--emerald, #0A6354));
+  vertical-align: middle;
+}
+.icon-badge-petrol   { background: linear-gradient(140deg, #0A3D57, var(--petrol, #07445F)); }
+.icon-badge-category { background: linear-gradient(140deg, var(--cat, #065F4D), var(--deep, #04382E)); }
+.icon-badge-gold     { background: linear-gradient(140deg, #F0C75E, #C9971C); color: var(--deep, #04382E); }
+.icon-badge-cream    { background: linear-gradient(140deg, #FFFDF8, #F7F1E3); color: var(--deep-2, #065F4D); }
+.icon-badge-deep     { background: linear-gradient(140deg, var(--deep, #04382E), var(--deep-2, #065F4D)); color: var(--gold-2, #E3B23C); }
+.icon-badge-rejected { background: linear-gradient(140deg, #C0392B, #922B21); }
+.icon-badge svg { display: block; }
+
+/* الحاويات القديمة تبقى مواضع فقط — الشارة تحمل الستايل */
+.cat-icon, .art-cat-icon, .type-card-icon, .art-type-icon, .badge-type-icon, .side-icon {
+  background: transparent !important; border: 0 !important; box-shadow: none !important;
+  width: auto !important; height: auto !important; display: inline-grid; place-items: center;
+}
+.cat-art .cat-icon { position: absolute; inset-inline-start: 12px; bottom: 12px; }
+.badge { display: inline-flex; align-items: center; gap: 7px; }
+.chip, .btn, .source-btn, .nav-link, .back-link, .open-link, .cat-open, .cat-chip, .side-link {
+  display: inline-flex; align-items: center; gap: 9px;
+}
+.search-label { display: inline-flex; align-items: center; gap: 10px; }
+.advanced-filters summary { gap: 10px; }
+.bottom-nav a { gap: 3px; }
+.bottom-nav a.is-active .icon-badge { border-color: var(--gold-2, #E3B23C); box-shadow: 0 6px 16px rgba(4,56,46,.3); }
+.steps li .icon-badge { margin-inline: 2px; }
+@media (prefers-reduced-motion: reduce) { .icon-badge { transition: none; } }
+.fav-btn { border: 2px solid var(--gold-line, #D9BC7A); box-shadow: 0 4px 12px rgba(4,56,46,.16); }
+.fav-btn svg path { stroke-width: 2.1; }

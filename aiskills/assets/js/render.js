@@ -1,20 +1,33 @@
 // render.js — عرض فقط: بطاقات وشارات ومواضع رسوم (لا بحث ولا تخزين هنا)
-import { CATEGORY_META, STATUS_GROUPS, TYPE_LABELS, TYPE_ICONS, statusGroup } from "./config.js";
+import { CATEGORY_META, STATUS_GROUPS, TYPE_LABELS, TYPE_ICONS, ACTION_ICONS, STATUS_ICONS, statusGroup } from "./config.js";
 import { favorites } from "./store.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-export function categoryIcon(slug, size = 30) {
+// شارة أيقونة موحدة بستايل الإنفوجرافيك: دائرة متدرجة، حد ذهبي، ظل ناعم،
+// رسم سميك أبيض/ذهبي، واسم عربي لقارئ الشاشة (role=img + aria-label + title).
+export function iconBadge(glyph, label, size = 44, tone = "emerald") {
+  const inner = Math.round(size * 0.58);
+  return `<span class="icon-badge icon-badge-${tone}" style="width:${size}px;height:${size}px" role="img" aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" width="${inner}" height="${inner}" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>${esc(label)}</title>${glyph}</svg></span>`;
+}
+export function categoryIcon(slug, size = 44, label = "") {
   const meta = CATEGORY_META[slug] || { color: "#084D6B", icon: '<circle cx="12" cy="12" r="8"/>' };
-  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor"
-    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${meta.icon}</svg>`;
+  return iconBadge(meta.icon, label || `تصنيف ${slug}`, size, "category");
 }
 export const categoryColor = (slug) => (CATEGORY_META[slug] || {}).color || "#084D6B";
 
-export function typeIcon(type, size = 26) {
-  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor"
-    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TYPE_ICONS[type] || TYPE_ICONS.tool}</svg>`;
+export function typeIcon(type, size = 44) {
+  return iconBadge(TYPE_ICONS[type] || TYPE_ICONS.tool, TYPE_LABELS[type] || type, size,
+    type === "plugin" ? "gold" : type === "connector" || type === "workflow" ? "petrol" : "emerald");
+}
+export function actionIcon(name, size = 34, tone = "emerald") {
+  const a = ACTION_ICONS[name] || ACTION_ICONS.cursor;
+  return iconBadge(a.icon, a.label, size, tone);
+}
+export function statusIcon(group, size = 34) {
+  return actionIcon(STATUS_ICONS[group] || "pending", size,
+    group === "ready" ? "emerald" : group === "rejected" ? "rejected" : group === "pending" ? "gold" : "petrol");
 }
 
 /**
@@ -28,21 +41,20 @@ export function recordArt(rec, { large = false } = {}) {
   const color = categoryColor(rec.primary_category);
   const group = statusGroup(rec.verification_status);
   const statusColor = { ready: "#0A6354", existing: "#07445F", pending: "#B87D12", rejected: "#B84A39" }[group];
-  return `<div class="card-art${large ? " card-art-large" : ""}" style="--cat:${color}" aria-hidden="true"
-      data-art-for="${esc(rec.id)}" data-art-type="${esc(rec.type)}" data-art-status="${group}">
+  return `<div class="card-art${large ? " card-art-large" : ""}" style="--cat:${color}" data-art-for="${esc(rec.id)}" data-art-type="${esc(rec.type)}" data-art-status="${group}">
     <img class="card-art-img" src="assets/img/categories/${esc(rec.primary_category)}.svg" alt=""
       width="640" height="400" loading="lazy" decoding="async">
-    <span class="art-type-icon" title="${esc(TYPE_LABELS[rec.type] || rec.type)}">${typeIcon(rec.type, large ? 30 : 24)}</span>
-    <span class="art-status-dot" style="background:${statusColor}" title="${esc(STATUS_GROUPS[group].label)}"></span>
+    <span class="art-type-icon">${typeIcon(rec.type, large ? 58 : 48)}</span>
+    <span class="art-status-dot" style="background:${statusColor}" role="img" aria-label="حالة التحقق: ${esc(STATUS_GROUPS[group].label)}" title="${esc(STATUS_GROUPS[group].label)}"></span>
   </div>`;
 }
 
 export function statusBadge(rec) {
   const group = statusGroup(rec.verification_status);
   const s = STATUS_GROUPS[group];
-  return `<span class="badge ${s.className}">${s.label}</span>`;
+  return `<span class="badge ${s.className}">${statusIcon(group, 26)}${s.label}</span>`;
 }
-export const typeBadge = (rec) => `<span class="badge badge-type"><span class="badge-type-icon" aria-hidden="true">${typeIcon(rec.type, 18)}</span>${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
+export const typeBadge = (rec) => `<span class="badge badge-type"><span class="badge-type-icon">${typeIcon(rec.type, 28)}</span>${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
 
 export function favButton(rec) {
   const on = favorites.has(rec.id);
@@ -65,14 +77,14 @@ export function sourceButtons(rec, { compact = false } = {}) {
   const refs = (rec.facebook_refs || []).filter((f) => f && f.url);
   const shown = compact ? refs.slice(0, 1) : refs;
   const official = compact ? "" : (rec.official_source
-    ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">رابط المهارة/المصدر الرسمي ↗</a>`
+    ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 32, "cream")}رابط المهارة/المصدر الرسمي</a>`
     : `<span class="source-none">لا مصدر رسمي موثّق بعد</span>`);
   const posts = shown.map((f, i) => {
     const who = f.author ? ` — ${esc(f.author)}` : "";
     const when = f.date ? ` · ${esc(f.date)}` : "";
-    const label = compact ? "منشور صاحب المهارة ↗"
-      : `منشور صاحب المهارة${refs.length > 1 ? ` ${i + 1}` : ""}${who}${when} ↗`;
-    return `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+    const label = compact ? "منشور صاحب المهارة"
+      : `منشور صاحب المهارة${refs.length > 1 ? ` ${i + 1}` : ""}${who}${when}`;
+    return `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 32, "cream")}${label}</a>`;
   }).join("");
   if (!official && !posts) return "";
   return `<div class="source-actions${compact ? " source-actions-compact" : ""}">${official}${posts}</div>`;
@@ -87,7 +99,7 @@ export function executionPromptBlock(rec) {
   return `<section class="detail-block prompt-block">
     <div class="prompt-head">
       <h2>برومبت التنفيذ الكامل</h2>
-      <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">نسخ البرومبت</button>
+      <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 32, "deep")}نسخ البرومبت</button>
     </div>
     <p class="honest-note">انسخه لأي وكيل، واملأ المتغيرات بين القوسين. حالة التحقق وقيود السلامة مكتوبة داخل البرومبت نفسه.</p>
     <textarea class="execution-prompt" readonly rows="18" aria-label="برومبت تنفيذ ${esc(rec.name)}">${esc(rec.execution_prompt)}</textarea>
@@ -112,7 +124,7 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
       <span class="card-id" dir="ltr">${esc(rec.id)}</span></p>
     ${why}
     <div class="card-foot">${source}
-      <a class="open-link" href="#/record/${esc(rec.id)}">افتح السجل ←</a></div>
+      <a class="open-link" href="#/record/${esc(rec.id)}">${actionIcon("cursor", 30)}افتح السجل</a></div>
     ${sourceButtons(rec, { compact: true })}
   </article>`;
 }
@@ -124,11 +136,11 @@ export function categoryCard(cat, count) {
     <div class="cat-art" data-art-category="${esc(cat.slug)}">
       <img class="cat-thumb" src="assets/img/categories/${esc(cat.slug)}.svg"
         alt="رسم توضيحي لتصنيف ${esc(cat.name_ar)}" width="640" height="400" loading="lazy" decoding="async">
-      <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.slug, 34)}</span>
+      <span class="cat-icon">${categoryIcon(cat.slug, 62, `تصنيف ${cat.name_ar}`)}</span>
       <span class="cat-count-badge"><strong>${count}</strong> سجل</span>
     </div>
     <h3>${esc(cat.name_ar)}</h3>
-    <span class="cat-open" aria-hidden="true">فتح التصنيف ←</span>
+    <span class="cat-open">${actionIcon("cursor", 30, "cream")}فتح التصنيف</span>
   </a>`;
 }
 
