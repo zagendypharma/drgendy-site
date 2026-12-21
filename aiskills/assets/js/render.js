@@ -118,8 +118,8 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
   return `<article class="record-card" style="--cat:${color}">
     ${recordArt(rec)}
     <div class="card-top">${statusBadge(rec)}${typeBadge(rec)}${favButton(rec)}</div>
-    <h3 class="card-title"><a href="#/record/${esc(rec.id)}">${esc(rec.name)}</a></h3>
-    <p class="card-excerpt">${esc(String(rec.description || "").slice(0, 220))}</p>
+    <h3 class="card-title"><a href="#/record/${esc(rec.id)}"><bdi>${esc(rec.name)}</bdi></a></h3>
+    <p class="card-excerpt"><bdi>${esc(String(rec.description || "").slice(0, 220))}${String(rec.description || "").length > 220 ? "…" : ""}</bdi></p>
     <p class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(catName)}
       <span class="card-id" dir="ltr">${esc(rec.id)}</span></p>
     ${why}

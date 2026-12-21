@@ -318,13 +318,13 @@ function recordPage(id) {
   <nav class="breadcrumb" aria-label="مسار التنقل">
     <a href="#/">الرئيسية</a><span aria-hidden="true">‹</span>
     <a href="#/category/${esc(rec.primary_category)}">${esc(catName)}</a><span aria-hidden="true">‹</span>
-    <span aria-current="page">${esc(rec.name)}</span>
+    <span aria-current="page"><bdi>${esc(rec.name)}</bdi></span>
   </nav>
   <article class="record-detail" style="--cat:${categoryColor(rec.primary_category)}">
     ${recordArt(rec, { large: true })}
     <div class="card-top">${statusBadge(rec)}${typeBadge(rec)}
       <span class="card-id" dir="ltr">${esc(rec.id)}</span>${favButton(rec)}</div>
-    <h1 class="page-title">${esc(rec.name)}</h1>
+    <h1 class="page-title"><bdi>${esc(rec.name)}</bdi></h1>
     <p class="status-detail"><strong>حالة التحقق بدقة:</strong> ${esc(statusDetail(rec.verification_status))}
       · تاريخ المراجعة <span dir="ltr">${esc(rec.review_date)}</span></p>
     ${rec.verification_notes ? `<p class="verify-notes">${esc(rec.verification_notes)}</p>` : ""}

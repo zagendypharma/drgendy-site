@@ -731,7 +731,7 @@ a.category-card { text-decoration: none; color: inherit; }
 /* بطاقة عنصر: مقتطف نظيف وشارة نوع بأيقونة */
 .card-excerpt {
   margin: 0; color: var(--ink-2); font-size: .98rem; line-height: 1.7;
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;
 }
 .badge-type { gap: 6px; }
 .badge-type-icon { display: grid; place-items: center; color: var(--deep-2); }
