@@ -86,6 +86,7 @@ export const ACTION_ICONS = {
   external: { label: "رابط خارجي", icon: '<path d="M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/><path d="M14 3h7v7M21 3l-9 9"/>' },
   cursor:   { label: "افتح العنصر", icon: '<path d="M6 3.5 19 12l-6.5 1.2L15.5 20l-3 1.5-3-6.8L6 18Z"/>' },
   layers:   { label: "الأنواع", icon: '<path d="m12 3 9 5-9 5-9-5Z"/><path d="m3.5 13 8.5 4.7 8.5-4.7M3.5 17.5 12 22l8.5-4.5"/>' },
+  globe:    { label: "عنوان الموقع على الويب", icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.6 3.9 9S14.6 18.5 12 21c-2.6-2.5-3.9-5.6-3.9-9S9.4 5.5 12 3Z"/>' },
 };
 export const STATUS_ICONS = { ready: "check", existing: "archive", pending: "pending", unverified: "pending", rejected: "rejected" };
 

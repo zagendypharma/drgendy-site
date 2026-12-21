@@ -107,6 +107,24 @@ export function executionPromptBlock(rec) {
   </section>`;
 }
 
+/**
+ * مقتطف بطاقة آمن الاتجاه: قصّ عند حد كلمة (لا وسط كلمة لاتينية/عربية)،
+ * بلا علامات ترقيم معلّقة قبل «…»، وبلا كسر أزواج surrogate.
+ * الاتجاه يُفرض RTL صراحة في القالب (bdi dir="rtl") لأن وصفًا يبدأ
+ * بلاتيني (مثل VoiceTut) كان يجعل bdi التلقائي LTR فيقلب ترتيب النص.
+ */
+export function excerpt(text, limit = 220) {
+  const clean = String(text ?? "").replace(/\s+/g, " ").trim();
+  const chars = Array.from(clean);
+  if (chars.length <= limit) return clean;
+  let cut = chars.slice(0, limit).join("");
+  const boundary = Math.max(cut.lastIndexOf(" "), cut.lastIndexOf("،"), cut.lastIndexOf("؛"));
+  // حد كلمة معقول فقط؛ وإلا (رمز لاتيني طويل بلا مسافات) قصّ صلب عند الحد
+  if (boundary >= Math.floor(limit * 0.6)) cut = cut.slice(0, boundary);
+  cut = cut.replace(/[\s،؛:,.!?؟/\\|()[\]{}"'«»\-–—]+$/u, "");
+  return `${cut}…`;
+}
+
 export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
   const color = categoryColor(rec.primary_category);
   const catName = categoryNames[rec.primary_category] || rec.primary_category;
@@ -119,7 +137,7 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
     ${recordArt(rec)}
     <div class="card-top">${statusBadge(rec)}${typeBadge(rec)}${favButton(rec)}</div>
     <h3 class="card-title"><a href="#/record/${esc(rec.id)}"><bdi>${esc(rec.name)}</bdi></a></h3>
-    <p class="card-excerpt"><bdi>${esc(String(rec.description || "").slice(0, 220))}${String(rec.description || "").length > 220 ? "…" : ""}</bdi></p>
+    <p class="card-excerpt"><bdi dir="rtl">${esc(excerpt(rec.description))}</bdi></p>
     <p class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(catName)}
       <span class="card-id" dir="ltr">${esc(rec.id)}</span></p>
     ${why}

@@ -144,7 +144,7 @@ function homePage() {
       <h1>مهارات ووكلاء وأدوات ذكاء اصطناعي… مصنّفة وموثّقة، لا مجرد روابط</h1>
       <p>قاعدة معرفة عربية من <strong>${s.total}</strong> سجلًا في <strong>${s.categories}</strong> تصنيفًا،
          كل سجل بحالة تحقق ظاهرة ومصدر ومرتبطات. الادعاء غير الموثّق يبقى موسومًا كما هو.</p>
-      <p class="hero-domain" dir="ltr">AiSkiLLs.DrGendy.com</p>
+      <p class="hero-domain">${actionIcon("globe", 44, "deep")}<span dir="ltr">AiSkiLLs.DrGendy.com</span></p>
     </div>
     ${generativeSlot("hero", "بطل الرئيسية — رسم Gemini التوليدي القادم",
       "صيدلي/باحث عربي يرتّب بطاقات مهارات تتحول لعقد معرفية زمردية وبترولية وذهبية على عاجي.")}
@@ -170,10 +170,10 @@ function homePage() {
   <section class="howto" aria-labelledby="howto-h">
     <h2 id="howto-h" class="section-title">إزاي تستخدم أي عنصر؟</h2>
     <ol class="steps">
-      <li><span class="step-num">1</span>${actionIcon("search", 64)}<strong>اختار تصنيف أو ابحث</strong><span>تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
-      <li><span class="step-num">2</span>${actionIcon("cursor", 64)}<strong>افتح بطاقة العنصر</strong><span>اقرأ الشرح وحالة التحقق والمصدر</span></li>
-      <li><span class="step-num">3</span>${actionIcon("copy", 64)}<strong>انسخ البرومبت التنفيذي</strong><span>بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
-      <li><span class="step-num">4</span>${typeIcon("agent", 64)}<strong>الصقه عند أي وكيل</strong><span>وابدأ التنفيذ فورًا</span></li>
+      <li><span class="step-num">1</span>${actionIcon("search", 64)}<strong class="step-title">اختار تصنيف أو ابحث</strong><span class="step-desc">تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
+      <li><span class="step-num">2</span>${actionIcon("cursor", 64)}<strong class="step-title">افتح بطاقة العنصر</strong><span class="step-desc">اقرأ الشرح وحالة التحقق والمصدر</span></li>
+      <li><span class="step-num">3</span>${actionIcon("copy", 64)}<strong class="step-title">انسخ البرومبت التنفيذي</strong><span class="step-desc">بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
+      <li><span class="step-num">4</span>${typeIcon("agent", 64)}<strong class="step-title">الصقه عند أي وكيل</strong><span class="step-desc">وابدأ التنفيذ فورًا</span></li>
     </ol>
   </section>
 
