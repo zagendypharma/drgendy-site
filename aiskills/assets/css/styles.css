@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap");
 /* SKILLS BY DR. GENDY — هوية Gemini: أرشيف علمي دافئ عالي التباين، Mobile-first، RTL */
+
 :root {
   --ivory: #F4EFE6;
   --cream: #FFFDF8;
@@ -794,3 +795,60 @@ a.category-card { text-decoration: none; color: inherit; }
 @media (prefers-reduced-motion: reduce) { .icon-badge { transition: none; } }
 .fav-btn { border: 2px solid var(--gold-line, #D9BC7A); box-shadow: 0 4px 12px rgba(4,56,46,.16); }
 .fav-btn svg path { stroke-width: 2.1; }
+
+/* ============================================================
+   مطابقة صور الإنفوجرافيك 2026-12-21 — أيقونات أولًا وكبيرة
+   شارة دائرية متدرجة، حد ذهبي واضح، رمز سميك، لمسة لون مميزة
+   ============================================================ */
+.icon-badge {
+  position: relative; border: 3px solid var(--gold-2, #E3B23C);
+  box-shadow: 0 8px 20px rgba(4,56,46,.28), inset 0 2px 0 rgba(255,255,255,.4), inset 0 -6px 12px rgba(0,0,0,.18);
+}
+.icon-badge::after {
+  content: ""; position: absolute; top: 7%; inset-inline-end: 9%;
+  width: 16%; height: 16%; min-width: 5px; min-height: 5px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #FFF3C4, var(--gold-2, #E3B23C));
+  box-shadow: 0 0 0 1.5px rgba(255,255,255,.65);
+}
+.icon-badge-gold::after { background: radial-gradient(circle at 35% 35%, #B9F0DD, #0A6354); }
+.icon-badge-cream::after { background: radial-gradient(circle at 35% 35%, #FFE9A8, #C9971C); }
+.icon-badge-rejected::after { background: radial-gradient(circle at 35% 35%, #fff, #F3B8AE); }
+.icon-badge svg { filter: drop-shadow(0 1.5px 1px rgba(0,0,0,.25)); }
+
+/* هيرو كالصور: عنوان ضخم أبيض/ذهبي وشارة دومين ذهبية */
+.hero { border-radius: 32px; border-width: 3px; padding: clamp(22px, 4vw, 42px); }
+.hero h1 { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.5; }
+.hero-domain {
+  display: inline-block; background: linear-gradient(135deg, #F0C75E, #C9971C);
+  color: var(--deep) !important; border: 2px solid var(--gold-line);
+  border-radius: 999px; padding: 8px 22px; box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+/* إحصائيات بأيقونة أولًا ورقم ضخم */
+.stat { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 20px 10px; border-radius: 22px; }
+.stat strong { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.15; }
+.stat span { font-weight: 800; color: var(--deep); }
+/* خطوات: رقم ذهبي الحدود وأيقونة كبيرة قبل النص */
+.steps li { border-radius: 22px; padding: 18px; }
+.step-num { width: 64px; height: 64px; font-size: 1.7rem; border-width: 3.5px; box-shadow: 0 8px 18px rgba(4,56,46,.28); }
+.steps strong { font-size: 1.28rem; }
+.steps li span:last-child { padding-inline-start: 150px; }
+/* أنواع وتصنيفات وعناصر: أيقونة العنصر البصري الأول */
+.type-card { min-height: 168px; padding: 22px 10px; border-radius: 22px; }
+.type-card strong { font-size: 1.3rem; }
+.category-card, .record-card { border-radius: 22px; }
+.category-card h3 { font-size: 1.28rem; text-align: center; }
+.cat-open { justify-content: center; width: 100%; min-height: var(--touch); border-radius: 999px; font-weight: 900; }
+.card-title { font-size: 1.28rem; }
+.badge { padding: 5px 14px 5px 8px; font-weight: 900; }
+/* كل زر: أيقونة شارة داخله ولمس لا يقل عن 56 */
+.btn, .source-btn, .chip, .cat-chip, .side-link, .nav-link, .back-link, .open-link, .source-none {
+  min-height: var(--touch); align-items: center; border-radius: 999px; font-weight: 900;
+}
+.source-btn, .copy-prompt-btn { font-size: 1.08rem; padding-block: 8px; }
+.fav-btn { width: var(--touch); height: var(--touch); border-radius: 50%; display: grid; place-items: center; }
+.breadcrumb a { display: inline-flex; align-items: center; gap: 8px; min-height: var(--touch); font-weight: 800; }
+.section-title { font-size: clamp(1.55rem, 4.5vw, 2.1rem); }
+@media (max-width: 560px) {
+  .steps li span:last-child { padding-inline-start: 0; margin-top: 0; }
+  .type-card { min-height: 156px; }
+}
