@@ -27,7 +27,7 @@ export function actionIcon(name, size = 34, tone = "emerald") {
 }
 export function statusIcon(group, size = 34) {
   return actionIcon(STATUS_ICONS[group] || "pending", size,
-    group === "ready" ? "emerald" : group === "rejected" ? "rejected" : group === "pending" ? "gold" : "petrol");
+    group === "ready" ? "emerald" : group === "rejected" ? "rejected" : (group === "pending" || group === "unverified") ? "gold" : "petrol");
 }
 
 /**
@@ -40,7 +40,7 @@ export function statusIcon(group, size = 34) {
 export function recordArt(rec, { large = false } = {}) {
   const color = categoryColor(rec.primary_category);
   const group = statusGroup(rec.verification_status);
-  const statusColor = { ready: "#0A6354", existing: "#07445F", pending: "#B87D12", rejected: "#B84A39" }[group];
+  const statusColor = { ready: "#0A6354", existing: "#07445F", pending: "#B87D12", unverified: "#8A6D1F", rejected: "#B84A39" }[group];
   return `<div class="card-art${large ? " card-art-large" : ""}" style="--cat:${color}" data-art-for="${esc(rec.id)}" data-art-type="${esc(rec.type)}" data-art-status="${group}">
     <img class="card-art-img" src="assets/img/categories/${esc(rec.primary_category)}.svg" alt=""
       width="640" height="400" loading="lazy" decoding="async">
@@ -78,7 +78,7 @@ export function sourceButtons(rec, { compact = false } = {}) {
   const shown = compact ? refs.slice(0, 1) : refs;
   const official = compact ? "" : (rec.official_source
     ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 32, "cream")}رابط المهارة/المصدر الرسمي</a>`
-    : `<span class="source-none">لا مصدر رسمي موثّق بعد</span>`);
+    : `<span class="source-none">لا مصدر رسمي مؤكد — فُحص 2026-12-21</span>`);
   const posts = shown.map((f, i) => {
     const who = f.author ? ` — ${esc(f.author)}` : "";
     const when = f.date ? ` · ${esc(f.date)}` : "";
@@ -101,7 +101,7 @@ export function executionPromptBlock(rec) {
       <h2>برومبت التنفيذ الكامل</h2>
       <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 32, "deep")}نسخ البرومبت</button>
     </div>
-    <p class="honest-note">انسخه لأي وكيل، واملأ المتغيرات بين القوسين. حالة التحقق وقيود السلامة مكتوبة داخل البرومبت نفسه.</p>
+    <p class="honest-note">انسخه لأي وكيل، واملأ المتغيرات بين القوسين. حالة التحقق وقيود السلامة مكتوبة داخل البرومبت نفسه.${rec.prompt_quality === "generic_flagged" ? " ⚠ هذا برومبت عام مُعلَّم: لا يكفي وحده للتنفيذ حتى تُحدَّد المدخلات ويُتحقق من المصدر." : ""}</p>
     <textarea class="execution-prompt" readonly rows="18" aria-label="برومبت تنفيذ ${esc(rec.name)}">${esc(rec.execution_prompt)}</textarea>
     <p class="copy-status" role="status" aria-live="polite"></p>
   </section>`;
@@ -112,7 +112,7 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
   const catName = categoryNames[rec.primary_category] || rec.primary_category;
   const source = rec.official_source
     ? `<span class="card-source">مصدر رسمي موثّق</span>`
-    : `<span class="card-source is-muted">مرجع فيسبوك — بلا مصدر رسمي بعد</span>`;
+    : `<span class="card-source is-muted">بلا مصدر رسمي مؤكد (فحص 2026-12-21)</span>`;
   const why = reasons.length
     ? `<p class="why"><strong>ليه ظهر؟</strong> ${reasons.map(esc).join(" · ")}</p>` : "";
   return `<article class="record-card" style="--cat:${color}">

@@ -27,6 +27,7 @@ export const STATUS_GROUPS = {
   ready:    { label: "جاهز",        className: "st-ready" },
   existing: { label: "موجود أصلًا", className: "st-existing" },
   pending:  { label: "قيد التحقق",  className: "st-pending" },
+  unverified: { label: "بلا مصدر رسمي مؤكد", className: "st-pending" },
   rejected: { label: "مرفوض",       className: "st-rejected" },
 };
 
@@ -35,14 +36,17 @@ export function statusGroup(verificationStatus) {
   if (s.startsWith("verified_official_source")) return "ready";
   if (s === "verified_already_available") return "existing";
   if (s === "rejected_after_review") return "rejected";
+  if (s.startsWith("official_source_not_found") || s.startsWith("official_source_unreachable")) return "unverified";
   return "pending"; // pending_verification / publisher_claim_unverified / verified_against_post…
 }
 
 export function statusDetail(verificationStatus) {
   const s = String(verificationStatus || "");
-  if (s.startsWith("verified_official_source")) return "موثّق من مصدر رسمي (18 ديسمبر 2026)";
+  if (s.startsWith("verified_official_source")) return `موثّق من مصدر رسمي — فُحص ${s.slice(-10)}`;
   if (s === "verified_already_available") return "موجود أصلًا في مكتبة الدكتور — موثّق";
   if (s === "rejected_after_review") return "مرفوض بعد المراجعة — لا يُعتمد";
+  if (s.startsWith("official_source_not_found")) return `فُحص ${s.slice(-10)} ولم يُعثر على مصدر رسمي مؤكد — لا يُعامل كموثّق`;
+  if (s.startsWith("official_source_unreachable")) return `تعذّر الوصول للمصدر الرسمي عند فحص ${s.slice(-10)} — لا يُعامل كموثّق`;
   if (s === "pending_verification") return "قيد التحقق — لم يُحسم بعد";
   if (s === "publisher_claim_unverified") return "ادعاء ناشر غير موثّق من مصدر رسمي بعد";
   if (s.startsWith("verified_against_post")) return "مراجَع مقابل المنشور الأصلي (28 نوفمبر 2026) — المصدر الرسمي لم يُفحص بعد";
@@ -83,7 +87,7 @@ export const ACTION_ICONS = {
   cursor:   { label: "افتح العنصر", icon: '<path d="M6 3.5 19 12l-6.5 1.2L15.5 20l-3 1.5-3-6.8L6 18Z"/>' },
   layers:   { label: "الأنواع", icon: '<path d="m12 3 9 5-9 5-9-5Z"/><path d="m3.5 13 8.5 4.7 8.5-4.7M3.5 17.5 12 22l8.5-4.5"/>' },
 };
-export const STATUS_ICONS = { ready: "check", existing: "archive", pending: "pending", rejected: "rejected" };
+export const STATUS_ICONS = { ready: "check", existing: "archive", pending: "pending", unverified: "pending", rejected: "rejected" };
 
 // أيقونة مميزة لكل نوع عنصر — تُقرأ بالرؤية قبل النص (توجيه الدكتور 2026-12-18)
 export const TYPE_ICONS = {

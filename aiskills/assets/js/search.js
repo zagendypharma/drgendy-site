@@ -104,7 +104,7 @@ export function scoreRecord(query, rec, categoryNames = {}) {
   return { score: Math.round(score * 10) / 10, reasons: reasons.slice(0, 3) };
 }
 
-const STATUS_RANK = { ready: 0, existing: 1, pending: 2, rejected: 3 };
+const STATUS_RANK = { ready: 0, existing: 1, pending: 2, unverified: 3, rejected: 4 };
 export function latestDate(rec) {
   return (rec.facebook_refs || []).map((f) => f.date || "").sort().at(-1) || "";
 }

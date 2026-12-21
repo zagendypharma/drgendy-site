@@ -63,6 +63,7 @@ function stats() {
     ready: byGroup("ready"),
     existing: byGroup("existing"),
     pending: byGroup("pending"),
+    unverified: byGroup("unverified"),
     rejected: byGroup("rejected"),
     official: records.filter((r) => r.official_source).length,
   };
@@ -154,6 +155,13 @@ function homePage() {
     <div class="stat"><strong>${s.categories}</strong><span>تصنيفًا رئيسيًا</span></div>
     <div class="stat"><strong>${s.ready + s.existing}</strong><span>جاهز أو موجود أصلًا</span></div>
     <div class="stat"><strong>${s.official}</strong><span>بمصدر رسمي موثّق</span></div>
+  </section>
+
+  <section class="honest-note" aria-label="حدود الاستخراج والتحقق">
+    <strong>حدود الاستخراج بصراحة:</strong> هذا الفهرس غير مكتمل؛ 398 مشاركة قديمة رجعت بلا نص فتعذّر تصنيفها، و81 منشورًا بلا نص في تحديث 27 نوفمبر–18 ديسمبر؛
+    الـ479 موثقة عددًا وسببًا في تقارير الاستخراج، لا كسجلات مخترعة هنا.
+    وفي فحص 21 ديسمبر 2026 خرجت كل السجلات المعلقة الـ274 من «قيد التحقق»: 95 وُثّقت من مصدر رسمي،
+    و178 لم يُعثر لها على مصدر رسمي مؤكد، وواحد تعذّر الوصول لمصدره — والموسوم «بلا مصدر رسمي مؤكد» لا يُعامل كموثّق.
   </section>
 
   ${searchForm()}
