@@ -863,3 +863,27 @@ a.category-card { text-decoration: none; color: inherit; }
   .steps .step-desc { padding-inline-start: 0; margin-top: 0; }
   .type-card { min-height: 156px; }
 }
+
+/* ============================================================
+   أيقونات وأزرار صور الإنفوجرافيك نفسها 2026-12-22
+   رمز غني ملوّن داخل شارة دائرية، وأزرار بألوان الصور وسهم خارجي
+   ============================================================ */
+.icon-badge {
+  background:
+    radial-gradient(circle at 32% 26%, rgba(255,255,255,.5), rgba(255,255,255,0) 46%),
+    linear-gradient(140deg, var(--deep-2, #065F4D), var(--emerald, #0A6354));
+}
+.icon-badge-petrol { background: radial-gradient(circle at 32% 26%, rgba(255,255,255,.45), rgba(255,255,255,0) 46%), linear-gradient(140deg, #0E5A7A, #07445F); }
+.icon-badge-gold { background: radial-gradient(circle at 32% 26%, rgba(255,255,255,.65), rgba(255,255,255,0) 48%), linear-gradient(140deg, #F6D878, #C9971C); }
+.icon-badge-cream { background: radial-gradient(circle at 32% 26%, #fff, rgba(255,255,255,0) 55%), linear-gradient(140deg, #FFFDF8, #F1E6CC); }
+.icon-badge-deep { background: radial-gradient(circle at 32% 26%, rgba(255,211,77,.35), rgba(255,255,255,0) 48%), linear-gradient(140deg, #04382E, #065F4D); }
+.icon-badge svg { filter: drop-shadow(0 2px 1.5px rgba(0,0,0,.28)); }
+.steps li .icon-badge { background: radial-gradient(circle at 32% 26%, #fff, rgba(255,255,255,0) 55%), linear-gradient(140deg, #FFFDF8, #EFE3C4); color: var(--deep-2, #065F4D); }
+.source-btn, .copy-prompt-btn {
+  border-radius: 18px; min-height: 62px; padding: 8px 14px; font-weight: 900;
+  box-shadow: 0 8px 20px rgba(4,56,46,.22), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.source-btn-post { background: linear-gradient(135deg, #0A6354, #04382E); color: #fff; border: 2px solid var(--gold-line, #D9BC7A); }
+.source-btn-official { background: linear-gradient(180deg, #fff, #FFF8E8); color: var(--deep-2, #065F4D); border: 2px solid var(--gold-line, #D9BC7A); }
+.copy-prompt-btn { background: linear-gradient(135deg, #F0C75E, #C9971C) !important; color: var(--deep, #04382E) !important; border: 2px solid var(--gold-line, #D9BC7A); }
+.btn-ext { margin-inline-start: auto; font-size: 1.05rem; font-weight: 900; opacity: .9; }

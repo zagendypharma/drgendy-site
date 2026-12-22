@@ -8,7 +8,7 @@ export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
 // شارة أيقونة موحدة بستايل الإنفوجرافيك: دائرة متدرجة، حد ذهبي، ظل ناعم،
 // رسم سميك أبيض/ذهبي، واسم عربي لقارئ الشاشة (role=img + aria-label + title).
 export function iconBadge(glyph, label, size = 44, tone = "emerald") {
-  const inner = Math.round(size * 0.64);
+  const inner = Math.round(size * 0.74);
   return `<span class="icon-badge icon-badge-${tone}" style="width:${size}px;height:${size}px" role="img" aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" width="${inner}" height="${inner}" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>${esc(label)}</title>${glyph}</svg></span>`;
 }
 export function categoryIcon(slug, size = 44, label = "") {
@@ -77,14 +77,14 @@ export function sourceButtons(rec, { compact = false } = {}) {
   const refs = (rec.facebook_refs || []).filter((f) => f && f.url);
   const shown = compact ? refs.slice(0, 1) : refs;
   const official = compact ? "" : (rec.official_source
-    ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 42, "cream")}رابط المهارة/المصدر الرسمي</a>`
+    ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 42, "cream")}رابط المهارة/المصدر الرسمي<span class="btn-ext" aria-hidden="true">↗</span></a>`
     : `<span class="source-none">${actionIcon("official", 42, "gold")}لا مصدر رسمي مؤكد</span>`);
   const posts = shown.map((f, i) => {
     const who = f.author ? ` — ${esc(f.author)}` : "";
     const when = f.date ? ` · ${esc(f.date)}` : "";
     const label = compact ? "منشور صاحب المهارة"
       : `منشور صاحب المهارة${refs.length > 1 ? ` ${i + 1}` : ""}${who}${when}`;
-    return `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 42, "cream")}${label}</a>`;
+    return `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 42, "cream")}${label}<span class="btn-ext" aria-hidden="true">↗</span></a>`;
   }).join("");
   if (!official && !posts) return "";
   return `<div class="source-actions${compact ? " source-actions-compact" : ""}">${official}${posts}</div>`;
@@ -99,7 +99,7 @@ export function executionPromptBlock(rec) {
   return `<section class="detail-block prompt-block">
     <div class="prompt-head">
       <h2>برومبت التنفيذ الكامل</h2>
-      <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 42, "deep")}نسخ البرومبت</button>
+      <button type="button" class="btn btn-primary copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 42, "cream")}نسخ البرومبت<span class="btn-ext" aria-hidden="true">↗</span></button>
     </div>
     <p class="honest-note">انسخه لأي وكيل، واملأ المتغيرات بين القوسين. حالة التحقق وقيود السلامة مكتوبة داخل البرومبت نفسه.${rec.prompt_quality === "generic_flagged" ? " ⚠ هذا برومبت عام مُعلَّم: لا يكفي وحده للتنفيذ حتى تُحدَّد المدخلات ويُتحقق من المصدر." : ""}</p>
     <textarea class="execution-prompt" readonly rows="18" aria-label="برومبت تنفيذ ${esc(rec.name)}">${esc(rec.execution_prompt)}</textarea>

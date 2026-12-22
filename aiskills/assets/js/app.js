@@ -170,9 +170,9 @@ function homePage() {
   <section class="howto" aria-labelledby="howto-h">
     <h2 id="howto-h" class="section-title">إزاي تستخدم أي عنصر؟</h2>
     <ol class="steps">
-      <li><span class="step-num">1</span>${actionIcon("search", 64)}<strong class="step-title">اختار تصنيف أو ابحث</strong><span class="step-desc">تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
-      <li><span class="step-num">2</span>${actionIcon("cursor", 64)}<strong class="step-title">افتح بطاقة العنصر</strong><span class="step-desc">اقرأ الشرح وحالة التحقق والمصدر</span></li>
-      <li><span class="step-num">3</span>${actionIcon("copy", 64)}<strong class="step-title">انسخ البرومبت التنفيذي</strong><span class="step-desc">بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
+      <li><span class="step-num">1</span>${actionIcon("search", 64, "cream")}<strong class="step-title">اختار تصنيف أو ابحث</strong><span class="step-desc">تصفّح التصنيفات أو اكتب كلمة البحث</span></li>
+      <li><span class="step-num">2</span>${actionIcon("cursor", 64, "cream")}<strong class="step-title">افتح بطاقة العنصر</strong><span class="step-desc">اقرأ الشرح وحالة التحقق والمصدر</span></li>
+      <li><span class="step-num">3</span>${actionIcon("copy", 64, "cream")}<strong class="step-title">انسخ البرومبت التنفيذي</strong><span class="step-desc">بضغطة واحدة انسخ النص الكامل الجاهز</span></li>
       <li><span class="step-num">4</span>${typeIcon("agent", 64)}<strong class="step-title">الصقه عند أي وكيل</strong><span class="step-desc">وابدأ التنفيذ فورًا</span></li>
     </ol>
   </section>
@@ -329,11 +329,11 @@ function recordPage(id) {
       · تاريخ المراجعة <span dir="ltr">${esc(rec.review_date)}</span></p>
     ${rec.verification_notes ? `<p class="verify-notes">${esc(rec.verification_notes)}</p>` : ""}
     <div class="record-actions" aria-label="إجراءات سريعة">
-      ${rec.execution_prompt ? `<button type="button" class="btn copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 42, "deep")}نسخ البرومبت</button>` : ""}
+      ${rec.execution_prompt ? `<button type="button" class="btn copy-prompt-btn" data-copy-prompt="${esc(rec.id)}">${actionIcon("copy", 42, "cream")}نسخ البرومبت<span class="btn-ext" aria-hidden="true">↗</span></button>` : ""}
       ${(rec.facebook_refs || []).filter((f) => f && f.url).slice(0, 1).map((f) =>
-        `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 42, "cream")}منشور صاحب المهارة</a>`).join("")}
+        `<a class="source-btn source-btn-post" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${actionIcon("post", 42, "cream")}منشور صاحب المهارة<span class="btn-ext" aria-hidden="true">↗</span></a>`).join("")}
       ${rec.official_source
-        ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 42, "cream")}المصدر الرسمي</a>`
+        ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 42, "cream")}المصدر الرسمي<span class="btn-ext" aria-hidden="true">↗</span></a>`
         : `<span class="source-none">${actionIcon("official", 42, "gold")}لا مصدر رسمي موثّق بعد</span>`}
     </div>
     <section class="detail-block source-block"><h2>روابط العنصر ومصدره</h2>
