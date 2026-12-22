@@ -9051,5 +9051,190 @@
   "source_origin": "doctor_requested_additions_2026-12-21",
   "merged_source_refs": [],
   "prompt_quality": "specific"
+ },
+ {
+  "id": "SDG-FLOW-0172",
+  "type": "workflow",
+  "name": "Muse Network — وكيلك ينسّق مع وكلاء من تثق بهم",
+  "description": "ميزة رسمية من Meta أُطلقت 2026-12-21: يتصل Muse الخاص بك بـ Muse الخاص بشخص تثق به (صديق فيسبوك أو متابعة متبادلة على إنستجرام، بموافقة الطرفين) فيقارن الوكيلان التقويمات وينسّقان الخطط والمواعيد والمتابعات بدل سلاسل المحادثات الطويلة، مع مساحات Spaces قابلة للمشاركة وقناة مشفرة بين الوكيلين وإمكان متابعة المحادثة لحظة بلحظة. واتساب لاحقًا بلا تاريخ معلن.",
+  "capabilities": [
+   "تنسيق مواعيد وخطط بين وكيلين بموافقة الطرفين",
+   "مقارنة توافر التقويم دون كشف سبب الانشغال",
+   "مساحات Spaces مشتركة للخطط والاهتمامات",
+   "قواعد مشاركة مختلفة لكل اتصال وإنهاء الاتصال في أي وقت"
+  ],
+  "practical_applications": [
+   "تنسيق موعد عائلي أو اجتماع دون محادثة جماعية طويلة",
+   "متابعة مهام مشتركة بين زميلين بوكيليهما"
+  ],
+  "requirements_dependencies": [
+   "تطبيق Muse عند الطرفين",
+   "صداقة فيسبوك أو متابعة متبادلة على إنستجرام"
+  ],
+  "install_or_use": "من تبويب Network في قائمة تطبيق Muse الجانبية أو بطلب إرسال دعوة من Muse نفسه؛ رابط الدعوة لمرة واحدة وينتهي افتراضيًا بعد 7 أيام.",
+  "limitations": [
+   "الإتاحة: أينما يتاح Muse رسميًا؛ نسخة واتساب معلنة بلا تاريخ.",
+   "تحذير المنشور عن استخدام التفاعلات لتحسين الذكاء الاصطناعي يخضع لإعدادات خصوصية Meta — راجعها قبل الاتصال.",
+   "لا تصل وكيليك إلا بمن تثق به فعلًا، وحدّد قواعد مشاركة ضيقة لكل اتصال."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0023",
+   "SDG-FLOW-0173"
+  ],
+  "tags": [
+   "Muse",
+   "Muse Network",
+   "Meta",
+   "تنسيق",
+   "وكلاء"
+  ],
+  "categories": [
+   "02_AI_AGENTS",
+   "12_BUSINESS_AUTOMATION",
+   "15_KNOWLEDGE_MANAGEMENT"
+  ],
+  "primary_category": "02_AI_AGENTS",
+  "official_source": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid031gYt5MX4FshnqbjAeiDHhg7wjrfLzAT1pxc2VoZmG6ZYTj2d7VU8Bjs72R4EFJG6l",
+    "date": "2026-12-21",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-22",
+  "verification_notes": "فُحص 2026-12-22: إعلان Meta الرسمي (21 ديسمبر 2026) يؤكد الميزة وطريقة الدعوة والمساحات المشتركة والقناة المشفرة وواتساب لاحقًا. المنشور بلا روابط خارجية؛ المصدر الرسمي من غرفة أخبار Meta.",
+  "review_date": "2026-12-22",
+  "source_origin": "kul_yawm_watch_2026-12-22",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — Muse Network — وكيلك ينسّق مع وكلاء من تثق بهم\nالمعرّف: SDG-FLOW-0172 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-22 — فُحص 2026-12-22\nالمصدر الرسمي: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-21 — https://www.facebook.com/ALarab.arby/posts/pfbid031gYt5MX4FshnqbjAeiDHhg7wjrfLzAT1pxc2VoZmG6ZYTj2d7VU8Bjs72R4EFJG6l\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nتفعيل Muse Network بأمان لتنسيق محدد مع شخص موثوق، بقواعد مشاركة ضيقة ومراجعة إعدادات الخصوصية أولًا.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. راجع إعدادات خصوصية Muse وMeta المتعلقة باستخدام التفاعلات لتحسين النماذج قبل أي اتصال.\n2. حدّد الشخص والهدف الواحد للتنسيق (موعد/خطة/متابعة) وما يجوز مشاركته وما لا يجوز.\n3. أرسل الدعوة من تبويب Network أو عبر Muse، وتأكد أن الطرف الآخر صديق فيسبوك أو متابعة متبادلة وأن الموافقة من الطرفين.\n4. تابع محادثة الوكيلين على صفحة الاتصال ووجّهها عند الحاجة، وأنهِ الاتصال متى انتهى الغرض.\n\n## المخرجات المطلوبة\n- اتصال واحد محدد الغرض بقواعد مشاركة مكتوبة.\n- ملخص ما نُسّق وما شُورك فعليًا.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- الإتاحة: أينما يتاح Muse رسميًا؛ نسخة واتساب معلنة بلا تاريخ.\n- تحذير المنشور عن استخدام التفاعلات لتحسين الذكاء الاصطناعي يخضع لإعدادات خصوصية Meta — راجعها قبل الاتصال.\n- لا تصل وكيليك إلا بمن تثق به فعلًا، وحدّد قواعد مشاركة ضيقة لكل اتصال.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0173",
+  "type": "workflow",
+  "name": "«عقل ثانٍ» لـ Muse — ست أدوات GitHub للذاكرة والبحث",
+  "description": "ستة مستودعات مفتوحة المصدر لتقوية ذاكرة الوكيل وبحثه: Hindsight (ذاكرة وكيل تتعلم، MIT)، obsidian-skills الرسمية من Obsidian (MIT)، ontology-anything (تحويل ملفات ووسائط إلى رسم معرفة بمصدر كل حقيقة، Apache-2.0)، grove-deep-research (مهارات بحث عميق بشجرة أسئلة، MIT)، paper-to-chinese (ترجمة أوراق arXiv من مصدر LaTeX إلى الصينية، MIT)، imozuru_digging (بحث من المصدر الأصلي لـ Muse، MIT). تُقيَّم واحدة واحدة لا دفعة واحدة.",
+  "capabilities": [
+   "Hindsight: ذاكرة طويلة تتعلم (احتفاظ/استرجاع/تأمل) عبر MCP وتكاملات",
+   "obsidian-skills: مهارات رسمية لصيغ Obsidian المفتوحة",
+   "ontology-anything: كيانات وعلاقات موثقة المصدر من ملفات ووسائط",
+   "grove-deep-research وimozuru_digging: بحث عميق من المصادر الأولية",
+   "paper-to-chinese: ترجمة LaTeX مع الحفاظ على التنسيق (للصينية أصلًا)"
+  ],
+  "practical_applications": [
+   "ذاكرة مشروع طويلة الأمد للوكيل",
+   "قاعدة معرفة قابلة للاستعلام من ملفات الدكتور",
+   "بحث موثق المصادر قبل قرارات مهمة"
+  ],
+  "requirements_dependencies": [
+   "كل أداة على حدة: Hindsight يحتاج خادمًا/حاويات ومزود نموذج (محلي أو مفتاح)، والباقي مهارات/أدوات محلية"
+  ],
+  "install_or_use": "من روابط GitHub الرسمية الستة فقط، بعد قراءة README وفحص الكود، وتجربة واحدة في بيئة معزولة قبل أي اعتماد.",
+  "limitations": [
+   "أرقام النجوم في المنشور تقريبية ومتغيرة؛ عند الفحص: Hindsight نحو 75.7 ألف، obsidian-skills نحو 59.5 ألف، ontology-anything نحو 1.7 ألف، grove نحو 136، paper-to-chinese ‏7، imozuru ‏3.",
+   "Hindsight السحابي مدفوع بالاستخدام؛ الاستضافة الذاتية تحتاج مزود نموذج — لا مفاتيح إلا عبر الإدخال الآمن وبموافقة الدكتور.",
+   "paper-to-chinese موجه للصينية؛ تكييفه للعربية مشروع منفصل لا يُفترض جاهزًا.",
+   "لا تُدخل بيانات مستشفى أو مرضى أو موظفين في أي ذاكرة خارجية."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0172",
+   "SDG-SKILL-0037"
+  ],
+  "tags": [
+   "ذاكرة وكيل",
+   "Hindsight",
+   "Obsidian",
+   "بحث عميق",
+   "رسم معرفة",
+   "MCP"
+  ],
+  "categories": [
+   "15_KNOWLEDGE_MANAGEMENT",
+   "02_AI_AGENTS",
+   "03_AI_SKILLS",
+   "11_DATA_ANALYSIS"
+  ],
+  "primary_category": "15_KNOWLEDGE_MANAGEMENT",
+  "official_source": "https://github.com/hindsightai/hindsight",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid02TWhJrmsZ4dVVBSJHu9JQf2kaM6X24G4QAd2AJdinr5Pq3g8QAKWWYGnJhh9yNHpcl",
+    "date": "2026-12-21",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-22",
+  "verification_notes": "فُحص 2026-12-22: المستودعات الستة موجودة فعلًا بروابط المنشور المثبتة وتراخيصها كما في السجل (MIT عدا ontology-anything Apache-2.0). زر المصدر الرسمي لأولها وباقي الروابط في برومبت التنفيذ.",
+  "review_date": "2026-12-22",
+  "source_origin": "kul_yawm_watch_2026-12-22",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — «عقل ثانٍ» لـ Muse — ست أدوات GitHub للذاكرة والبحث\nالمعرّف: SDG-FLOW-0173 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-22 — فُحص 2026-12-22\nالمصدر الرسمي: https://github.com/hindsightai/hindsight\n- Hindsight: https://github.com/hindsightai/hindsight\n- obsidian-skills: https://github.com/obsidianmd/obsidian-skills\n- ontology-anything: https://github.com/gogoymh/ontology-anything\n- grove-deep-research: https://github.com/foxn2000/grove-deep-research\n- paper-to-chinese: https://github.com/Lum1104/paper-to-chinese\n- imozuru_digging: https://github.com/imaminet/imozuru_digging\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-21 — https://www.facebook.com/ALarab.arby/posts/pfbid02TWhJrmsZ4dVVBSJHu9JQf2kaM6X24G4QAd2AJdinr5Pq3g8QAKWWYGnJhh9yNHpcl\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nتقييم أدوات «العقل الثاني» الست واحدة واحدة واختيار ما يناسب الدكتور فعلًا بأمان وبلا تكلفة خفية.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. اقرأ README كل مستودع وافحص ترخيصه ومتطلباته وتكلفته الحقيقية (خاصة Hindsight).\n2. رتّبها حسب حاجة الدكتور الفعلية: ذاكرة، معرفة، بحث، ترجمة أوراق.\n3. جرّب المرشحة الأولى فقط في بيئة معزولة ببيانات غير حساسة، وقِس النتيجة.\n4. بلّغ بالتوصية: اعتماد/تأجيل/رفض لكل أداة مع الدليل والتكلفة.\n\n## المخرجات المطلوبة\n- تقييم موثق للست أدوات.\n- تجربة معزولة واحدة بنتيجة مقاسة قبل أي اعتماد.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- أرقام النجوم في المنشور تقريبية ومتغيرة؛ عند الفحص: Hindsight نحو 75.7 ألف، obsidian-skills نحو 59.5 ألف، ontology-anything نحو 1.7 ألف، grove نحو 136، paper-to-chinese ‏7، imozuru ‏3.\n- Hindsight السحابي مدفوع بالاستخدام؛ الاستضافة الذاتية تحتاج مزود نموذج — لا مفاتيح إلا عبر الإدخال الآمن وبموافقة الدكتور.\n- paper-to-chinese موجه للصينية؛ تكييفه للعربية مشروع منفصل لا يُفترض جاهزًا.\n- لا تُدخل بيانات مستشفى أو مرضى أو موظفين في أي ذاكرة خارجية.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0174",
+  "type": "workflow",
+  "name": "11 موقع مرجع تصميم لذوق بصري غير نمطي (Godly وNeat Icons وShotreel وغيرها)",
+  "description": "قائمة مرجع تصميم تُعرض على الوكيل قبل بناء أي واجهة حتى لا يخرج التصميم نمطيًا: Godly وLanddding وThe Internet Designs للإلهام العام، CTA Gallery لأقسام الدعوة لاتخاذ إجراء، MotionInDesign لحركة الواجهات، Neat Icons للأيقونات (ولها MCP)، Shotreel لفيديوهات عرض قصيرة من لقطات، وModulify وWedoflow وWonderlist وقوالب Modulify للترتيب فقط. ليست كلها مجانية ولا كل أصولها مرخصة للنسخ.",
+  "capabilities": [
+   "مرجع بصري قبل تصميم أي موقع/واجهة للدكتور",
+   "أيقونات SVG متسقة عبر Neat Icons وMCP الخاص بها",
+   "فيديو عرض منتج/واجهة قصير عبر Shotreel"
+  ],
+  "practical_applications": [
+   "رفع ذوق واجهات مشاريع الدكتور قبل التنفيذ",
+   "اختيار أيقونات موحدة الهوية",
+   "عرض بصري سريع لمنتج أو موقع"
+  ],
+  "requirements_dependencies": [
+   "متصفح فقط للإلهام؛ حساب/ترخيص عند استخدام أصول مدفوعة"
+  ],
+  "install_or_use": "تصفح المواقع الرسمية الأحد عشر، واختيار مرجع واحد مناسب للغرض، ثم تكييف الترتيب والروح لا نسخ الأصول، مع فحص ترخيص كل أصل قبل استخدامه.",
+  "limitations": [
+   "ليست مجانية كلها رغم تقديم المنشور: Neat Icons كاملة بترخيص مدفوع (نحو 49 دولارًا شخصي عند الفحص) مع مجموعة مجانية محدودة، Shotreel Pro مدفوع (نحو 29 دولارًا مرة واحدة عند الفحص)، Wonderlist قوالب مدفوعة بمئات الدولارات، Wedoflow أمثلة مدفوعة جزئيًا، Modulify له خطة مجانية محدودة ومدفوعة.",
+   "Modulify وWedoflow وWonderlist للترتيب فقط بأمر الدكتور، وفحص ترخيص الأصول قبل أي استخدام.",
+   "Godly قد يحوّل إلى recent.design؛ تحقق من الوجهة الحالية قبل الاعتماد."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0173"
+  ],
+  "tags": [
+   "تصميم",
+   "Godly",
+   "Neat Icons",
+   "Shotreel",
+   "CTA Gallery",
+   "إلهام بصري"
+  ],
+  "categories": [
+   "08_IMAGE_GENERATION",
+   "14_CONTENT_CREATION",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "08_IMAGE_GENERATION",
+  "official_source": "https://godly.website",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid0wJXd9AuSJPA1kA9wyV7h7AHXXPQkBF41kCAYAeRzPfiCVNtvadauKqx93CJ2Bnncl",
+    "date": "2026-12-20",
+    "author": "صفحة كل يوم معلومة جديدة"
+   },
+   {
+    "url": "https://www.facebook.com/reel/1548208937178545",
+    "date": "2026-12-21",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-22",
+  "verification_notes": "فُحص 2026-12-22: نطاقات المواقع الأحد عشر مؤكدة من مصادرها/نتائج فحصها (godly.website، neaticons.com، shotreel.app، motionin.design، modulify.ai، wedoflow.com، landdding.com، wonderlist.design، theinternetdesigns.com، cta.gallery، modulify.ai/templates) مع تصحيح ادعاء المجانية الكاملة وبيان المدفوع منها. الريل اللاحق بخمسة مواقع مدمج هنا منعًا للتكرار.",
+  "review_date": "2026-12-22",
+  "source_origin": "kul_yawm_watch_2026-12-22",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 11 موقع مرجع تصميم لذوق بصري غير نمطي (Godly وNeat Icons وShotreel وغيرها)\nالمعرّف: SDG-FLOW-0174 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-22 — فُحص 2026-12-22\nالمصدر الرسمي: https://godly.website\n- Godly: https://godly.website\n- Neat Icons: https://neaticons.com\n- Shotreel: https://shotreel.app\n- MotionInDesign: https://motionin.design\n- Modulify: https://modulify.ai\n- قوالب Modulify: https://modulify.ai/templates\n- Wedoflow: https://wedoflow.com\n- Landdding: https://landdding.com\n- Wonderlist: https://wonderlist.design\n- The Internet Designs: https://theinternetdesigns.com\n- CTA Gallery: https://cta.gallery\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-20 — https://www.facebook.com/ALarab.arby/posts/pfbid0wJXd9AuSJPA1kA9wyV7h7AHXXPQkBF41kCAYAeRzPfiCVNtvadauKqx93CJ2Bnncl\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-21 — https://www.facebook.com/reel/1548208937178545\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nاستخدام مرجع تصميم واحد من القائمة لرفع ذوق واجهة محددة، بترتيب مستلهم لا أصول منسوخة، وبفحص ترخيص وتكلفة قبل أي استخدام.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. حدّد الواجهة والغرض، واختر موقع مرجع واحدًا مناسبًا من القائمة.\n2. استخرج مبادئ الترتيب والحركة واللون فقط، دون نسخ أصول أو نصوص أو شعارات.\n3. افحص ترخيص أي أيقونة/قالب وسعره قبل الاستخدام، واستخدم المجاني المرخص أولًا.\n4. اعرض نموذجًا أوليًا على الدكتور قبل الاعتماد النهائي.\n\n## المخرجات المطلوبة\n- مرجع مختار بمبرر وترخيص مفحوص.\n- نموذج واجهة مستلهم الترتيب لا منسوخ الأصول.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- ليست مجانية كلها رغم تقديم المنشور: Neat Icons كاملة بترخيص مدفوع (نحو 49 دولارًا شخصي عند الفحص) مع مجموعة مجانية محدودة، Shotreel Pro مدفوع (نحو 29 دولارًا مرة واحدة عند الفحص)، Wonderlist قوالب مدفوعة بمئات الدولارات، Wedoflow أمثلة مدفوعة جزئيًا، Modulify له خطة مجانية محدودة ومدفوعة.\n- Modulify وWedoflow وWonderlist للترتيب فقط بأمر الدكتور، وفحص ترخيص الأصول قبل أي استخدام.\n- Godly قد يحوّل إلى recent.design؛ تحقق من الوجهة الحالية قبل الاعتماد.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
  }
 ]

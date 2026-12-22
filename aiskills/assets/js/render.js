@@ -78,7 +78,7 @@ export function sourceButtons(rec, { compact = false } = {}) {
   const shown = compact ? refs.slice(0, 1) : refs;
   const official = compact ? "" : (rec.official_source
     ? `<a class="source-btn source-btn-official" href="${esc(rec.official_source)}" target="_blank" rel="noopener noreferrer">${actionIcon("official", 42, "cream")}رابط المهارة/المصدر الرسمي</a>`
-    : `<span class="source-none">${actionIcon("official", 42, "gold")}لا مصدر رسمي مؤكد — فُحص 2026-12-21</span>`);
+    : `<span class="source-none">${actionIcon("official", 42, "gold")}لا مصدر رسمي مؤكد</span>`);
   const posts = shown.map((f, i) => {
     const who = f.author ? ` — ${esc(f.author)}` : "";
     const when = f.date ? ` · ${esc(f.date)}` : "";
@@ -130,7 +130,7 @@ export function recordCard(rec, { categoryNames = {}, reasons = [] } = {}) {
   const catName = categoryNames[rec.primary_category] || rec.primary_category;
   const source = rec.official_source
     ? `<span class="card-source">مصدر رسمي موثّق</span>`
-    : `<span class="card-source is-muted">بلا مصدر رسمي مؤكد (فحص 2026-12-21)</span>`;
+    : `<span class="card-source is-muted">بلا مصدر رسمي مؤكد</span>`;
   const why = reasons.length
     ? `<p class="why"><strong>ليه ظهر؟</strong> ${reasons.map(esc).join(" · ")}</p>` : "";
   return `<article class="record-card" style="--cat:${color}">
