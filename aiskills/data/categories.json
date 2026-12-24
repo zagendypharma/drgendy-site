@@ -10,14 +10,14 @@
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 66,
-  "primary_record_count": 36
+  "record_count": 68,
+  "primary_record_count": 38
  },
  {
   "id": "SDG-CAT-03",
   "slug": "03_AI_SKILLS",
   "name_ar": "المهارات",
-  "record_count": 50,
+  "record_count": 52,
   "primary_record_count": 35
  },
  {
@@ -38,15 +38,15 @@
   "id": "SDG-CAT-06",
   "slug": "06_VIDEO_PRODUCTION",
   "name_ar": "إنتاج الفيديو",
-  "record_count": 79,
+  "record_count": 81,
   "primary_record_count": 41
  },
  {
   "id": "SDG-CAT-07",
   "slug": "07_MOTION_GRAPHICS",
   "name_ar": "الموشن جرافيك",
-  "record_count": 43,
-  "primary_record_count": 23
+  "record_count": 44,
+  "primary_record_count": 24
  },
  {
   "id": "SDG-CAT-08",
@@ -80,7 +80,7 @@
   "id": "SDG-CAT-12",
   "slug": "12_BUSINESS_AUTOMATION",
   "name_ar": "أتمتة الأعمال والتسويق",
-  "record_count": 31,
+  "record_count": 32,
   "primary_record_count": 7
  },
  {
@@ -101,15 +101,15 @@
   "id": "SDG-CAT-15",
   "slug": "15_KNOWLEDGE_MANAGEMENT",
   "name_ar": "إدارة المعرفة والإنتاجية",
-  "record_count": 27,
+  "record_count": 29,
   "primary_record_count": 14
  },
  {
   "id": "SDG-CAT-16",
   "slug": "16_SECURITY_AND_PRIVACY",
   "name_ar": "الأمن والخصوصية",
-  "record_count": 13,
-  "primary_record_count": 7
+  "record_count": 14,
+  "primary_record_count": 8
  },
  {
   "id": "SDG-CAT-17",
@@ -122,8 +122,8 @@
   "id": "SDG-CAT-18",
   "slug": "18_WORKFLOWS_AND_TUTORIALS",
   "name_ar": "سير العمل والدروس",
-  "record_count": 108,
-  "primary_record_count": 7
+  "record_count": 109,
+  "primary_record_count": 8
  },
  {
   "id": "SDG-CAT-19",
