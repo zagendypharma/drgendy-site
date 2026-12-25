@@ -3,21 +3,21 @@
   "id": "SDG-CAT-01",
   "slug": "01_AI_LEARNING",
   "name_ar": "تعلّم الذكاء الاصطناعي",
-  "record_count": 112,
-  "primary_record_count": 98
+  "record_count": 113,
+  "primary_record_count": 99
  },
  {
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 68,
-  "primary_record_count": 38
+  "record_count": 69,
+  "primary_record_count": 39
  },
  {
   "id": "SDG-CAT-03",
   "slug": "03_AI_SKILLS",
   "name_ar": "المهارات",
-  "record_count": 52,
+  "record_count": 54,
   "primary_record_count": 35
  },
  {
@@ -38,8 +38,8 @@
   "id": "SDG-CAT-06",
   "slug": "06_VIDEO_PRODUCTION",
   "name_ar": "إنتاج الفيديو",
-  "record_count": 81,
-  "primary_record_count": 41
+  "record_count": 82,
+  "primary_record_count": 42
  },
  {
   "id": "SDG-CAT-07",
@@ -52,7 +52,7 @@
   "id": "SDG-CAT-08",
   "slug": "08_IMAGE_GENERATION",
   "name_ar": "توليد الصور والتصميم",
-  "record_count": 19,
+  "record_count": 20,
   "primary_record_count": 13
  },
  {
@@ -66,14 +66,14 @@
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 33,
-  "primary_record_count": 12
+  "record_count": 35,
+  "primary_record_count": 13
  },
  {
   "id": "SDG-CAT-11",
   "slug": "11_DATA_ANALYSIS",
   "name_ar": "تحليل البيانات والبحث",
-  "record_count": 15,
+  "record_count": 16,
   "primary_record_count": 3
  },
  {
@@ -101,7 +101,7 @@
   "id": "SDG-CAT-15",
   "slug": "15_KNOWLEDGE_MANAGEMENT",
   "name_ar": "إدارة المعرفة والإنتاجية",
-  "record_count": 29,
+  "record_count": 30,
   "primary_record_count": 14
  },
  {
@@ -122,7 +122,7 @@
   "id": "SDG-CAT-18",
   "slug": "18_WORKFLOWS_AND_TUTORIALS",
   "name_ar": "سير العمل والدروس",
-  "record_count": 109,
+  "record_count": 110,
   "primary_record_count": 8
  },
  {
