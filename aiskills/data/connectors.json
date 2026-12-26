@@ -560,5 +560,64 @@
   "source_origin": "fb_profile_ahmed_hamdi_kshta_scan_2026-12-18",
   "merged_source_refs": [],
   "prompt_quality": "specific"
+ },
+ {
+  "id": "SDG-CONN-0011",
+  "type": "connector",
+  "name": "Chrome DevTools MCP — موصل Google الرسمي لتحكم وكيل البرمجة في Chrome وفحص المواقع",
+  "description": "منشور يعرض Chrome DevTools MCP من فريق Chrome في Google لتمكين Muse من التحكم في متصفح Chrome وفحص المواقع وجمع البيانات. فحص 2026-12-26 أكّد المستودع الرسمي ChromeDevTools/chrome-devtools-mcp (BSD-3-Clause، نحو 64,757 نجمة): خادم MCP وCLI يمنحان وكيل البرمجة (Claude وAntigravity وCursor وCopilot) أتمتة عبر Puppeteer وفحص شبكة وكونسول وأداء ولقطات، مع 8 مهارات رسمية، ومتطلبات Node LTS وChrome حديث.",
+  "capabilities": [
+   "أتمتة متصفح موثوقة عبر Puppeteer: تنقل ونقر ونماذج ولقطات (موثق رسميًا)",
+   "فحص أداء وشبكة وكونسول DevTools الحقيقي لتشخيص أعطال المواقع",
+   "8 مهارات رسمية: تصحيح وCLI وإتاحة وكوكيز وLCP وتسريب ذاكرة وحل مشاكل"
+  ],
+  "practical_applications": [
+   "فحص أداء/أعطال مواقع الدكتور بأدوات DevTools الحقيقية",
+   "أتمتة جمع بيانات عامة من مواقع مصرح بها دون عمل يدوي"
+  ],
+  "requirements_dependencies": [
+   "Node.js LTS وChrome مستقر حديث وnpm",
+   "موافقة الدكتور قبل تركيبه على أي وكيل/حساب"
+  ],
+  "install_or_use": "ابدأ من المستودع الرسمي: ركّب خادم MCP أو الإضافة حسب الوكيل بموافقة الدكتور، عطّل إحصاءات الاستخدام وCrUX بالأعلام الرسمية إن أراد، جرّبه على موقع عام غير حساس بمتصفح معزول، واعرض النتيجة قبل أي استخدام على حسابات مسجلة.",
+  "limitations": [
+   "يحذّر التوثيق الرسمي: محتوى المتصفح مكشوف لعميل MCP ويمكنه فحص/تعديل بياناته؛ لا جلسات حساسة ولا بيانات شخصية في متصفح التجربة، ويفضل ملف معزول.",
+   "إحصاءات استخدام Google مفعلة افتراضيًا وأدوات الأداء قد ترسل روابط تتبع إلى CrUX؛ التعطيل بالأعلام الرسمية --no-usage-statistics و--no-performance-crux.",
+   "الدعم الرسمي لـGoogle Chrome وChrome for Testing فقط؛ متصفحات Chromium الأخرى غير مضمونة.",
+   "يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للتركيب المنضبط لا التلقائي."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0179",
+   "SDG-TOOL-0011"
+  ],
+  "tags": [
+   "Chrome DevTools MCP",
+   "Google",
+   "Muse",
+   "MCP",
+   "متصفح"
+  ],
+  "categories": [
+   "04_CONNECTORS",
+   "10_SOFTWARE_DEVELOPMENT",
+   "02_AI_AGENTS"
+  ],
+  "primary_category": "04_CONNECTORS",
+  "official_source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid02Se2Pr9WjLZxxJDTVw4W8sEGP7E6QkPygoQXwpnHXqAqB4oghcoeJC8RVKsQGQEyJl",
+    "date": "2026-12-26",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-26",
+  "verification_notes": "فُحص 2026-12-26: المستودع الرسمي قُرئ فعليًا (BSD-3-Clause، 64,757 نجمة، MCP وCLI، 8 مهارات، متطلبات Node LTS وChrome، تحذيرات كشف محتوى المتصفح وإحصاءات الاستخدام وCrUX).",
+  "review_date": "2026-12-26",
+  "source_origin": "kul_yawm_watch_2026-12-26",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — Chrome DevTools MCP — موصل Google الرسمي لتحكم وكيل البرمجة في Chrome وفحص المواقع\nالمعرّف: SDG-CONN-0011 | النوع: connector\nحالة التحقق الحالية: verified_official_source_2026-12-26 — فُحص 2026-12-26\nالمصدر الرسمي: https://github.com/ChromeDevTools/chrome-devtools-mcp\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-26 — https://www.facebook.com/ALarab.arby/posts/pfbid02Se2Pr9WjLZxxJDTVw4W8sEGP7E6QkPygoQXwpnHXqAqB4oghcoeJC8RVKsQGQEyJl\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nتجربة Chrome DevTools MCP معزولة على موقع عام مع تعطيل الإحصاءات وقياس الفائدة.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. ركّب من المستودع الرسمي فقط بموافقة الدكتور، مع أعلام تعطيل الإحصاءات وCrUX.\n2. جرّب فحص أداء وشبكة لموقع عام في متصفح معزول بلا جلسات حساسة.\n3. اعرض النتيجة والحدود وقارنها بمتصفح Muse الحالي قبل الاعتماد.\n\n## المخرجات المطلوبة\n- تقرير فحص موقع عام ومقارنة حدود مع البديل الحالي.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- يحذّر التوثيق الرسمي: محتوى المتصفح مكشوف لعميل MCP ويمكنه فحص/تعديل بياناته؛ لا جلسات حساسة ولا بيانات شخصية في متصفح التجربة، ويفضل ملف معزول.\n- إحصاءات استخدام Google مفعلة افتراضيًا وأدوات الأداء قد ترسل روابط تتبع إلى CrUX؛ التعطيل بالأعلام الرسمية --no-usage-statistics و--no-performance-crux.\n- الدعم الرسمي لـGoogle Chrome وChrome for Testing فقط؛ متصفحات Chromium الأخرى غير مضمونة.\n- يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للتركيب المنضبط لا التلقائي.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
  }
 ]
