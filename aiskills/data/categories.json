@@ -10,21 +10,21 @@
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 72,
+  "record_count": 73,
   "primary_record_count": 40
  },
  {
   "id": "SDG-CAT-03",
   "slug": "03_AI_SKILLS",
   "name_ar": "المهارات",
-  "record_count": 55,
-  "primary_record_count": 36
+  "record_count": 56,
+  "primary_record_count": 37
  },
  {
   "id": "SDG-CAT-04",
   "slug": "04_CONNECTORS",
   "name_ar": "الكونّكتورز",
-  "record_count": 13,
+  "record_count": 14,
   "primary_record_count": 11
  },
  {
@@ -38,21 +38,21 @@
   "id": "SDG-CAT-06",
   "slug": "06_VIDEO_PRODUCTION",
   "name_ar": "إنتاج الفيديو",
-  "record_count": 83,
-  "primary_record_count": 42
+  "record_count": 85,
+  "primary_record_count": 43
  },
  {
   "id": "SDG-CAT-07",
   "slug": "07_MOTION_GRAPHICS",
   "name_ar": "الموشن جرافيك",
-  "record_count": 44,
+  "record_count": 45,
   "primary_record_count": 24
  },
  {
   "id": "SDG-CAT-08",
   "slug": "08_IMAGE_GENERATION",
   "name_ar": "توليد الصور والتصميم",
-  "record_count": 22,
+  "record_count": 23,
   "primary_record_count": 13
  },
  {
@@ -66,7 +66,7 @@
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 39,
+  "record_count": 40,
   "primary_record_count": 13
  },
  {
@@ -122,8 +122,8 @@
   "id": "SDG-CAT-18",
   "slug": "18_WORKFLOWS_AND_TUTORIALS",
   "name_ar": "سير العمل والدروس",
-  "record_count": 111,
-  "primary_record_count": 9
+  "record_count": 114,
+  "primary_record_count": 10
  },
  {
   "id": "SDG-CAT-19",

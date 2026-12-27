@@ -9813,5 +9813,200 @@
   "merged_source_refs": [],
   "prompt_quality": "specific",
   "execution_prompt": "# برومبت تنفيذ — عارض غرفة 3D تفاعلي بـThree.js يبنيه Muse ببرومبت واحد\nالمعرّف: SDG-FLOW-0184 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-26 — فُحص 2026-12-26\nالمصدر الرسمي: https://threejs.org/docs/\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-25 — https://www.facebook.com/ALarab.arby/posts/pfbid0FippP4pWF497wsjZLCD3EDfRbMCLotZNwybjkyzqXpL4N8evrBJPn2zAvUR561d2l\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nبناء عارض غرفة 3D واحد بمقاسات حقيقية واختباره على الهاتف.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. اجمع مقاسات الغرفة والأثاث والألوان المطلوبة من الدكتور.\n2. ابنِ صفحة Three.js واحدة بالبرومبت المكيّف دون أصول خارجية مجهولة الترخيص.\n3. اختبر التدوير والخامات والهاتف واعرض النتيجة كتصور تقريبي.\n\n## المخرجات المطلوبة\n- عارض 3D تفاعلي ولقطات، مع بيان حدود الدقة.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- الناتج تصور تقريبي لا مخطط معماري ولا حساب إضاءة/خامات معتمد؛ المقاسات إن لم تُدخل بدقة فالنموذج خيالي.\n- ادعاء «في ثوانٍ وبدون خبرة» تبسيط؛ جودة الأثاث والخامات تعتمد على البرومبت والأصول والاختبار على الهاتف.\n- يخص Muse تحديدًا كسير عمل برومبت، لذلك يُوثَّق للتجربة.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0187",
+  "type": "workflow",
+  "name": "20 مهارة Muse جاهزة — قائمة مختارة بمستودعات موثقة وتحذيرات أرشفة وأمان",
+  "description": "منشور يجمع 20 مهارة/مكتبة مفتوحة لـClaude Code بمجموع نجوم يدّعي تجاوز 2.9 مليون. فحص 2026-12-27 للمستودعات العشرين فعليًا: كلها موجودة، لكن اثنين مؤرشفان (notebooklm-skill وget-shit-done)، وأربعة أُعيدت تسميتها (everything-claude-code أصبح affaan-m/ECC، وgraphify انتقل إلى Graphify-Labs، وawesome-agent-skills أصبح VoltAgent/claude-code-skills، وobsidian-skills انتقل إلى obsidianmd)، ومهارة skill-creator جزء من مستودع anthropics/skills نفسه فنجومه تُحسب مرتين في مجموع المنشور، وأرقام نجوم المنشور قديمة/مقربة في أغلبها. القائمة: Superpowers وECC وMatt Pocock Skills وAnthropic Skills وTaste Skill وUI UX Pro Max وHumanizer وAI Marketing Skills وNotebookLM Skill وLast 30 Days وGraphify وPlanning with Files وComposio Awesome Skills وVoltAgent Skills Directory وFirecrawl وAgent Browser وTrail of Bits Skills وObsidian Skills وSkill Creator وGet Shit Done.",
+  "capabilities": [
+   "منهجية تطوير وتخطيط: Superpowers وMatt Pocock وPlanning with Files وAnthropic Skills الرسمية (موثقة)",
+   "تصميم ومحتوى: Taste Skill وUI UX Pro Max وAI Marketing Skills (موثقة)",
+   "بحث ومعرفة: Graphify لرسم معرفي للكود وObsidian Skills وLast 30 Days (موثقة مع تحذيرات)",
+   "أتمتة وأمان: Firecrawl وAgent Browser وTrail of Bits Skills (موثقة مع تحذيرات استخدام)"
+  ],
+  "practical_applications": [
+   "اختيار 3-4 مهارات فقط تناسب عمل الدكتور بدل تثبيت العشرين وحرق السياق",
+   "مرجع مقارنة قبل تركيب أي مهارة على Muse أو Antigravity أو Codex"
+  ],
+  "requirements_dependencies": [
+   "وكيل برمجة يدعم Agent Skills (Claude Code أو Antigravity أو Codex)",
+   "موافقة الدكتور وفحص كود كل مهارة قبل تركيبها"
+  ],
+  "install_or_use": "لا تثبّت القائمة كلها ولا بأمر تلقائي من تعليق: اختر مهارة واحدة لغرض محدد، افحص مستودعها الرسمي وكودها وترخيصها واعتمادياتها ومفاتيحها المطلوبة، ركّبها معزولة، جرّبها على مهمة غير حساسة، واعرض النتيجة قبل الاعتماد أو إضافة غيرها.",
+  "limitations": [
+   "مؤرشفان عند الفحص فلا يُعتمد عليهما: PleasePrompto/notebooklm-skill (يعتمد أتمتة متصفح ومصادقة دائمة لحساب Google — خطر جلسة) وgsd-build/get-shit-done.",
+   "Humanizer مسجل أصلًا في SDG-PLUGIN-0006: إخفاء علامات نص AI قد يكون تضليلًا في سياقات أكاديمية/مهنية؛ تحسين الأسلوب البشري فقط لا انتحال.",
+   "Agent Browser وFirecrawl وLast 30 Days أدوات أتمتة/كشط: تُستخدم على مواقع وحسابات مصرح بها فقط، باحترام شروط المنصات وrobots.txt، وبلا تجاوز حماية بوتات أو جدران دفع أو حدود معدل؛ بعضها يحتاج مفاتيح API رسمية مدفوعة (Firecrawl/Composio).",
+   "ECC وSuperpowers أطر ضخمة بهوكات تُحمَّل تلقائيًا وسكربتات تثبيت؛ فحص الكود قبل التشغيل إلزامي، ومصادر ECC الرسمية فقط كما يحذّر مستودعه من نسخ مزيفة قد تحمل برمجيات خبيثة.",
+   "Trail of Bits Skills أدوات تدقيق أمني: على كود/أنظمة يملك الدكتور إذن فحصها فقط.",
+   "أرقام نجوم المنشور تقريبية قديمة ومجموع 2.9 مليون يحسب نجوم anthropics/skills مرتين (المهارات العامة وskill-creator)؛ النجوم ليست دليل جودة أو أمان.",
+   "بعض العناصر مسجل أصلًا منفردًا: UI UX Pro Max في SDG-SKILL-0028 وFirecrawl في SDG-CONN-0006، فهذا سجل قائمة/مقارنة لا تكرار تركيب.",
+   "يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للاختيار المنضبط."
+  ],
+  "related_ids": [
+   "SDG-SKILL-0028",
+   "SDG-PLUGIN-0006",
+   "SDG-CONN-0006",
+   "SDG-FLOW-0180"
+  ],
+  "tags": [
+   "Muse",
+   "Skills",
+   "Superpowers",
+   "ECC",
+   "Graphify",
+   "Agent Skills"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "10_SOFTWARE_DEVELOPMENT",
+   "02_AI_AGENTS",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/anthropics/skills",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid0jG8g9krQFjSqdJqAaTu49t2sqwiZuJYAoES1NrJFD854NEeF8MERTxFnrQ7pCiUEl",
+    "date": "2026-12-26",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-27",
+  "verification_notes": "فُحص 2026-12-27: المستودعات العشرون كلها موجودة فعليًا (بحث GitHub وقراءة صفحات المعاد تسميتها)؛ notebooklm-skill وget-shit-done مؤرشفان، وأربعة روابط قديمة تُحوَّل لأسماء جديدة (ECC وGraphify-Labs/graphify وVoltAgent/claude-code-skills وobsidianmd/obsidian-skills)، وskill-creator داخل anthropics/skills نفسه.",
+  "review_date": "2026-12-27",
+  "source_origin": "kul_yawm_watch_2026-12-27",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 20 مهارة Muse جاهزة — قائمة مختارة بمستودعات موثقة وتحذيرات أرشفة وأمان\nالمعرّف: SDG-FLOW-0187 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-27 — فُحص 2026-12-27\nالمصدر الرسمي: https://github.com/anthropics/skills\n- Superpowers: https://github.com/obra/superpowers\n- ECC (كان everything-claude-code): https://github.com/affaan-m/ECC\n- Matt Pocock Skills: https://github.com/mattpocock/skills\n- Taste Skill: https://github.com/Leonxlnx/taste-skill\n- UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n- Humanizer: https://github.com/blader/humanizer\n- AI Marketing Skills: https://github.com/ericosiu/ai-marketing-skills\n- NotebookLM Skill (مؤرشف): https://github.com/PleasePrompto/notebooklm-skill\n- Last 30 Days: https://github.com/mvanhorn/last30days-skill\n- Graphify: https://github.com/Graphify-Labs/graphify\n- Planning with Files: https://github.com/OthmanAdi/planning-with-files\n- Composio Awesome Skills: https://github.com/ComposioHQ/awesome-claude-skills\n- VoltAgent Skills Directory: https://github.com/VoltAgent/claude-code-skills\n- Firecrawl: https://github.com/firecrawl/firecrawl\n- Agent Browser: https://github.com/vercel-labs/agent-browser\n- Trail of Bits Skills: https://github.com/trailofbits/skills\n- Obsidian Skills: https://github.com/obsidianmd/obsidian-skills\n- Skill Creator: https://github.com/anthropics/skills/tree/main/skills/skill-creator\n- Get Shit Done (مؤرشف): https://github.com/gsd-build/get-shit-done\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-26 — https://www.facebook.com/ALarab.arby/posts/pfbid0jG8g9krQFjSqdJqAaTu49t2sqwiZuJYAoES1NrJFD854NEeF8MERTxFnrQ7pCiUEl\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nترشيح 3-4 مهارات من القائمة لعمل الدكتور وفحص كودها قبل أي تركيب.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. قارن العشرين بغرض محدد وسياق الدكتور، واستبعد المؤرشف والمكرر والمسجل أصلًا.\n2. افحص كود وترخيص واعتماديات ومفاتيح كل مرشحة في مستودعها الرسمي الحالي بعد إعادة التسمية.\n3. اعرض الترشيح والمخاطر على الدكتور وانتظر موافقته قبل تركيب أي مهارة.\n\n## المخرجات المطلوبة\n- قائمة قصيرة مرشحة بمخاطر واعتماديات، دون تركيب تلقائي.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- مؤرشفان عند الفحص فلا يُعتمد عليهما: PleasePrompto/notebooklm-skill (يعتمد أتمتة متصفح ومصادقة دائمة لحساب Google — خطر جلسة) وgsd-build/get-shit-done.\n- Humanizer مسجل أصلًا في SDG-PLUGIN-0006: إخفاء علامات نص AI قد يكون تضليلًا في سياقات أكاديمية/مهنية؛ تحسين الأسلوب البشري فقط لا انتحال.\n- Agent Browser وFirecrawl وLast 30 Days أدوات أتمتة/كشط: تُستخدم على مواقع وحسابات مصرح بها فقط، باحترام شروط المنصات وrobots.txt، وبلا تجاوز حماية بوتات أو جدران دفع أو حدود معدل؛ بعضها يحتاج مفاتيح API رسمية مدفوعة (Firecrawl/Composio).\n- ECC وSuperpowers أطر ضخمة بهوكات تُحمَّل تلقائيًا وسكربتات تثبيت؛ فحص الكود قبل التشغيل إلزامي، ومصادر ECC الرسمية فقط كما يحذّر مستودعه من نسخ مزيفة قد تحمل برمجيات خبيثة.\n- Trail of Bits Skills أدوات تدقيق أمني: على كود/أنظمة يملك الدكتور إذن فحصها فقط.\n- أرقام نجوم المنشور تقريبية قديمة ومجموع 2.9 مليون يحسب نجوم anthropics/skills مرتين (المهارات العامة وskill-creator)؛ النجوم ليست دليل جودة أو أمان.\n- بعض العناصر مسجل أصلًا منفردًا: UI UX Pro Max في SDG-SKILL-0028 وFirecrawl في SDG-CONN-0006، فهذا سجل قائمة/مقارنة لا تكرار تركيب.\n- يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للاختيار المنضبط.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0186",
+  "type": "workflow",
+  "name": "مونتاج ريلز تلقائي بـGoogle Antigravity مع HyperFrames وFFmpeg وWhisper وEdge TTS",
+  "description": "ريل يعرض سير عمل في 4 خطوات: تحميل Google Antigravity، وضع الفيديوهات الخام في مجلد، إضافة مرجع ستايل، ولصق أمر جاهز من التعليق ليقصّ ويرتّب ويضيف نصوصًا وكابشن وموسيقى عبر HyperFrames وFFmpeg وWhisper وEdge TTS. فحص 2026-12-27 أكّد الموقع الرسمي antigravity.google: خطة أفراد مجانية 0 دولار شهريًا بحصة وكيل أساسية تُجدَّد أسبوعيًا، وخطط AI Pro وUltra مدفوعة بحصص أعلى، فادعاء «100% مجانًا وبلا حدود» مبالغ فيه، والنتيجة تعتمد على جودة الخام والبرومبت والمراجعة البشرية.",
+  "capabilities": [
+   "قص وترتيب ريلز من خام + مرجع ستايل عبر وكيل Antigravity (سير عمل موصوف، يُختبر فعليًا)",
+   "كابشن عربي عبر Whisper وتعليق صوتي Edge TTS وتجميع FFmpeg/HyperFrames إلى MP4"
+  ],
+  "practical_applications": [
+   "إنتاج ريلز توعية/محتوى من خام الدكتور بأسلوب ثابت",
+   "بديل مجاني الحصة لتجربة مونتاج وكيل قبل أي اشتراك مدفوع"
+  ],
+  "requirements_dependencies": [
+   "حساب Google وAntigravity من الموقع الرسمي فقط",
+   "فيديوهات خام يملك الدكتور حقوقها ومرجع ستايل مشروع"
+  ],
+  "install_or_use": "ثبّت Antigravity من antigravity.google فقط بموافقة الدكتور، جرّب على ريل واحد غير حساس بمجلدات raw-videos وstyle-reference وexport، راجع القص والكابشن العربي والصوت والموسيقى وحقوقها يدويًا قبل أي نشر، وقارن النتيجة بمسار Muse الحالي قبل الاعتماد.",
+  "limitations": [
+   "المجاني حصة أسبوعية محدودة للأفراد حسب الموقع الرسمي، لا استخدام غير محدود؛ الحصص الأعلى في AI Pro وUltra المدفوعتين، فلا وعد «أقوى من Claude ومجانًا تمامًا» بلا قياس.",
+   "Edge TTS مسار غير رسمي لخدمة Microsoft الصوتية؛ جودته وحقوق استخدامه التجاري وحدوده غير مضمونة، وبديل الدكتور المعتمد صوته البشري أو TTS رسمي.",
+   "الموسيقى والستايل المرجعي: لا استخدام محتوى محمي أو تقليد هوية صانع آخر؛ خام وموسيقى بحقوق واضحة فقط.",
+   "رفع الخام إلى وكيل سحابي/محلي يخرج به من جهاز الدكتور حسب الإعداد؛ لا مواد مرضى/موظفين أو غير منشورة حساسة.",
+   "Antigravity وHyperFrames مسجلان أصلًا (SDG-AGENT-0023 وSDG-FLOW-0046)، فهذا سجل سير عمل ريلز لا أداة جديدة."
+  ],
+  "related_ids": [
+   "SDG-AGENT-0023",
+   "SDG-FLOW-0046",
+   "SDG-FLOW-0175"
+  ],
+  "tags": [
+   "Antigravity",
+   "HyperFrames",
+   "FFmpeg",
+   "Whisper",
+   "مونتاج ريلز",
+   "Edge TTS"
+  ],
+  "categories": [
+   "06_VIDEO_PRODUCTION",
+   "07_MOTION_GRAPHICS",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "06_VIDEO_PRODUCTION",
+  "official_source": "https://antigravity.google",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/reel/1499353084915306",
+    "date": "2026-12-26",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-27",
+  "verification_notes": "فُحص 2026-12-27: antigravity.google الرسمي قُرئ فعليًا (أفراد 0 دولار بحصة أسبوعية، AI Pro وUltra مدفوعتان)؛ برومبت التعليق يسمي HyperFrames وFFmpeg وWhisper وEdge TTS ومجلدات raw-videos/style-reference/export.",
+  "review_date": "2026-12-27",
+  "source_origin": "kul_yawm_watch_2026-12-27",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — مونتاج ريلز تلقائي بـGoogle Antigravity مع HyperFrames وFFmpeg وWhisper وEdge TTS\nالمعرّف: SDG-FLOW-0186 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-27 — فُحص 2026-12-27\nالمصدر الرسمي: https://antigravity.google\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-26 — https://www.facebook.com/reel/1499353084915306\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nتجربة ريل واحد بسير عمل Antigravity ومقارنته بمسار الدكتور الحالي قبل الاعتماد.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. جهّز خامًا واحدًا يملكه الدكتور ومرجع ستايل مشروعًا، دون مواد حساسة.\n2. نفّذ خطوات الريل الأربع في Antigravity الرسمي وصدّر MP4 واحدًا.\n3. راجع القص والكابشن العربي والصوت وحقوق الموسيقى، وقارن الوقت والجودة بالمسار الحالي.\n\n## المخرجات المطلوبة\n- ريل تجريبي واحد وتقرير مقارنة وحدود حصة/حقوق.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- المجاني حصة أسبوعية محدودة للأفراد حسب الموقع الرسمي، لا استخدام غير محدود؛ الحصص الأعلى في AI Pro وUltra المدفوعتين، فلا وعد «أقوى من Claude ومجانًا تمامًا» بلا قياس.\n- Edge TTS مسار غير رسمي لخدمة Microsoft الصوتية؛ جودته وحقوق استخدامه التجاري وحدوده غير مضمونة، وبديل الدكتور المعتمد صوته البشري أو TTS رسمي.\n- الموسيقى والستايل المرجعي: لا استخدام محتوى محمي أو تقليد هوية صانع آخر؛ خام وموسيقى بحقوق واضحة فقط.\n- رفع الخام إلى وكيل سحابي/محلي يخرج به من جهاز الدكتور حسب الإعداد؛ لا مواد مرضى/موظفين أو غير منشورة حساسة.\n- Antigravity وHyperFrames مسجلان أصلًا (SDG-AGENT-0023 وSDG-FLOW-0046)، فهذا سجل سير عمل ريلز لا أداة جديدة.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0185",
+  "type": "workflow",
+  "name": "6 إضافات MCP تحوّل Muse إلى استوديو إنتاج — موثقة الوجود متفاوتة النضج",
+  "description": "منشور يجمع 6 إضافات مجانية لـMuse: Comfy MCP للتحكم في ComfyUI، وKritaPilot للرسم على طبقات Krita، وBlender MCP للنمذجة ثلاثية الأبعاد، وRemotion Skills للموشن بالكود، وWhisper MCP للتفريغ وكابشن SRT محليًا، وVideo Editor MCP لمونتاج FFmpeg. فحص 2026-12-27 للمستودعات الستة: كلها موجودة، لكن النضج متفاوت بشدة — Blender MCP نحو 41.7 ألف نجمة وRemotion Skills نحو 10.3 ألف، بينما Comfy MCP الرسمي من Comfy-Org نحو 451 نجمة، وKritaPilot نحو 23 نجمة، وWhisper MCP وVideo Editor MCP نجمة واحدة لكل منهما وبلا وصف واضح للثاني، فادعاء «6 روابط رسمية» غير دقيق: واحد رسمي من صانع ComfyUI والباقي مجتمعي، واثنان مسجلان أصلًا (Blender في SDG-CONN-0007 وRemotion في SDG-SKILL-0022).",
+  "capabilities": [
+   "توليد صور عبر ComfyUI محليًا من الوكيل (Comfy-Org/comfy-mcp رسمي)",
+   "رسم/تحرير على طبقات Krita ونمذجة Blender وموشن Remotion بالكود (مجتمعي/موثق الوجود)",
+   "تفريغ Whisper محلي وكابشن SRT ومونتاج FFmpeg عبر MCP (نضج منخفض، يُختبر بحذر)"
+  ],
+  "practical_applications": [
+   "خط إنتاج محلي: صورة ComfyUI ثم تحرير طبقات ثم موشن/مونتاج وكابشن",
+   "اختيار إضافة واحدة لغرض محدد بدل تثبيت الست دفعة واحدة"
+  ],
+  "requirements_dependencies": [
+   "Muse أو وكيل يدعم MCP وجهاز يشغّل ComfyUI/Krita/Blender محليًا",
+   "موافقة الدكتور وفحص كود كل خادم MCP قبل ربطه"
+  ],
+  "install_or_use": "لا تنفّذ أمر التثبيت التلقائي للستة من تعليق المنشور: اختر إضافة واحدة، افحص مستودعها وكودها وترخيصها وصلاحياتها، ثبّتها معزولة بمجلد عمل غير حساس، اختبرها على ملف واحد، واعرض النتيجة قبل أي اعتماد أو إضافة ثانية.",
+  "limitations": [
+   "«رسمية» غير دقيقة: Comfy MCP وحده من منظمة Comfy-Org؛ KritaPilot وWhisper MCP وVideo Editor MCP مشاريع فردية صغيرة جدًا (23 و1 و1 نجمة عند الفحص) بلا ضمان صيانة أو أمان، وVideo Editor MCP بلا وصف مستودع.",
+   "خوادم MCP تعمل بصلاحيات الوكيل على ملفات الجهاز؛ فحص الكود قبل التشغيل إلزامي، ولا مجلدات حساسة أو بيانات مرضى/موظفين في نطاقها.",
+   "KritaPilot يعلن نماذج مجانية مدمجة وربط OpenRouter/ComfyUI؛ أي نموذج سحابي يعني خروج الصور لمزوّد خارجي ومفاتيح رسمية بيد الدكتور فقط.",
+   "التوليد المحلي يحتاج GPU/ذاكرة مناسبة لنماذج ComfyUI؛ «مجاني» لا يعني بلا تكلفة جهاز أو وقت إعداد، وتراخيص النماذج والخطوط والأصول تُفحص لكل استخدام تجاري.",
+   "يخص Muse تحديدًا كحزمة MCP، لذلك يُوثَّق للاختيار المنضبط لا التثبيت الجماعي."
+  ],
+  "related_ids": [
+   "SDG-CONN-0007",
+   "SDG-SKILL-0022",
+   "SDG-FLOW-0175",
+   "SDG-CONN-0011"
+  ],
+  "tags": [
+   "Muse",
+   "MCP",
+   "ComfyUI",
+   "Krita",
+   "Blender",
+   "Remotion",
+   "Whisper",
+   "استوديو"
+  ],
+  "categories": [
+   "04_CONNECTORS",
+   "06_VIDEO_PRODUCTION",
+   "08_IMAGE_GENERATION",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "18_WORKFLOWS_AND_TUTORIALS",
+  "official_source": "https://github.com/Comfy-Org/comfy-mcp",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid022ZSqyfbuBiBMczRMD7yHmWwNFJwBdDQFwD12RPb59UEst6cfERZP3QYnDw65uu5Xl",
+    "date": "2026-12-26",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-27",
+  "verification_notes": "فُحص 2026-12-27: المستودعات الستة موجودة فعليًا عبر بحث GitHub (Comfy-Org/comfy-mcp ‏451 نجمة، jowinjohnchemban/kritapilot ‏23، ahujasid/mcp-for-blender ‏41,710، remotion-dev/skills ‏10,346، Chain-P/whisper-mcp ‏1، chevrolet231X/video-editor-mcp ‏1 بلا وصف).",
+  "review_date": "2026-12-27",
+  "source_origin": "kul_yawm_watch_2026-12-27",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 6 إضافات MCP تحوّل Muse إلى استوديو إنتاج — موثقة الوجود متفاوتة النضج\nالمعرّف: SDG-FLOW-0185 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-27 — فُحص 2026-12-27\nالمصدر الرسمي: https://github.com/Comfy-Org/comfy-mcp\n- KritaPilot: https://github.com/jowinjohnchemban/kritapilot\n- Blender MCP: https://github.com/ahujasid/mcp-for-blender\n- Remotion Skills: https://github.com/remotion-dev/skills\n- Whisper MCP: https://github.com/Chain-P/whisper-mcp\n- Video Editor MCP: https://github.com/chevrolet231X/video-editor-mcp\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-26 — https://www.facebook.com/ALarab.arby/posts/pfbid022ZSqyfbuBiBMczRMD7yHmWwNFJwBdDQFwD12RPb59UEst6cfERZP3QYnDw65uu5Xl\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nتجربة إضافة MCP واحدة من الست على ملف غير حساس بعد فحص كودها، مع ترتيب نضج موثق.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. رتّب الستة بالنضج والغرض واختر واحدة فقط بموافقة الدكتور.\n2. افحص كودها وترخيصها وصلاحيات ملفاتها واعتمادياتها قبل أي ربط.\n3. جرّبها معزولة على ملف واحد غير حساس واعرض النتيجة والحدود.\n\n## المخرجات المطلوبة\n- تجربة واحدة موثقة وترتيب نضج، دون تثبيت جماعي.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- «رسمية» غير دقيقة: Comfy MCP وحده من منظمة Comfy-Org؛ KritaPilot وWhisper MCP وVideo Editor MCP مشاريع فردية صغيرة جدًا (23 و1 و1 نجمة عند الفحص) بلا ضمان صيانة أو أمان، وVideo Editor MCP بلا وصف مستودع.\n- خوادم MCP تعمل بصلاحيات الوكيل على ملفات الجهاز؛ فحص الكود قبل التشغيل إلزامي، ولا مجلدات حساسة أو بيانات مرضى/موظفين في نطاقها.\n- KritaPilot يعلن نماذج مجانية مدمجة وربط OpenRouter/ComfyUI؛ أي نموذج سحابي يعني خروج الصور لمزوّد خارجي ومفاتيح رسمية بيد الدكتور فقط.\n- التوليد المحلي يحتاج GPU/ذاكرة مناسبة لنماذج ComfyUI؛ «مجاني» لا يعني بلا تكلفة جهاز أو وقت إعداد، وتراخيص النماذج والخطوط والأصول تُفحص لكل استخدام تجاري.\n- يخص Muse تحديدًا كحزمة MCP، لذلك يُوثَّق للاختيار المنضبط لا التثبيت الجماعي.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
  }
 ]
