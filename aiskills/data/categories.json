@@ -10,8 +10,8 @@
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 73,
-  "primary_record_count": 40
+  "record_count": 76,
+  "primary_record_count": 41
  },
  {
   "id": "SDG-CAT-03",
@@ -66,7 +66,7 @@
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 40,
+  "record_count": 42,
   "primary_record_count": 13
  },
  {
@@ -80,7 +80,7 @@
   "id": "SDG-CAT-12",
   "slug": "12_BUSINESS_AUTOMATION",
   "name_ar": "أتمتة الأعمال والتسويق",
-  "record_count": 33,
+  "record_count": 34,
   "primary_record_count": 8
  },
  {
@@ -94,14 +94,14 @@
   "id": "SDG-CAT-14",
   "slug": "14_CONTENT_CREATION",
   "name_ar": "صناعة المحتوى",
-  "record_count": 25,
-  "primary_record_count": 4
+  "record_count": 26,
+  "primary_record_count": 5
  },
  {
   "id": "SDG-CAT-15",
   "slug": "15_KNOWLEDGE_MANAGEMENT",
   "name_ar": "إدارة المعرفة والإنتاجية",
-  "record_count": 30,
+  "record_count": 31,
   "primary_record_count": 14
  },
  {
@@ -122,8 +122,8 @@
   "id": "SDG-CAT-18",
   "slug": "18_WORKFLOWS_AND_TUTORIALS",
   "name_ar": "سير العمل والدروس",
-  "record_count": 114,
-  "primary_record_count": 10
+  "record_count": 118,
+  "primary_record_count": 12
  },
  {
   "id": "SDG-CAT-19",
