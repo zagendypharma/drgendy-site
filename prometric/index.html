@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منصة مذاكرة Prometric KSA — DrGendy.com</title>
+<meta name="description" content="منصة مذاكرة تفاعلية لامتحان الصيدلي السعودي Prometric KSA، بتسجيل دخول Google وبموافقة الطبيب.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="crescent" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20.6 15.2A9.5 9.5 0 1 1 8.8 3.4a7.6 7.6 0 1 0 11.8 11.8z"/></svg></span>
+    <div>
+      <h1>منصة مذاكرة Prometric KSA</h1>
+      <p>امتحان الصيدلي السعودي — DrGendy.com</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="themeToggle" class="btn btn-ghost" type="button">الوضع الليلي</button>
+    <button id="signOutBtn" class="btn btn-ghost hidden" type="button">تسجيل الخروج</button>
+  </div>
+</header>
+
+<div id="previewBanner" class="preview-banner hidden" role="status">
+  وضع معاينة محلي: لا يوجد إعداد Firebase حقيقي بعد، فتسجيل الدخول الحقيقي غير مفعّل. أزرار الحالات بالأسفل للتجربة فقط.
+</div>
+
+<main id="app" class="app">
+  <!-- هيكل تحميل نابض: يظهر فورًا أثناء التحقق من حالة الدخول -->
+  <section id="skeleton" class="skeleton" role="status" aria-label="جارٍ التحميل">
+    <div class="skeleton-card" aria-hidden="true">
+      <div class="skeleton-line skeleton-title"></div>
+      <div class="skeleton-line"></div>
+      <div class="skeleton-line skeleton-short"></div>
+      <div class="skeleton-btn"></div>
+    </div>
+    <p class="muted">جارٍ التحميل…</p>
+  </section>
+
+  <!-- حالة: غير مسجل -->
+  <section id="stateSignedOut" class="state-card hidden" aria-labelledby="signedOutTitle">
+    <h2 id="signedOutTitle">تسجيل الدخول مطلوب</h2>
+    <p>المحتوى خاص ولا يظهر إلا بعد تسجيل الدخول بحساب Google وموافقة الطبيب على حسابك.</p>
+    <button id="googleSignInBtn" class="btn btn-primary btn-big" type="button">تسجيل الدخول بـ Google</button>
+    <div id="previewStates" class="preview-states hidden">
+      <p class="muted">تجربة الحالات في المعاينة المحلية:</p>
+      <div class="row">
+        <button class="btn" data-preview-state="pending" type="button">بانتظار الموافقة</button>
+        <button class="btn" data-preview-state="approved" type="button">معتمد</button>
+        <button class="btn" data-preview-state="rejected" type="button">مرفوض</button>
+        <button class="btn" data-preview-state="admin" type="button">الطبيب (لوحة الموافقات)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- حالة: بانتظار الموافقة -->
+  <section id="statePending" class="state-card hidden" aria-labelledby="pendingTitle">
+    <h2 id="pendingTitle">طلبك بانتظار موافقة الطبيب</h2>
+    <p>تم تسجيل دخولك، وطلب الوصول وصل. لن يظهر المحتوى إلا بعد اعتماد حسابك.</p>
+    <p class="muted" id="pendingEmail"></p>
+    <button class="btn" data-back-to-signin type="button">رجوع</button>
+  </section>
+
+  <!-- حالة: مرفوض -->
+  <section id="stateRejected" class="state-card hidden" aria-labelledby="rejectedTitle">
+    <h2 id="rejectedTitle">لم يتم اعتماد هذا الحساب</h2>
+    <p>هذا الحساب غير معتمد لعرض المحتوى. إن كان هذا خطأ، تواصل مع الطبيب من قناته الرسمية.</p>
+    <button class="btn" data-back-to-signin type="button">رجوع</button>
+  </section>
+
+  <!-- المحتوى: للمعتمد فقط -->
+  <section id="stateApproved" class="hidden">
+    <div class="layout">
+      <aside id="indexPanel" class="sidebar" aria-label="فهرس المحاضرات">
+        <div class="sheet-handle" id="sheetHandle" aria-hidden="true"><span></span></div>
+        <div class="sheet-head">
+          <strong>فهرس المحاور</strong>
+          <button id="sheetCloseBtn" class="btn sheet-close" type="button" aria-label="إغلاق الفهرس">إغلاق</button>
+        </div>
+        <label class="search-label" for="searchInput">بحث في المحاور</label>
+        <input id="searchInput" class="search" type="search" placeholder="اكتب اسم محور أو كلمة… أو «بخط اليد»" autocomplete="off">
+        <button id="handwrittenToggle" class="btn handwritten-toggle" type="button" aria-pressed="false">إبراز ملاحظات خط اليد فقط</button>
+        <nav id="sideNav" class="side-nav"></nav>
+        <div class="progress-box">
+          <h3>تقدم الأسئلة</h3>
+          <p id="progressText">لا أسئلة مجابة بعد.</p>
+        </div>
+      </aside>
+      <div class="content">
+        <div id="adminPanel" class="admin-panel hidden" aria-labelledby="adminTitle">
+          <h2 id="adminTitle">لوحة موافقات الطبيب</h2>
+          <p class="muted">تظهر لحساب المالك فقط بعد الربط الحقيقي. في المعاينة المحلية البيانات هيكلية فارغة.</p>
+          <h3>طلبات بانتظار الموافقة</h3>
+          <div id="pendingRequests" class="admin-list"></div>
+          <h3>الحسابات المعتمدة</h3>
+          <div id="approvedList" class="admin-list"></div>
+        </div>
+        <div id="sectionsRoot"></div>
+      </div>
+    </div>
+  </section>
+
+  <p id="appError" class="error hidden" role="alert"></p>
+</main>
+
+<!-- لوحة سفلية على الموبايل: خلفية معتمة وزر فتح الفهرس -->
+<div id="sheetBackdrop" class="sheet-backdrop hidden" aria-hidden="true"></div>
+<button id="indexFab" class="btn btn-primary index-fab hidden" type="button"
+  aria-expanded="false" aria-controls="indexPanel">فهرس المحاور</button>
+
+<footer class="footer">
+  <p>DrGendy.com — محتوى مذاكرة خاص، لا يُعرض إلا للمعتمدين.</p>
+</footer>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
