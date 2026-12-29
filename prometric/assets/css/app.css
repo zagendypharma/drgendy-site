@@ -416,3 +416,41 @@ body.content-protected #stateApproved textarea{
   justify-content:center;background:var(--paper);color:var(--ink);
   font-size:20px;font-weight:700;text-align:center;padding:24px;
 }
+
+/* ستايل 5 المعتمد من الطبيب 2026-12-29: Neo-brutalist pop
+   خطوط سوداء عريضة، كتل ألوان صريحة مشبعة، ظلال صلبة مزاحة. */
+:root{
+  --paper:#fff3d6; --paper-2:#ffe9a8; --mint:#b8f1dd; --mint-2:#7fe7c4;
+  --emerald:#00a86b; --emerald-deep:#007a4d; --emerald-ink:#063d2a;
+  --teal:#00b8c4; --gold:#ffb800; --gold-bright:#ffcf00; --gold-soft:#fff0b3;
+  --ink:#111111; --muted:#333333; --card:#ffffff; --line:#111111;
+  --danger:#e63946; --danger-bg:#ffd6da; --danger-ink:#7f1d1d;
+  --ok-bg:#b8f1dd; --crescent:#e63946;
+  --glass-top:#111111; --glass-side:#ffffff;
+  --wash-a:rgba(0,184,196,.20); --wash-b:rgba(255,207,0,.25);
+  --radius-card:16px; --radius-inner:12px; --radius-control:10px;
+  --lift-1:5px 5px 0 #111111;
+  --lift-2:8px 8px 0 #111111;
+  --lift-press:1px 1px 0 #111111;
+  --edge-primary:6px 6px 0 #111111;
+  --edge-primary-press:1px 1px 0 #111111;
+  --shadow-top:0 5px 0 #111111;
+}
+html[data-theme="dark"]{
+  --paper:#101418; --paper-2:#171d24; --mint:#0d3b2e; --mint-2:#12503e;
+  --emerald:#00c853; --emerald-deep:#00a86b; --emerald-ink:#b8f1dd;
+  --teal:#00e5ff; --gold:#ffcf00; --gold-bright:#ffe600; --gold-soft:#3a3208;
+  --ink:#ffffff; --muted:#e8e8e8; --card:#1b222b; --line:#ffffff;
+  --lift-1:5px 5px 0 #000000; --lift-2:8px 8px 0 #000000;
+  --lift-press:1px 1px 0 #000000; --edge-primary:6px 6px 0 #000000;
+  --edge-primary-press:1px 1px 0 #000000; --shadow-top:0 5px 0 #000000;
+  --glass-top:#000000; --glass-side:#1b222b;
+}
+.btn{border:3px solid var(--line);font-weight:900}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--line)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--line)}
+.btn-primary{background:var(--gold-bright);color:#111111;border-color:#111111}
+.btn-primary:hover{background:var(--teal)}
+.section-card,.auth-card,.admin-card{border:3px solid var(--line)}
+.search{border:3px solid var(--line)}
+.side-nav a{border:2.5px solid var(--line)}
