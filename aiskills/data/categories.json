@@ -10,15 +10,15 @@
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 76,
+  "record_count": 77,
   "primary_record_count": 41
  },
  {
   "id": "SDG-CAT-03",
   "slug": "03_AI_SKILLS",
   "name_ar": "المهارات",
-  "record_count": 56,
-  "primary_record_count": 37
+  "record_count": 58,
+  "primary_record_count": 38
  },
  {
   "id": "SDG-CAT-04",
@@ -38,15 +38,15 @@
   "id": "SDG-CAT-06",
   "slug": "06_VIDEO_PRODUCTION",
   "name_ar": "إنتاج الفيديو",
-  "record_count": 85,
-  "primary_record_count": 43
+  "record_count": 87,
+  "primary_record_count": 44
  },
  {
   "id": "SDG-CAT-07",
   "slug": "07_MOTION_GRAPHICS",
   "name_ar": "الموشن جرافيك",
-  "record_count": 45,
-  "primary_record_count": 24
+  "record_count": 46,
+  "primary_record_count": 25
  },
  {
   "id": "SDG-CAT-08",
@@ -94,7 +94,7 @@
   "id": "SDG-CAT-14",
   "slug": "14_CONTENT_CREATION",
   "name_ar": "صناعة المحتوى",
-  "record_count": 26,
+  "record_count": 27,
   "primary_record_count": 5
  },
  {
@@ -122,7 +122,7 @@
   "id": "SDG-CAT-18",
   "slug": "18_WORKFLOWS_AND_TUTORIALS",
   "name_ar": "سير العمل والدروس",
-  "record_count": 118,
+  "record_count": 120,
   "primary_record_count": 12
  },
  {
