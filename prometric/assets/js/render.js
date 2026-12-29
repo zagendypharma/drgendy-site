@@ -1,4 +1,4 @@
-// مسؤولية واحدة: رسم المحاور والعناوين الفرعية والأسئلة في الصفحة.
+// مسؤولية واحدة: رسم المحاضرات والعناوين الفرعية والأسئلة في الصفحة.
 import { gradeAnswer, progressSummary } from "./mcq.js";
 import { loadProgress, saveProgress } from "./storage.js";
 import { haptic } from "./haptics.js";
@@ -66,12 +66,12 @@ function renderSubsection(sub) {
 
   return `<article class="subsection">
     <h3>${esc(sub.title)}</h3>
-    ${slot("نص المحاضرة (OCR)", ocr)}
+    ${slot("الفيديو", videos)}
+    ${slot("الشرح (نص المحاضرة OCR)", ocr)}
     ${slot("ملاحظات الطبيب", notes,
       hasHandwritten ? "slot-handwritten" : "slot-notes",
       hasHandwritten || !normalizeNotes(sub).length ? HANDWRITTEN_BADGE : "")}
     ${slot("الريكوردات", audio)}
-    ${slot("الفيديوهات", videos)}
     ${slot("أسئلة متكررة تفاعلية", questions)}
   </article>`;
 }
@@ -103,20 +103,23 @@ function renderQuestion(q) {
 export function renderSections(root, navRoot, sections, filter = "") {
   const q = filter.trim().toLowerCase();
   const wantsHandwritten = q.includes("بخط اليد") || q.includes("handwritten");
+  const nn = (s) => String(s.seq ?? s.priority).padStart(2, "0");
   const visible = sections.filter((s) =>
     !q || s.titleAr.toLowerCase().includes(q) || s.titleEn.toLowerCase().includes(q)
+    || (s.code || "").toLowerCase().includes(q) || nn(s) === q
+    || (s.nonPharma && (q.includes("nonpharma") || q.includes("غير دوائي")))
     || (wantsHandwritten && (s.subsections || []).some((sub) =>
       normalizeNotes(sub).some((n) => n.handwritten))));
   navRoot.innerHTML = visible.map((s) =>
-    `<a href="#section-${esc(s.id)}">${s.priority}. ${esc(s.titleAr)}</a>`).join("")
+    `<a href="#section-${esc(s.id)}">${nn(s)} | ${esc(s.titleAr)}</a>`).join("")
     || `<p class="muted">لا نتائج مطابقة للبحث.</p>`;
   root.innerHTML = visible.map((s) => `
-    <article class="section-card" id="section-${esc(s.id)}" data-priority="${s.priority}">
+    <article class="section-card" id="section-${esc(s.id)}" data-seq="${s.seq ?? s.priority}" data-priority="${s.priority}">
       <div class="section-head">
-        <span class="priority">الأولوية ${s.priority}</span>
+        <span class="priority">المحاضرة ${nn(s)}</span>
         <div class="titles">
           <h2>${esc(s.titleAr)}</h2>
-          <p class="section-en">${esc(s.titleEn)}</p>
+          <p class="section-en">${esc(s.code || s.titleEn)}${s.nonPharma ? " — Non-pharma" : ""}</p>
         </div>
       </div>
       ${(s.subsections || []).map(renderSubsection).join("")}
@@ -138,7 +141,7 @@ function updateProgressText(sections, progress = loadProgress()) {
     : `أجبت عن ${sum.answered} من ${sum.totalQuestions} — الصحيح ${sum.correct} — للمراجعة ${sum.bookmarked}.`;
 }
 
-// هيكل تحميل داخل منطقة المحتوى أثناء جلب المحاور.
+// هيكل تحميل داخل منطقة المحتوى أثناء جلب المحاضرات.
 export function renderSkeleton(root) {
   root.innerHTML = `<div class="skeleton" role="status" aria-label="جارٍ تحميل المحتوى">
     <div class="skeleton-card" aria-hidden="true">
