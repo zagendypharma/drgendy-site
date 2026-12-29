@@ -9,8 +9,9 @@ import { skeletonContent } from "./structure.js";
 export async function loadContent(fb) {
   const skeleton = skeletonContent();
   if (!fb) return skeleton; // معاينة محلية: هيكل فقط
-  const { collection, getDocs, orderBy, query } = fb.fsMod;
-  const snap = await getDocs(query(collection(fb.db, "content"), orderBy("priority")));
+  const { collection, getDocs } = fb.fsMod;
+  // بلا orderBy: مستند بلا priority كان يُستبعد من النتائج فيختفي محتواه.
+  const snap = await getDocs(collection(fb.db, "content"));
   if (snap.empty) return skeleton;
   const byId = new Map(snap.docs.map((d) => [d.id, { id: d.id, ...d.data() }]));
   return skeleton.map((lec) => {

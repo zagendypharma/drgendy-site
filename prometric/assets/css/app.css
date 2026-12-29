@@ -151,7 +151,10 @@ body{
 }
 .preview-states p{margin-top:0}
 
-.layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:var(--space-3);align-items:start}
+/* بأمر الطبيب 2026-12-29: فهرس المحاضرات على الشمال والمحتوى على اليمين (RTL) */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:var(--space-3);align-items:start}
+.layout .content{order:1}
+.layout .sidebar{order:2}
 .sidebar{
   position:sticky;top:104px;padding:var(--space-3);
   background:var(--glass-side);backdrop-filter:blur(12px) saturate(1.2);
@@ -174,8 +177,9 @@ body{
   transition:transform var(--dur-fast) var(--spring),border-color var(--dur-fast) var(--ease-out),
     background-color var(--dur-fast) var(--ease-out);
 }
-.side-nav a:hover{transform:translateX(-4px);border-color:var(--gold-bright);background:var(--mint-2)}
-.side-nav a:active{transform:translateX(-1px) scale(.99)}
+.side-nav a{direction:ltr;text-align:left}
+.side-nav a:hover{transform:translateX(4px);border-color:var(--gold-bright);background:var(--mint-2)}
+.side-nav a:active{transform:translateX(1px) scale(.99)}
 .progress-box{margin-top:var(--space-3);padding-top:var(--space-2);border-top:2px solid var(--line)}
 .progress-box h3{margin:0 0 4px;font-size:var(--text-h3);font-weight:900;color:var(--emerald-ink)}
 .progress-box p{margin:0}

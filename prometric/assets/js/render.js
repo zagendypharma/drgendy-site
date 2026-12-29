@@ -110,8 +110,9 @@ export function renderSections(root, navRoot, sections, filter = "") {
     || (s.nonPharma && (q.includes("nonpharma") || q.includes("غير دوائي")))
     || (wantsHandwritten && (s.subsections || []).some((sub) =>
       normalizeNotes(sub).some((n) => n.handwritten))));
+  // بأمر الطبيب: أسماء القائمة الجانبية بالإنجليزية كما في صورة العناوين.
   navRoot.innerHTML = visible.map((s) =>
-    `<a href="#section-${esc(s.id)}">${nn(s)} | ${esc(s.titleAr)}</a>`).join("")
+    `<a href="#section-${esc(s.id)}" dir="ltr" lang="en">${nn(s)} | ${esc(s.titleEn)}</a>`).join("")
     || `<p class="muted">لا نتائج مطابقة للبحث.</p>`;
   root.innerHTML = visible.map((s) => `
     <article class="section-card" id="section-${esc(s.id)}" data-seq="${s.seq ?? s.priority}" data-priority="${s.priority}">
