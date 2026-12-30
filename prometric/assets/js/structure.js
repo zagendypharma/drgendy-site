@@ -54,6 +54,7 @@ export function emptySubsection(index = 1) {
     doctorNotesHandwritten: true,
     notes: [], // [{ text, handwritten, sourcePage? }]
     audio: [],   // [{ title, url }] — روابط ريكوردات
+    images: [],  // [{ url, caption }] — صور توضيحية وسط الشرح
     videos: [],  // [{ title, youtubeId }] — فيديوهات YouTube غير مدرجة فقط
     questions: [] // أسئلة متكررة مستوردة فقط، بالسكيما الموثقة
   };

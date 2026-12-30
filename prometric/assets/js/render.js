@@ -44,10 +44,22 @@ function renderNotes(sub) {
     </div>`).join("");
 }
 
+function renderImages(sub) {
+  const images = (sub.images || []).filter((im) => im && im.url);
+  if (!images.length) return "";
+  return images.map((im) => `
+    <figure class="lecture-image">
+      <img src="${esc(im.url)}" alt="${esc(im.caption || sub.title || "صورة توضيحية")}"
+        loading="lazy" decoding="async">
+      ${im.caption ? `<figcaption>${esc(im.caption)}</figcaption>` : ""}
+    </figure>`).join("");
+}
+
 function renderSubsection(sub) {
-  const ocr = sub.ocrText
+  const ocr = (sub.ocrText
     ? `<div>${esc(sub.ocrText).replace(/\n/g, "<br>")}</div>`
-    : `<p class="muted">مكان نص OCR المستخرج من PDF المحاضرة — يُعبأ عند الاستيراد.</p>`;
+    : `<p class="muted">مكان نص OCR المستخرج من PDF المحاضرة — يُعبأ عند الاستيراد.</p>`)
+    + renderImages(sub);
   const notes = renderNotes(sub);
   const hasHandwritten = normalizeNotes(sub).some((n) => n.handwritten);
   const audio = (sub.audio || []).length

@@ -226,6 +226,20 @@ body{
   border:2px dashed var(--line);border-radius:var(--radius-inner);
   background:var(--paper);
 }
+/* صورة توضيحية وسط الشرح: كبيرة واضحة للموبايل، تعليق تحتها، ستايل 5 */
+.lecture-image{
+  margin:var(--space-2) 0;padding:10px;background:#fff;
+  border:3px solid #111;border-radius:14px;
+  box-shadow:6px 6px 0 #111;text-align:center;
+}
+.lecture-image img{
+  display:block;width:100%;max-width:100%;height:auto;
+  border-radius:8px;
+}
+.lecture-image figcaption{
+  margin-top:8px;font-weight:800;font-size:17px;line-height:1.7;
+  color:var(--emerald-ink);text-align:center;
+}
 /* شارة «بخط اليد»: ذهبية مائلة بقلم مرسوم، لا تشبه أي عنصر مطبوع */
 .handwritten-badge{
   display:inline-flex;align-items:center;gap:6px;vertical-align:middle;
