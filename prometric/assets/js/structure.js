@@ -7,6 +7,7 @@ const L = (seq, id, code, titleEn, titleAr, nonPharma = false) =>
   ({ seq, priority: seq, id, code, titleEn, titleAr, nonPharma });
 
 export const LECTURES = [
+  L(0, "calculations", "00-Calculations", "Calculations", "الحسابات"),
   L(1, "diabetes-1", "01-Diabetes", "Diabetes", "السكري"),
   L(2, "diabetes-questions", "02-Diabetes-Questions", "Diabetes + Questions", "السكري + أسئلة"),
   L(3, "study-design-1", "03-Study-Design", "Study Design", "تصميم الدراسات", true),
