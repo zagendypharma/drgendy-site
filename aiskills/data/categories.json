@@ -17,7 +17,7 @@
   "id": "SDG-CAT-03",
   "slug": "03_AI_SKILLS",
   "name_ar": "المهارات",
-  "record_count": 58,
+  "record_count": 60,
   "primary_record_count": 38
  },
  {
@@ -38,7 +38,7 @@
   "id": "SDG-CAT-06",
   "slug": "06_VIDEO_PRODUCTION",
   "name_ar": "إنتاج الفيديو",
-  "record_count": 87,
+  "record_count": 88,
   "primary_record_count": 44
  },
  {
@@ -52,21 +52,21 @@
   "id": "SDG-CAT-08",
   "slug": "08_IMAGE_GENERATION",
   "name_ar": "توليد الصور والتصميم",
-  "record_count": 23,
-  "primary_record_count": 13
+  "record_count": 24,
+  "primary_record_count": 14
  },
  {
   "id": "SDG-CAT-09",
   "slug": "09_AUDIO_AND_VOICE",
   "name_ar": "الصوت والتعليق الصوتي",
-  "record_count": 14,
-  "primary_record_count": 12
+  "record_count": 15,
+  "primary_record_count": 13
  },
  {
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 42,
+  "record_count": 43,
   "primary_record_count": 13
  },
  {

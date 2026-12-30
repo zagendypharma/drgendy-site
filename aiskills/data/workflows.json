@@ -10251,5 +10251,76 @@
   "merged_source_refs": [],
   "prompt_quality": "specific",
   "execution_prompt": "# برومبت تنفيذ — 30 مهارة رسمية من Anthropic وOpenAI — وقاعدة تثبيت 5–10 فقط لا 100\nالمعرّف: SDG-FLOW-0191 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-29 — فُحص 2026-12-29\nالمصدر الرسمي: https://github.com/anthropics/skills\n- كتالوج OpenAI (Codex، مهمل): https://github.com/openai/skills\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-28 — https://www.facebook.com/ALarab.arby/posts/pfbid031pRBzJFqVn3fHRR79kE2tCarNreSypU6Ym6e3SiDGWFqfegrXrLqJe9nfXYrht55l\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nمراجعة المهارات المثبّتة واختيار مرشحة Anthropic واحدة للتجربة المعزولة.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. اجرد المهارات المثبّتة حاليًا وحدّد المستخدم والمتداخل وغير المستخدم.\n2. اختر مرشحة واحدة من anthropics/skills وافحص تعليماتها وسكربتاتها وترخيصها وصلاحياتها.\n3. جرّبها معزولة على مهمة غير حساسة واعرض النتيجة والمخاطر على الدكتور قبل أي تثبيت دائم.\n\n## المخرجات المطلوبة\n- جرد مهارات وتقرير تجربة مرشحة واحدة، دون تثبيت جماعي.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- تصحيح ادعاء المنشور: نصف القائمة تقريبًا من openai/skills وهو كتالوج Codex ومُعلن Deprecated عند فحص 2026-12-29؛ تقديمها كمهارات Muse رسمية غير دقيق.\n- anthropics/skills نفسه يحذّر: المهارات للعرض والتعليم، والسلوك قد يختلف عما في Claude، وتُختبر جيدًا قبل الاعتماد على مهام حرجة.\n- بعض مهارات المستندات (pdf/docx/xlsx/pptx) مفتوحة Apache-2.0 بحسب المستودع، لكن ترخيص كل مهارة يُفحص في مجلدها، خاصة مهارات OpenAI ذات LICENSE.txt فردي.\n- مهارات مثل vercel-deploy وnetlify-deploy وlinear وnotion وfigma وslack-gif-creator تتصل بخدمات خارجية وحسابات؛ لا ربط ولا مفاتيح ولا نشر بلا موافقة الدكتور وفحص صلاحيات.\n- الإفراط في المهارات يضخّم السياق ويخلق تداخل تعليمات؛ القاعدة العملية للدكتور: مهارة واحدة مجرّبة خير من عشر مثبّتة بلا استخدام.\n- يخص Muse تحديدًا في نصفه الأنثروبي وقاعدته العامة، لذلك يُوثَّق مع التصحيح.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0192",
+  "type": "workflow",
+  "name": "10 مهارات تصميم ضد «AI Slop» لوكلاء البرمجة — روابط المنشور مصححة",
+  "description": "ريل 2026-12-29 يعرض 10 مهارات/مستودعات تصميم مجانية مفتوحة المصدر على GitHub لعلاج مظهر المواقع المولّدة بالذكاء الاصطناعي (بنفسجي مكرر وبطاقات بلاستيكية) وجعل الواجهات تبدو مصممة في وكالة، قابلة للاستخدام مع Muse ووكلاء برمجة آخرين، روابطها في التعليق المثبّت. فحص 2026-12-30 أكّد العشرة كلها موجودة رسميًا لكن بأربعة روابط خاطئة المالك في تعليق المنشور أعادت 404 (affectui وdesign-anti-slop وno-slop-ui وno-slop-design) وصُححت لأصحابها الحقيقيين أدناه؛ وثلاثة منها مسجلة أصلًا منفردة (impeccable وui-ux-pro-max وanthropics/skills) فهذا سجل قائمة/مقارنة لا تكرار تثبيت.",
+  "capabilities": [
+   "affectUI: مكونات React لواجهات الوكلاء ملفًا واحدًا لكل مكوّن عبر shadcn/MCP (موثق MIT، 75 عنصرًا مجانيًا وPro مدفوع)",
+   "design-anti-slop: أسئلة تحديد قبل التوليد وتدقيق ثلاثي الطبقات بعده، 25 نمطًا (موثق، MIT معلن في README بلا ملف LICENSE)",
+   "impeccable: أوامر توجيه ونقد وتدقيق وكاشف slop حتمي 63 قاعدة (موثق Apache-2.0، مسجل في SDG-TOOL-0042)",
+   "ui-ux-pro-max-skill: ذكاء تصميم واجهات قابل للبحث (موثق MIT، مسجل في SDG-SKILL-0028، Premium مدفوع)",
+   "taste-skill: اتجاه فني وصور مرجعية وفحص متصفح بدل صفحات عامة (موثق MIT)",
+   "no-slop-ui: قواعد ومراجعة لوحات ونماذج وجداول وأزرار مخفية (موثق MIT)",
+   "anthropics/skills: مهارات Anthropic الرسمية ومنها frontend-design (موثق، للعرض والتعليم)",
+   "no-slop-design: بحث وmoodboard حقيقي وdesign tokens قبل الكود (موثق MIT)",
+   "hallmark: خمسون ثيمًا وredesign/audit وفحص متصفح ضد علامات AI (موثق MIT)",
+   "emilkowalski/skills: حركة وتفاصيل UX من خبرة Vercel/Linear (موثق MIT)"
+  ],
+  "practical_applications": [
+   "رفع جودة واجهات مواقع الدكتور وتطبيقاته دون فقدان هويته البصرية",
+   "تدقيق صفحة قائمة ضد علامات AI Slop قبل إعادة تصميمها"
+  ],
+  "requirements_dependencies": [
+   "وكيل برمجة (Muse أو غيره) وNode حديث لأغلب التثبيتات",
+   "فحص كود وترخيص كل مهارة قبل التثبيت",
+   "موافقة الدكتور قبل تثبيت أي مهارة أو ربط MCP خارجي"
+  ],
+  "install_or_use": "لا تثبّت العشرة: اختر مرشحة واحدة لغرض محدد (تدقيق قائم أو بناء جديد)، افحص SKILL.md وسكربتاتها وترخيصها، جرّبها على نسخة مشروع غير حساسة مع الحفاظ على هوية الدكتور وRTL العربية، واعرض قبل/بعد قبل اعتمادها. روابط التعليق الأربعة الخاطئة لا تُستخدم؛ المصححة في هذا السجل فقط.",
+  "limitations": [
+   "أربعة روابط في تعليق المنشور خاطئة المالك وأعادت 404 عند فحص 2026-12-30: affectui/affectui والصحيح flohoeller/affectui، وgentleman-programming/design-anti-slop والصحيح prathameshagrawal/design-anti-slop، وstephenschoettler/no-slop-ui والصحيح LeoStehlik/no-slop-ui، وjozorkat/no-slop-design والصحيح agshinrajabov/no-slop-design.",
+   "أرقام نجوم المنشور تقريبية؛ الفحص 2026-12-30: affectUI ‏3,086 وdesign-anti-slop ‏258 وimpeccable ‏133,395 وui-ux-pro-max ‏176,146 وtaste-skill ‏135,190 وno-slop-ui ‏525 وanthropics/skills ‏213,622 وno-slop-design ‏193 وhallmark ‏73,725 وemilkowalski/skills ‏69,299. النجوم ليست دليل جودة أو أمان.",
+   "ليست كلها مجانية بالكامل: affectUI Pro مدفوع (عناصر الوكلاء الكبرى خارج المستودع) وui-ux-pro-max Premium مدفوع؛ المجاني هو الجزء المفتوح في كل مستودع، ولا شراء بلا سعر معلن وموافقة الدكتور.",
+   "design-anti-slop يعلن MIT في README بلا ملف LICENSE في الجذر عند الفحص؛ يُؤكَّد الترخيص قبل أي استخدام منشور.",
+   "بعضها يشغّل سكربتات وفحوص متصفح وهوكات تحرير (impeccable وtaste-skill وhallmark) وMCP خارجيًا (affectUI)؛ تُفحص الصلاحيات وتُجرَّب معزولة، ولا تُربط حسابات ولا تُنشر نتائج بلا موافقة.",
+   "مهارات الذوق قد تصارع هوية الدكتور المعتمدة (Cairo RTL وألوانه المشبعة و3D)؛ هويته هي الحاكمة والمهارة أداة تدقيق لا بديل عنها، وقراءة العربية على الهاتف شرط قبول.",
+   "يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للاختيار المنضبط."
+  ],
+  "related_ids": [
+   "SDG-TOOL-0042",
+   "SDG-SKILL-0028",
+   "SDG-FLOW-0191"
+  ],
+  "tags": [
+   "Muse",
+   "AI Slop",
+   "مهارات تصميم",
+   "UI/UX",
+   "واجهات"
+  ],
+  "categories": [
+   "08_IMAGE_GENERATION",
+   "03_AI_SKILLS",
+   "10_SOFTWARE_DEVELOPMENT"
+  ],
+  "primary_category": "08_IMAGE_GENERATION",
+  "official_source": "https://github.com/anthropics/skills",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/reel/2266601850952015",
+    "date": "2026-12-29",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2026-12-30",
+  "verification_notes": "فُحصت العشرة 2026-12-30: ستة بروابط المنشور مباشرة (impeccable Apache-2.0 وui-ux-pro-max MIT وtaste-skill MIT وanthropics/skills وhallmark MIT وemilkowalski/skills MIT) وأربعة أعادت 404 بخطأ مالك وصُححت بالبحث لأصحابها الحقيقيين (flohoeller/affectui MIT وprathameshagrawal/design-anti-slop وLeoStehlik/no-slop-ui MIT وagshinrajabov/no-slop-design MIT)؛ إطارات الريل بلا رابط.",
+  "review_date": "2026-12-30",
+  "source_origin": "kul_yawm_watch_2026-12-30",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 10 مهارات تصميم ضد «AI Slop» لوكلاء البرمجة — روابط المنشور مصححة\nالمعرّف: SDG-FLOW-0192 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-30 — فُحص 2026-12-30\nالمصدر الرسمي: https://github.com/anthropics/skills\n- affectUI (مصحح): https://github.com/flohoeller/affectui\n- design-anti-slop (مصحح): https://github.com/prathameshagrawal/design-anti-slop\n- impeccable: https://github.com/pbakaus/impeccable\n- ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n- taste-skill: https://github.com/Leonxlnx/taste-skill\n- no-slop-ui (مصحح): https://github.com/LeoStehlik/no-slop-ui\n- no-slop-design (مصحح): https://github.com/agshinrajabov/no-slop-design\n- hallmark: https://github.com/Nutlope/hallmark\n- emilkowalski/skills: https://github.com/emilkowalski/skills\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-29 — https://www.facebook.com/reel/2266601850952015\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nاختيار مهارة تصميم واحدة من العشرة وتجربتها معزولة على نسخة صفحة للدكتور.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. قارن العشرة بغرض واحد محدد واستبعد المسجل أصلًا والمتداخل.\n2. افحص كود وترخيص وصلاحيات المرشحة وسكربتات فحص المتصفح فيها.\n3. جرّبها على نسخة غير حساسة واعرض قبل/بعد وقراءة العربية على الهاتف قبل أي اعتماد.\n\n## المخرجات المطلوبة\n- ترشيح واحد وتقرير قبل/بعد، دون تثبيت جماعي أو نشر.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- أربعة روابط في تعليق المنشور خاطئة المالك وأعادت 404 عند فحص 2026-12-30: affectui/affectui والصحيح flohoeller/affectui، وgentleman-programming/design-anti-slop والصحيح prathameshagrawal/design-anti-slop، وstephenschoettler/no-slop-ui والصحيح LeoStehlik/no-slop-ui، وjozorkat/no-slop-design والصحيح agshinrajabov/no-slop-design.\n- أرقام نجوم المنشور تقريبية؛ الفحص 2026-12-30: affectUI ‏3,086 وdesign-anti-slop ‏258 وimpeccable ‏133,395 وui-ux-pro-max ‏176,146 وtaste-skill ‏135,190 وno-slop-ui ‏525 وanthropics/skills ‏213,622 وno-slop-design ‏193 وhallmark ‏73,725 وemilkowalski/skills ‏69,299. النجوم ليست دليل جودة أو أمان.\n- ليست كلها مجانية بالكامل: affectUI Pro مدفوع (عناصر الوكلاء الكبرى خارج المستودع) وui-ux-pro-max Premium مدفوع؛ المجاني هو الجزء المفتوح في كل مستودع، ولا شراء بلا سعر معلن وموافقة الدكتور.\n- design-anti-slop يعلن MIT في README بلا ملف LICENSE في الجذر عند الفحص؛ يُؤكَّد الترخيص قبل أي استخدام منشور.\n- بعضها يشغّل سكربتات وفحوص متصفح وهوكات تحرير (impeccable وtaste-skill وhallmark) وMCP خارجيًا (affectUI)؛ تُفحص الصلاحيات وتُجرَّب معزولة، ولا تُربط حسابات ولا تُنشر نتائج بلا موافقة.\n- مهارات الذوق قد تصارع هوية الدكتور المعتمدة (Cairo RTL وألوانه المشبعة و3D)؛ هويته هي الحاكمة والمهارة أداة تدقيق لا بديل عنها، وقراءة العربية على الهاتف شرط قبول.\n- يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للاختيار المنضبط.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
  }
 ]
