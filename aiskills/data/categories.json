@@ -10,8 +10,8 @@
   "id": "SDG-CAT-02",
   "slug": "02_AI_AGENTS",
   "name_ar": "الوكلاء",
-  "record_count": 77,
-  "primary_record_count": 41
+  "record_count": 78,
+  "primary_record_count": 42
  },
  {
   "id": "SDG-CAT-03",
@@ -66,7 +66,7 @@
   "id": "SDG-CAT-10",
   "slug": "10_SOFTWARE_DEVELOPMENT",
   "name_ar": "البرمجة وتطوير البرمجيات",
-  "record_count": 43,
+  "record_count": 44,
   "primary_record_count": 13
  },
  {
@@ -80,7 +80,7 @@
   "id": "SDG-CAT-12",
   "slug": "12_BUSINESS_AUTOMATION",
   "name_ar": "أتمتة الأعمال والتسويق",
-  "record_count": 34,
+  "record_count": 35,
   "primary_record_count": 8
  },
  {
@@ -101,21 +101,21 @@
   "id": "SDG-CAT-15",
   "slug": "15_KNOWLEDGE_MANAGEMENT",
   "name_ar": "إدارة المعرفة والإنتاجية",
-  "record_count": 31,
+  "record_count": 32,
   "primary_record_count": 14
  },
  {
   "id": "SDG-CAT-16",
   "slug": "16_SECURITY_AND_PRIVACY",
   "name_ar": "الأمن والخصوصية",
-  "record_count": 16,
-  "primary_record_count": 10
+  "record_count": 17,
+  "primary_record_count": 11
  },
  {
   "id": "SDG-CAT-17",
   "slug": "17_EMERGING_TECHNOLOGIES",
   "name_ar": "تقنيات ناشئة",
-  "record_count": 15,
+  "record_count": 16,
   "primary_record_count": 8
  },
  {
