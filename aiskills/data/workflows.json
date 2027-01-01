@@ -10322,5 +10322,132 @@
   "merged_source_refs": [],
   "prompt_quality": "specific",
   "execution_prompt": "# برومبت تنفيذ — 10 مهارات تصميم ضد «AI Slop» لوكلاء البرمجة — روابط المنشور مصححة\nالمعرّف: SDG-FLOW-0192 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2026-12-30 — فُحص 2026-12-30\nالمصدر الرسمي: https://github.com/anthropics/skills\n- affectUI (مصحح): https://github.com/flohoeller/affectui\n- design-anti-slop (مصحح): https://github.com/prathameshagrawal/design-anti-slop\n- impeccable: https://github.com/pbakaus/impeccable\n- ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n- taste-skill: https://github.com/Leonxlnx/taste-skill\n- no-slop-ui (مصحح): https://github.com/LeoStehlik/no-slop-ui\n- no-slop-design (مصحح): https://github.com/agshinrajabov/no-slop-design\n- hallmark: https://github.com/Nutlope/hallmark\n- emilkowalski/skills: https://github.com/emilkowalski/skills\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-29 — https://www.facebook.com/reel/2266601850952015\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nاختيار مهارة تصميم واحدة من العشرة وتجربتها معزولة على نسخة صفحة للدكتور.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. قارن العشرة بغرض واحد محدد واستبعد المسجل أصلًا والمتداخل.\n2. افحص كود وترخيص وصلاحيات المرشحة وسكربتات فحص المتصفح فيها.\n3. جرّبها على نسخة غير حساسة واعرض قبل/بعد وقراءة العربية على الهاتف قبل أي اعتماد.\n\n## المخرجات المطلوبة\n- ترشيح واحد وتقرير قبل/بعد، دون تثبيت جماعي أو نشر.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- أربعة روابط في تعليق المنشور خاطئة المالك وأعادت 404 عند فحص 2026-12-30: affectui/affectui والصحيح flohoeller/affectui، وgentleman-programming/design-anti-slop والصحيح prathameshagrawal/design-anti-slop، وstephenschoettler/no-slop-ui والصحيح LeoStehlik/no-slop-ui، وjozorkat/no-slop-design والصحيح agshinrajabov/no-slop-design.\n- أرقام نجوم المنشور تقريبية؛ الفحص 2026-12-30: affectUI ‏3,086 وdesign-anti-slop ‏258 وimpeccable ‏133,395 وui-ux-pro-max ‏176,146 وtaste-skill ‏135,190 وno-slop-ui ‏525 وanthropics/skills ‏213,622 وno-slop-design ‏193 وhallmark ‏73,725 وemilkowalski/skills ‏69,299. النجوم ليست دليل جودة أو أمان.\n- ليست كلها مجانية بالكامل: affectUI Pro مدفوع (عناصر الوكلاء الكبرى خارج المستودع) وui-ux-pro-max Premium مدفوع؛ المجاني هو الجزء المفتوح في كل مستودع، ولا شراء بلا سعر معلن وموافقة الدكتور.\n- design-anti-slop يعلن MIT في README بلا ملف LICENSE في الجذر عند الفحص؛ يُؤكَّد الترخيص قبل أي استخدام منشور.\n- بعضها يشغّل سكربتات وفحوص متصفح وهوكات تحرير (impeccable وtaste-skill وhallmark) وMCP خارجيًا (affectUI)؛ تُفحص الصلاحيات وتُجرَّب معزولة، ولا تُربط حسابات ولا تُنشر نتائج بلا موافقة.\n- مهارات الذوق قد تصارع هوية الدكتور المعتمدة (Cairo RTL وألوانه المشبعة و3D)؛ هويته هي الحاكمة والمهارة أداة تدقيق لا بديل عنها، وقراءة العربية على الهاتف شرط قبول.\n- يخص Muse ووكلاء البرمجة تحديدًا، لذلك يُوثَّق للاختيار المنضبط.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0193",
+  "type": "workflow",
+  "name": "62 أداة مجانية «تصلّح مشاكل Claude» — قائمة 44 رابطًا موثقة جزئيًا",
+  "description": "منشور 2026-12-31 يجمع ما يسميه 62 أداة مجانية لعلاج نسيان Claude في المحادثات الطويلة وصوته الآلي وتصاميمه العادية: ذاكرة وتوفير توكنات وصوت وفيديو وفهم كود وتوثيق وتبديل مزوّدين وتخطيط وتصميم وأمن وأنسنة نصوص وتسويق وSEO وإعلانات وسوشيال وتداول وقوائم منتقاة وأسواق مهارات وHooks وأدلة وأبحاث ووصول ويب وكشط. التعليق المثبّت يعرض 44 رابط GitHub فقط لا 62. فحص 2027-01-01 لكل رابط: 41 مستودعًا موجودًا فعلًا، و3 غير موجودة (leia-kyO/ffmpeg-skill وsafishamsi/graphify وgsd-build/gsd-pi)، واثنان مؤرشفان (gsd-build/get-shit-done وgsd-build/gsd-2)، وبين الموجودة أدوات مسجلة مرفوضة أصلًا في هذا الموقع (Browser Use وScrapling) وأخرى حساسة (اختبار اختراق وتداول وتبديل مزوّدين بمفاتيح وأنسنة لإخفاء أثر AI). القائمة فهرس للاختيار الفردي الموثق، لا حزمة تُثبَّت.",
+  "capabilities": [
+   "فهرس روابط مصنّف لمهارات/أدوات Claude Code في الذاكرة والتصميم والفيديو والتوثيق والتسويق (41 من 44 موجودة عند الفحص)",
+   "دليل Anthropic الرسمي لإضافات Claude Code ضمن القائمة (موثق رسميًا)",
+   "قوائم منتقاة وأدلة ممارسات لاختيار مهارة واحدة لغرض محدد (موثقة الوجود)"
+  ],
+  "practical_applications": [
+   "اختيار مهارة واحدة موثقة لمشكلة محددة بدل تثبيت جماعي",
+   "مقارنة بدائل الذاكرة/التصميم/التوثيق قبل اعتماد أي منها"
+  ],
+  "requirements_dependencies": [
+   "فحص كل مستودع على حدة: كود وترخيص وصلاحيات ونشاط، وموافقة الدكتور قبل أي تثبيت أو ربط مفاتيح",
+   "بيئة Claude Code أو وكيل متوافق لكل أداة بحسب توثيقها"
+  ],
+  "install_or_use": "اختر عنصرًا واحدًا لغرض مكتوب، افحص مستودعه الرسمي وترخيصه وصلاحياته وآخر نشاطه، جرّبه معزولًا على مادة غير حساسة، وقارنه بما هو موجود أصلًا لدى الدكتور قبل أي اعتماد. لا تثبّت القائمة ولا أي جزء منها دفعة واحدة، ولا تستخدم العناصر المرفوضة أو المؤرشفة أو غير الموجودة المذكورة في الحدود.",
+  "limitations": [
+   "العدد المعلن 62 لا يطابق الروابط المعروضة (44) عند الفحص؛ والادعاء «كلها مجانية» غير مضمون: بعض المشاريع قد تتطلب مفاتيح مزوّدين أو خططًا مدفوعة لميزاتها الكاملة، فيُتحقق من سعر كل عنصر قبل اعتماده.",
+   "3 روابط غير موجودة عند فحص 2027-01-01: leia-kyO/ffmpeg-skill وsafishamsi/graphify وgsd-build/gsd-pi — لا تُستبدل بروابط مخترعة ولا تُثبَّت من مرايا مجهولة.",
+   "مستودعان مؤرشفان: gsd-build/get-shit-done وgsd-build/gsd-2 — لا اعتماد جديد عليهما دون بديل نشط موثق.",
+   "Browser Use وScrapling مسجلان مرفوضين أصلًا (SDG-TOOL-0011 وSDG-TOOL-0033) لأسلوب التخفي/الكشط؛ وجودهما في القائمة لا يلغي الرفض.",
+   "عناصر حساسة تحتاج قرارًا منفصلًا: pentest-ai-agents وHackTricks (أمن هجومي — لا استخدام إلا على أنظمة مملوكة/مصرّح بها)، وclaude-trading-skills (لا تداول ولا توصيات بلا نظام الدكتور وموافقته)، وcc-switch وcc-switch-cli (تبديل مزوّدين يمس المفاتيح والإعدادات — لا مفاتيح مجمعة ولا بوابات مجهولة)، وVoicebox (استنساخ صوت — بموافقة صاحب الصوت فقط)، وأدوات Humanizer/Stop Slop (لا تُستخدم لإخفاء مصدر أو انتحال أسلوب شخص).",
+   "نجوم المستودعات ضخمة ومتفاوتة عند الفحص (من نحو 119 إلى نحو 178 ألفًا) وليست دليل جودة أو أمان؛ تُفحص الصلاحيات والكود قبل أي تشغيل، خاصة Hooks والمهارات التي تنفّذ أوامر.",
+   "يخص Claude/Claude Code تحديدًا في المنشور (لا Muse)، وبعض عناصره مكرر مع سجلات قائمة مثل HyperFrames وRemotion وAgent-Reach وUI/UX Pro Max."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0187",
+   "SDG-FLOW-0179",
+   "SDG-TOOL-0011",
+   "SDG-TOOL-0033"
+  ],
+  "tags": [
+   "Claude",
+   "Claude Code",
+   "مهارات",
+   "قائمة أدوات",
+   "ذاكرة",
+   "تصميم"
+  ],
+  "categories": [
+   "03_AI_SKILLS",
+   "02_AI_AGENTS",
+   "18_WORKFLOWS_AND_TUTORIALS"
+  ],
+  "primary_category": "03_AI_SKILLS",
+  "official_source": "https://github.com/anthropics/claude-plugins-official",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/ALarab.arby/posts/pfbid02BAuQC1k7AVLnzCFnLMX5gNzbePrycskTs91URmAHCKU6xhLycjh8W9NEHysMJRrl",
+    "date": "2026-12-31",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2027-01-01",
+  "verification_notes": "فُحص 2027-01-01: روابط التعليق المثبّت الـ44 كلها فُحصت على GitHub؛ 41 موجودة و3 غير موجودة (ffmpeg-skill وgraphify وgsd-pi) و2 مؤرشفان (get-shit-done وgsd-2)، والصورة بلا رابط. المصدر الرسمي المعروض دليل Anthropic الرسمي للإضافات داخل القائمة، وبقية الروابط في برومبت التنفيذ بحالتها.",
+  "review_date": "2027-01-01",
+  "source_origin": "kul_yawm_watch_2027-01-01",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 62 أداة مجانية «تصلّح مشاكل Claude» — قائمة 44 رابطًا موثقة جزئيًا\nالمعرّف: SDG-FLOW-0193 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2027-01-01 — فُحص 2027-01-01\nالمصدر الرسمي: https://github.com/anthropics/claude-plugins-official\n- روابط التعليق المثبّت كما فُحصت 2027-01-01 (41 موجودة): https://github.com/thedotmack/claude-mem ، https://github.com/JuliusBrussee/caveman ، https://github.com/jamiepine/voicebox ، https://github.com/heygen-com/hyperframes ، https://github.com/remotion-dev/remotion ، https://github.com/bradautomates/claude-video ، https://github.com/tirth8205/code-review-graph ، https://github.com/DeusData/codebase-memory-mcp ، https://github.com/upstash/context7 ، https://github.com/farion1231/cc-switch ، https://github.com/SaladDay/cc-switch-cli ، https://github.com/pbakaus/impeccable ، https://github.com/Leonxlnx/taste-skill ، https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ، https://github.com/mukul975/Anthropic-Cybersecurity-Skills ، https://github.com/0xSteph/pentest-ai-agents ، https://github.com/HackTricks-wiki/hacktricks ، https://github.com/blader/humanizer ، https://github.com/op7418/Humanizer-zh ، https://github.com/lynote-ai/humanize-text ، https://github.com/hardikpandya/stop-slop ، https://github.com/coreyhaines31/marketingskills ، https://github.com/AgriciDaniel/claude-seo ، https://github.com/AgriciDaniel/claude-ads ، https://github.com/charlie947/social-media-skills ، https://github.com/agiprolabs/claude-trading-skills ، https://github.com/ComposioHQ/awesome-claude-skills ، https://github.com/hesreallyhim/awesome-claude-code ، https://github.com/Chat2AnyLLM/awesome-claude-plugins ، https://github.com/ananddtyagi/cc-marketplace ، https://github.com/disler/claude-code-hooks-mastery ، https://github.com/luongnv89/claude-howto ، https://github.com/shanraisshan/claude-code-best-practice ، https://github.com/Piebald-AI/claude-code-system-prompts ، https://github.com/mvanhorn/last30days-skill ، https://github.com/Panniantong/Agent-Reach ، https://github.com/eze-is/web-access ، https://github.com/browser-use/browser-use (مرفوض أصلًا) ، https://github.com/D4Vinci/Scrapling (مرفوض أصلًا)\n- مؤرشفان عند الفحص: https://github.com/gsd-build/get-shit-done ، https://github.com/gsd-build/gsd-2\n- غير موجودة عند الفحص: https://github.com/leia-kyO/ffmpeg-skill ، https://github.com/safishamsi/graphify ، https://github.com/gsd-build/gsd-pi\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-31 — https://www.facebook.com/ALarab.arby/posts/pfbid02BAuQC1k7AVLnzCFnLMX5gNzbePrycskTs91URmAHCKU6xhLycjh8W9NEHysMJRrl\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nاختيار عنصر واحد من قائمة 62 أداة لغرض محدد بعد فحصه منفردًا، دون تثبيت جماعي.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. حدّد المشكلة المطلوب علاجها واختر مرشحًا واحدًا من الروابط الموجودة غير المؤرشفة وغير المرفوضة.\n2. افحص مستودعه الرسمي: ترخيص وصلاحيات ونشاط وسعر/مفاتيح مطلوبة، وقارنه بما لدى الدكتور أصلًا.\n3. جرّبه معزولًا على مادة غير حساسة وبلّغ بالنتيجة قبل أي اعتماد أو ربط دائم.\n\n## المخرجات المطلوبة\n- تقرير اختيار وفحص لعنصر واحد، دون تثبيت جماعي أو مفاتيح أو بيانات حساسة.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- العدد المعلن 62 لا يطابق الروابط المعروضة (44) عند الفحص؛ والادعاء «كلها مجانية» غير مضمون: بعض المشاريع قد تتطلب مفاتيح مزوّدين أو خططًا مدفوعة لميزاتها الكاملة، فيُتحقق من سعر كل عنصر قبل اعتماده.\n- 3 روابط غير موجودة عند فحص 2027-01-01: leia-kyO/ffmpeg-skill وsafishamsi/graphify وgsd-build/gsd-pi — لا تُستبدل بروابط مخترعة ولا تُثبَّت من مرايا مجهولة.\n- مستودعان مؤرشفان: gsd-build/get-shit-done وgsd-build/gsd-2 — لا اعتماد جديد عليهما دون بديل نشط موثق.\n- Browser Use وScrapling مسجلان مرفوضين أصلًا (SDG-TOOL-0011 وSDG-TOOL-0033) لأسلوب التخفي/الكشط؛ وجودهما في القائمة لا يلغي الرفض.\n- عناصر حساسة تحتاج قرارًا منفصلًا: pentest-ai-agents وHackTricks (أمن هجومي — لا استخدام إلا على أنظمة مملوكة/مصرّح بها)، وclaude-trading-skills (لا تداول ولا توصيات بلا نظام الدكتور وموافقته)، وcc-switch وcc-switch-cli (تبديل مزوّدين يمس المفاتيح والإعدادات — لا مفاتيح مجمعة ولا بوابات مجهولة)، وVoicebox (استنساخ صوت — بموافقة صاحب الصوت فقط)، وأدوات Humanizer/Stop Slop (لا تُستخدم لإخفاء مصدر أو انتحال أسلوب شخص).\n- نجوم المستودعات ضخمة ومتفاوتة عند الفحص (من نحو 119 إلى نحو 178 ألفًا) وليست دليل جودة أو أمان؛ تُفحص الصلاحيات والكود قبل أي تشغيل، خاصة Hooks والمهارات التي تنفّذ أوامر.\n- يخص Claude/Claude Code تحديدًا في المنشور (لا Muse)، وبعض عناصره مكرر مع سجلات قائمة مثل HyperFrames وRemotion وAgent-Reach وUI/UX Pro Max.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
+ },
+ {
+  "id": "SDG-FLOW-0194",
+  "type": "workflow",
+  "name": "9 مكتبات UI/Motion مفتوحة لواجهات React مع Claude بدل «خلّي الواجهة أفخم»",
+  "description": "ريل 2026-12-31 ينتقد برومبتات التصميم الغامضة ويعرض 9 مكتبات UI/حركة مفتوحة المصدر لواجهات React: Affect UI وNumberFlow للأرقام المتدحرجة وMagic UI للتفاعلات الدقيقة وLiquid Glass React لزجاج Apple المصنفر وdnd kit للسحب والإفلات وBézier Easing لمنحنيات حركة مخصصة وMotion لحركات spring/layout وReact Bits لنصوص وخلفيات متحركة وAnimate UI لأزرار وحالات تحميل، مع برومبت جاهز في التعليق المثبّت ليحلّل Claude المشروع ويختار المناسب بدل تثبيت الكل. فحص 2027-01-01 أكّد المستودعات التسعة كلها موجودة ونشطة غير مؤرشفة، ومجموع نجومها نحو 163.9 ألفًا قريب من ادعاء 162 ألفًا فأكثر، مع ملاحظة أن وصف Affect UI الرسمي «واجهة لوكلاء AI ومكونات React لما يفعله الوكلاء» لا «أكثر من 300 مكوّن» كما في المنشور.",
+  "capabilities": [
+   "حركات وتفاعلات React جاهزة: Motion وMagic UI وReact Bits وAnimate UI (موثقة الوجود)",
+   "أرقام متدحرجة NumberFlow وسحب وإفلات dnd kit ومنحنيات Bézier Easing (موثقة الوجود)",
+   "تأثير زجاج مصنفر Liquid Glass React ومكونات Affect UI لواجهات الوكلاء (موثقة الوجود)"
+  ],
+  "practical_applications": [
+   "رفع جودة واجهات React/مواقع الدكتور بحركات مدروسة بدل زخرفة عشوائية",
+   "اختيار مكتبة واحدة أو اثنتين لكل مشروع بحسب الحاجة والأداء"
+  ],
+  "requirements_dependencies": [
+   "مشروع React قائم وفحص ترخيص كل مكتبة ووزنها قبل الإضافة",
+   "اختبار أداء ووصولية (تقليل الحركة) على الهاتف قبل الاعتماد"
+  ],
+  "install_or_use": "حلّل المشروع القائم أولًا (إطار العمل والمكونات والأداء)، اختر مكتبة واحدة أو اثنتين فقط لغرض مكتوب، تحقق من ترخيصها ونشاطها، أضفها في فرع/نسخة تجريبية، وقِس الأداء والوصولية على الهاتف قبل الدمج. لا تثبّت التسع دفعة واحدة.",
+  "limitations": [
+   "النجوم مجمعة عبر 9 مشاريع مختلفة (نحو 163.9 ألفًا عند الفحص) وليست مقياس جودة لمكتبة واحدة؛ أكبرها React Bits نحو 56 ألفًا وMotion نحو 38 ألفًا وأصغرها Bézier Easing نحو 1.9 ألف.",
+   "وصف Affect UI في المنشور (أكثر من 300 مكوّن) غير مطابق لوصف مستودعها الرسمي عند الفحص؛ يُتحقق من وثائقها قبل أي اعتماد، وهي مسجلة أصلًا ضمن قائمة SDG-FLOW-0192.",
+   "كل مكتبة حركة تضيف وزنًا واعتماديات؛ الإفراط في الحركات يضر الأداء والوصولية، فيلزم احترام prefers-reduced-motion واختبار هاتف فعلي.",
+   "«مجانية مفتوحة المصدر» لا تعني غياب شروط: يُفحص ترخيص كل مكتبة (بعضها MIT وبعضها بشروط نسخ/توزيع للمكونات) قبل الاستخدام التجاري أو النشر.",
+   "يخص Claude في المنشور كأداة بناء الواجهات (لا Muse)، والمكتبات نفسها عامة لأي مطوّر React."
+  ],
+  "related_ids": [
+   "SDG-FLOW-0192",
+   "SDG-FLOW-0174",
+   "SDG-SKILL-0022"
+  ],
+  "tags": [
+   "React",
+   "UI",
+   "Motion",
+   "Claude",
+   "تصميم واجهات",
+   "مكتبات مفتوحة"
+  ],
+  "categories": [
+   "07_MOTION_GRAPHICS",
+   "10_SOFTWARE_DEVELOPMENT",
+   "14_CONTENT_CREATION"
+  ],
+  "primary_category": "07_MOTION_GRAPHICS",
+  "official_source": "https://github.com/motiondivision/motion",
+  "facebook_refs": [
+   {
+    "url": "https://www.facebook.com/reel/1171243418868345",
+    "date": "2026-12-31",
+    "author": "صفحة كل يوم معلومة جديدة"
+   }
+  ],
+  "privacy_flag": "public_page_reference; summary_only_no_raw_text",
+  "verification_status": "verified_official_source_2027-01-01",
+  "verification_notes": "فُحص 2027-01-01: روابط التعليق المثبّت التسعة كلها موجودة على GitHub وغير مؤرشفة (affectui نحو 3.2 ألف نجمة، number-flow 8.3، magicui 25، liquid-glass-react 7.3، dnd-kit 18.3، bezier-easing 1.9، motion 38، react-bits 56.1، animate-ui 5.8 ألف)، وإطارات الريل بلا رابط. المصدر الرسمي المعروض مستودع Motion وبقية الروابط في برومبت التنفيذ.",
+  "review_date": "2027-01-01",
+  "source_origin": "kul_yawm_watch_2027-01-01",
+  "merged_source_refs": [],
+  "prompt_quality": "specific",
+  "execution_prompt": "# برومبت تنفيذ — 9 مكتبات UI/Motion مفتوحة لواجهات React مع Claude بدل «خلّي الواجهة أفخم»\nالمعرّف: SDG-FLOW-0194 | النوع: workflow\nحالة التحقق الحالية: verified_official_source_2027-01-01 — فُحص 2027-01-01\nالمصدر الرسمي: https://github.com/motiondivision/motion\n- المستودعات التسعة كما فُحصت 2027-01-01: https://github.com/flohoeller/affectui ، https://github.com/barvian/number-flow ، https://github.com/magicuidesign/magicui ، https://github.com/rdev/liquid-glass-react ، https://github.com/clauderic/dnd-kit ، https://github.com/gre/bezier-easing ، https://github.com/DavidHDev/react-bits ، https://github.com/imskyleen/animate-ui\n- منشور صاحب العنصر: صفحة كل يوم معلومة جديدة — 2026-12-31 — https://www.facebook.com/reel/1171243418868345\n\n## الدور\nأنت وكيل تنفيذي دقيق يعمل للدكتور. نفّذ فقط ما في هذا السجل، وميّز بين الحقيقة الموثقة وادعاء الناشر.\n\n## الهدف\nاختيار مكتبة UI/Motion واحدة أو اثنتين لمشروع React محدد بعد تحليله وقياس أثرها.\n\n## المدخلات المطلوبة من المستخدم\n- [الهدف أو النتيجة المطلوبة تحديدًا]\n- [المادة أو الملفات أو النصوص المراد العمل عليها]\n- [الجمهور أو سياق الاستخدام]\n- [صيغة المخرجات المطلوبة وحدودها]\n- [الأدوات أو الحسابات المتاحة لديك فعلًا]\n\n## خطوات التنفيذ\n1. حلّل المشروع القائم وحدّد الحاجة الحركية الفعلية قبل اختيار أي مكتبة.\n2. تحقق من ترخيص المرشحة ووزنها ونشاطها، وأضفها تجريبيًا مع احترام تقليل الحركة.\n3. قِس الأداء على الهاتف وبلّغ قبل الدمج أو النشر.\n\n## المخرجات المطلوبة\n- تقرير اختيار وقياس أداء، دون تثبيت جماعي أو نشر بلا موافقة.\n- ملخص قصير: ما تم، وما تم التحقق منه، وأي حدود متبقية.\n\n## حدود السجل وتنبيهاته\n- النجوم مجمعة عبر 9 مشاريع مختلفة (نحو 163.9 ألفًا عند الفحص) وليست مقياس جودة لمكتبة واحدة؛ أكبرها React Bits نحو 56 ألفًا وMotion نحو 38 ألفًا وأصغرها Bézier Easing نحو 1.9 ألف.\n- وصف Affect UI في المنشور (أكثر من 300 مكوّن) غير مطابق لوصف مستودعها الرسمي عند الفحص؛ يُتحقق من وثائقها قبل أي اعتماد، وهي مسجلة أصلًا ضمن قائمة SDG-FLOW-0192.\n- كل مكتبة حركة تضيف وزنًا واعتماديات؛ الإفراط في الحركات يضر الأداء والوصولية، فيلزم احترام prefers-reduced-motion واختبار هاتف فعلي.\n- «مجانية مفتوحة المصدر» لا تعني غياب شروط: يُفحص ترخيص كل مكتبة (بعضها MIT وبعضها بشروط نسخ/توزيع للمكونات) قبل الاستخدام التجاري أو النشر.\n- يخص Claude في المنشور كأداة بناء الواجهات (لا Muse)، والمكتبات نفسها عامة لأي مطوّر React.\n\n## قيود السلامة الإلزامية\n- مجاني أولًا: لا شراء ولا اشتراك ولا دفع بلا موافقة صريحة من المستخدم.\n- لا نشر ولا إرسال ولا مشاركة ولا تغيير حسابات بلا موافقة صريحة.\n- لا تستخدم بيانات حساسة أو شخصية أو سرية، ولا تطلب كلمات مرور أو أكواد تحقق أو مفاتيح.\n- تحقق من المصدر الرسمي قبل أي تثبيت أو ربط أو منح صلاحيات، وافحص أي كود قبل تشغيله.\n- لا تتجاوز حماية أو قيود إتاحة أو شروط خدمة، ولا تنفّذ عنصرًا مرفوضًا.\n- ميّز دائمًا بين الحقيقة الموثقة وادعاء الناشر، وتوقّف وبلّغ عند غياب دليل كافٍ.\n"
  }
 ]
